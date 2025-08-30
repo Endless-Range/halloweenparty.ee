@@ -31,7 +31,7 @@ const AboutSection = () => {
           <div className="text-center group">
             <div className="activity-card">
               <div className="text-6xl mb-6 group-hover:animate-bounce-halloween">
-                🏳️‍🌈
+                🫂
               </div>
               <div className="flex items-center justify-center gap-2 mb-4">
                 <Users className="text-halloween-green" size={24} />
