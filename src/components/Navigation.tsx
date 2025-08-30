@@ -2,10 +2,12 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const { language, setLanguage, t } = useLanguage();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -16,12 +18,12 @@ const Navigation = () => {
   }, []);
 
   const navItems = [
-    { name: 'Home', href: '#hero' },
-    { name: 'About', href: '#about' },
-    { name: 'Activities', href: '#activities' },
-    { name: 'Tickets', href: '#tickets' },
-    { name: 'Venue', href: '#venue' },
-    { name: 'Contact', href: '#contact' }
+    { name: t('nav.home'), href: '#hero' },
+    { name: t('nav.about'), href: '#about' },
+    { name: t('nav.activities'), href: '#activities' },
+    { name: t('nav.tickets'), href: '#tickets' },
+    { name: t('nav.venue'), href: '#venue' },
+    { name: t('nav.contact'), href: '#contact' }
   ];
 
   const scrollToSection = (href: string) => {
@@ -63,11 +65,36 @@ const Navigation = () => {
                   {item.name}
                 </button>
               ))}
+              
+              {/* Language Toggle */}
+              <div className="flex items-center bg-card/80 backdrop-blur-sm rounded-full p-1">
+                <button
+                  onClick={() => setLanguage('ee')}
+                  className={`px-3 py-1 rounded-full text-sm font-medium transition-all duration-300 ${
+                    language === 'ee' 
+                      ? 'bg-primary text-primary-foreground shadow-orange-glow' 
+                      : 'text-muted-foreground hover:text-foreground'
+                  }`}
+                >
+                  EE
+                </button>
+                <button
+                  onClick={() => setLanguage('en')}
+                  className={`px-3 py-1 rounded-full text-sm font-medium transition-all duration-300 ${
+                    language === 'en' 
+                      ? 'bg-primary text-primary-foreground shadow-orange-glow' 
+                      : 'text-muted-foreground hover:text-foreground'
+                  }`}
+                >
+                  EN
+                </button>
+              </div>
+
               <Button 
                 className="btn-hero px-6 py-2 text-sm"
                 onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}
               >
-                🎫 Get Tickets
+                {t('nav.getTickets')}
               </Button>
             </div>
 
@@ -95,6 +122,31 @@ const Navigation = () => {
                     {item.name}
                   </button>
                 ))}
+                
+                {/* Mobile Language Toggle */}
+                <div className="flex items-center bg-card/80 backdrop-blur-sm rounded-full p-1 w-fit">
+                  <button
+                    onClick={() => setLanguage('ee')}
+                    className={`px-3 py-1 rounded-full text-sm font-medium transition-all duration-300 ${
+                      language === 'ee' 
+                        ? 'bg-primary text-primary-foreground shadow-orange-glow' 
+                        : 'text-muted-foreground hover:text-foreground'
+                    }`}
+                  >
+                    EE
+                  </button>
+                  <button
+                    onClick={() => setLanguage('en')}
+                    className={`px-3 py-1 rounded-full text-sm font-medium transition-all duration-300 ${
+                      language === 'en' 
+                        ? 'bg-primary text-primary-foreground shadow-orange-glow' 
+                        : 'text-muted-foreground hover:text-foreground'
+                    }`}
+                  >
+                    EN
+                  </button>
+                </div>
+
                 <Button 
                   className="btn-hero mt-4"
                   onClick={() => {
@@ -102,7 +154,7 @@ const Navigation = () => {
                     setIsMobileMenuOpen(false);
                   }}
                 >
-                  🎫 Get Tickets
+                  {t('nav.getTickets')}
                 </Button>
               </div>
             </div>
