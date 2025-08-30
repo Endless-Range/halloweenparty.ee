@@ -72,7 +72,7 @@ const VenueSection = () => {
               </div>
               <p className="text-white/90 text-sm leading-relaxed">
                 Intimate venue size ensures everyone can participate in activities while 
-                maintaining a cozy, community atmosphere. Space for 150+ monster families!
+                maintaining a cozy, community atmosphere. Space for 120 monster!
               </p>
             </div>
           </div>
@@ -96,7 +96,7 @@ const VenueSection = () => {
                     Easily accessible by tram and bus lines. Check TLT.ee for real-time schedules.
                   </p>
                   <div className="text-sm text-muted-foreground">
-                    <span className="font-medium">Recommended:</span> Tram lines 1, 2, 3 or Bus 5, 17
+                    <span className="font-medium">Recommended:</span> Tram lines 1, 2, 3 or Bus 5, 17, 24 to Vabaduse väljak. 
                   </div>
                 </div>
 
