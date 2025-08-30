@@ -69,6 +69,8 @@ export const en = {
   "activities.drag.expandedDescription": "Get ready for enchanting, family-friendly drag performances that celebrate creativity, self-expression, and diversity! Our talented performers will dazzle you with spooktacular costumes, captivating lip-sync performances, and interactive shows designed to entertain guests of all ages.",
   "activities.drag.performersTitle": "Featured Performers",
   "activities.drag.performersPlaceholder": "We're curating an amazing lineup of talented drag artists who specialize in family-friendly entertainment. Stay tuned for performer announcements coming very soon!",
+  "activities.interactive.title": "Interactive Activities",
+  "activities.interactive.subtitle": "Hands-on fun designed especially for our youngest monsters and their families",
   "activities.costumeContest.title": "Epic Costume Contest",
   "activities.costumeContest.description": "Multiple categories and amazing prizes! From scariest to most creative - everyone wins!",
   "activities.dance.title": "Halloween Dance Party",

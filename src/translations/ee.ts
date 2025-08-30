@@ -69,6 +69,8 @@ export const ee = {
   "activities.drag.expandedDescription": "Valmistuge võluvate, peresõbralike drag etenduste jaoks, mis tähistavad loovust, eneseväljendust ja mitmekesisust! Meie andekatest esinejad võluavad teid kummituslike kostüümide, köitavate playback-esinemiste ja interaktiivsete show'dega, mis on loodud kõigi vanuste külalisi lõbustama.",
   "activities.drag.performersTitle": "Esiletõstetud Esinejad",
   "activities.drag.performersPlaceholder": "Koostame hämmastavat andekaist drag-artistide rida, kes on spetsialiseerunud peresõbralikule meelelahutusele. Püsi kuulal esinejate kuulutuste ootuses, mis tulevad varsti!",
+  "activities.interactive.title": "Interaktiivsed Tegevused",
+  "activities.interactive.subtitle": "Praktiline lõbu, mis on loodud spetsiaalselt meie noorimate koletiste ja nende perede jaoks",
   "activities.costumeContest.title": "Epičiline Kostüümikonkurss",
   "activities.costumeContest.description": "Mitu kategooriat ja hämmastavad auhinnad! Kõige hirmsast kõige loomingulisemani – kõik võidavad!",
   "activities.dance.title": "Halloweeni Tantsu Pidu",

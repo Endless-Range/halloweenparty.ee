@@ -129,6 +129,16 @@ const ActivitiesSection = () => {
           <p className="text-white/90 mt-6 text-lg">{t('activities.contest.prizes')}</p>
         </div>
 
+        {/* Interactive Activities Section */}
+        <div className="text-center mb-12">
+          <h3 className="text-4xl font-halloween gradient-text mb-4">
+            {t('activities.interactive.title')}
+          </h3>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+            {t('activities.interactive.subtitle')}
+          </p>
+        </div>
+
         {/* Activities Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
           {activities.map((activity, index) => <div key={index} className="group animate-fade-in-up" style={{
