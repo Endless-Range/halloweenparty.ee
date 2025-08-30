@@ -118,15 +118,17 @@ const VenueSection = () => {
             {/* Interactive Map Placeholder */}
             <div className="activity-card">
               <h3 className="text-2xl font-bold text-foreground mb-4">Find Us</h3>
-              <div className="bg-muted rounded-lg h-64 flex items-center justify-center relative overflow-hidden">
-                <div className="text-center">
-                  <MapPin className="text-primary mx-auto mb-2" size={48} />
-                  <p className="text-muted-foreground font-medium">Interactive Map</p>
-                  <p className="text-sm text-muted-foreground">The Krypt Spooky Bar, Tallinn</p>
-                </div>
-                {/* Map overlay effect */}
-                <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-secondary/5 pointer-events-none" />
-              </div>
+              <iframe
+  src="https://www.google.com/maps/embed?pb=..."
+  width="100%"
+  height="300"
+  style={{border: 0}}
+  allowFullScreen=""
+  loading="lazy"
+  referrerPolicy="no-referrer-when-downgrade"
+  className="rounded-lg"
+></iframe>
+
               <div className="mt-4 text-center">
                 <p className="text-sm text-muted-foreground mb-2">
                   Click for detailed directions and real-time navigation
