@@ -67,10 +67,7 @@ const TicketSection = () => {
           <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6 px-0 py-[10px]">
             Get Your Tickets
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
-            Secure your spot at Tallinn&apos;s most magical Halloween celebration! 
-            Early bird pricing available for a limited time.
-          </p>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8 font-normal">Secure your spot at Tallinn's most magical Halloween celebration! Early bird pricing available until the end of September. Discount for wearing a costume!</p>
           
           {/* Costume Toggle */}
           <div className="bg-card rounded-xl p-6 max-w-md mx-auto mb-8">
