@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/monster-ball-hero.jpg";
+import heroImage from "@/assets/monster-ball-hero-no-text.jpg";
 import { Calendar, Clock, MapPin } from "lucide-react";
 const HeroSection = () => {
   return <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
