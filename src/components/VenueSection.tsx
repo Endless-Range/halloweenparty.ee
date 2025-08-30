@@ -118,21 +118,22 @@ const VenueSection = () => {
             {/* Interactive Map Placeholder */}
             <div className="activity-card">
               <h3 className="text-2xl font-bold text-foreground mb-4">Find Us</h3>
-<iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2029.0767673641792!2d24.74336577716389!3d59.431794202814594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46929538842b621d%3A0xc901337b226919cb!2sThe%20Krypt%20Spooky%20Bar%20%26%20Stage!5e0!3m2!1sen!2see!4v1756564875363!5m2!1sen!2see" 
-                width="100%" 
-                height="300" 
-                style={{border: 0}} 
-                allowFullScreen 
-                loading="lazy" 
-                referrerPolicy="no-referrer-when-downgrade"
-                className="rounded-lg"
-              ></iframe>
+              <div className="bg-muted rounded-lg h-64 flex items-center justify-center relative overflow-hidden">
+                <div className="text-center">
+                  <MapPin className="text-primary mx-auto mb-2" size={48} />
+                  <p className="text-muted-foreground font-medium">Interactive Map</p>
+                  <p className="text-sm text-muted-foreground">The Krypt Spooky Bar, Tallinn</p>
+                </div>
+                {/* Map overlay effect */}
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-secondary/5 pointer-events-none" />
+              </div>
               <div className="mt-4 text-center">
                 <p className="text-sm text-muted-foreground mb-2">
                   Click for detailed directions and real-time navigation
                 </p>
-                <button className="nav-link text-sm">Open in Google Maps →</button>
+                <button className="nav-link text-sm"
+                  onClick={() => window.open('https://maps.app.goo.gl/BTYgJGhDec8Pdv5a6, '_blank')}
+                  >Open in Google Maps →</button>
               </div>
             </div>
 
