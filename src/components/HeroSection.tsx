@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/monster-ball-hero-no-text.jpg";
+import heroImage from "@/assets/monster-ball-hero.jpg";
 import { Calendar, Clock, MapPin } from "lucide-react";
 const HeroSection = () => {
   return <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
@@ -59,11 +59,7 @@ const HeroSection = () => {
         </div>
 
         {/* Language Toggle */}
-        <div className="mt-8 flex justify-center gap-4">
-          <button className="nav-link text-lg font-medium">English</button>
-          <span className="text-muted-foreground">|</span>
-          <button className="nav-link text-lg font-medium">Eesti</button>
-        </div>
+        
       </div>
 
       {/* Scroll Indicator */}
