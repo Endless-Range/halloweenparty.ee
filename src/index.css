@@ -49,8 +49,8 @@
     /* Halloween Gradients */
     --gradient-hero: linear-gradient(135deg, hsl(275 83% 55%), hsl(24 95% 53%));
     --gradient-card: linear-gradient(145deg, hsl(254 20% 8%), hsl(254 15% 12%));
-    --gradient-accent: linear-gradient(90deg, hsl(82 84% 67%), hsl(320 85% 70%));
-    --gradient-spooky: linear-gradient(180deg, hsl(254 43% 4%), hsl(275 83% 25%));
+    --gradient-accent: linear-gradient(135deg, hsl(24 60% 35%), hsl(275 40% 25%));
+    --gradient-spooky: linear-gradient(180deg, hsl(254 43% 4%), hsl(254 25% 8%));
 
     /* Shadows with Halloween Glow */
     --shadow-orange-glow: 0 10px 40px -10px hsl(24 95% 53% / 0.4);
