@@ -132,7 +132,7 @@ const VenueSection = () => {
                   Click for detailed directions and real-time navigation
                 </p>
                 <button className="nav-link text-sm"
-                  onClick={() => window.open('https://maps.app.goo.gl/BTYgJGhDec8Pdv5a6, '_blank')}
+                  onClick={() => window.open('https://maps.app.goo.gl/BTYgJGhDec8Pdv5a6', '_blank')}
                   >Open in Google Maps →</button>
               </div>
             </div>
