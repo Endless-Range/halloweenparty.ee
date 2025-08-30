@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Check, Star, Clock } from "lucide-react";
 
@@ -160,10 +161,10 @@ const TicketSection = () => {
           </div>
           
           <div className="mt-8 p-6 bg-gradient-accent rounded-xl text-center">
-            <h4 className="font-bold text-background text-xl mb-2">
+            <h4 className="font-bold text-white text-xl mb-2">
               🎟️ Secure Online Ticketing via Fienta
             </h4>
-            <p className="text-background/90">
+            <p className="text-white/90">
               Safe, secure payment processing. Tickets delivered instantly via email. 
               Mobile tickets accepted at the door.
             </p>
