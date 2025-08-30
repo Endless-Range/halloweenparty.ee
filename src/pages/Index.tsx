@@ -5,8 +5,11 @@ import TicketSection from "@/components/TicketSection";
 import VenueSection from "@/components/VenueSection";
 import ContactSection from "@/components/ContactSection";
 import Navigation from "@/components/Navigation";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Index = () => {
+  const { t } = useLanguage();
+  
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* Navigation */}
@@ -55,25 +58,24 @@ const Index = () => {
           </div>
           
           <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
-            A fang-tastic family Halloween celebration bringing together Tallinn&apos;s most 
-            inclusive communities for spooky fun that everyone can enjoy.
+            {t('footer.description')}
           </p>
           
           <div className="flex flex-wrap justify-center gap-6 text-sm text-muted-foreground mb-6">
-            <span>November 1st, 2025</span>
+            <span>{t('footer.date')}</span>
             <span>•</span>
-            <span>13:00-17:30</span>
+            <span>{t('footer.time')}</span>
             <span>•</span>
-            <span>The Krypt Spooky Bar</span>
+            <span>{t('footer.venue')}</span>
             <span>•</span>
-            <span>Family-Friendly</span>
+            <span>{t('footer.familyFriendly')}</span>
             <span>•</span>
-            <span>LGBTQ+ Inclusive</span>
+            <span>{t('footer.inclusive')}</span>
           </div>
           
           <div className="border-t border-border pt-6 mt-6">
             <p className="text-xs text-muted-foreground">
-              © 2025 Monster Ball Team. Made with 🧡 for Tallinn&apos;s rainbow families and community.
+              {t('footer.copyright')}
             </p>
           </div>
         </div>

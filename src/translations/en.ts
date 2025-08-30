@@ -129,5 +129,13 @@ export const en = {
   "contact.newsletter.subscribe": "Subscribe to Updates",
   "contact.community.title": "Proudly Supported By Our Community",
   "contact.community.description": "Monster Ball is made possible by the incredible support of Tallinn's community organizations, family groups, and local businesses.",
-  "contact.community.sponsor": "Interested in becoming a sponsor? We'd love to chat!"
+  "contact.community.sponsor": "Interested in becoming a sponsor? We'd love to chat!",
+
+  "footer.description": "A fang-tastic family Halloween celebration bringing together Tallinn's most inclusive communities for spooky fun that everyone can enjoy.",
+  "footer.date": "November 1st, 2025",
+  "footer.time": "13:00-17:30", 
+  "footer.venue": "The Krypt Spooky Bar",
+  "footer.familyFriendly": "Family-Friendly",
+  "footer.inclusive": "LGBTQ+ Inclusive",
+  "footer.copyright": "© 2025 Monster Ball Team. Made with 🧡 for Tallinn's rainbow families and community."
 };

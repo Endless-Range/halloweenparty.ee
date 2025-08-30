@@ -129,5 +129,13 @@ export const ee = {
   "contact.newsletter.subscribe": "Telli Uuendused",
   "contact.community.title": "Uhkelt Toetatud Meie Kogukonna Poolt",
   "contact.community.description": "Monster Ball on võimalik tänu Tallinna kogukonna organisatsioonide, peregruppide ja kohalike ettevõtete uskumatule toetusele.",
-  "contact.community.sponsor": "Huvitatud sponsoriks saamisest? Tahame rääkida!"
+  "contact.community.sponsor": "Huvitatud sponsoriks saamisest? Tahame rääkida!",
+
+  "footer.description": "Fantastiliselt fangipärane perehaloween, mis toob kokku Tallinna kõige kaasavamad kogukonnad kummitusliku lõbu jaoks, mida kõik saavad nautida.",
+  "footer.date": "1. november 2025",
+  "footer.time": "13:00-17:30",
+  "footer.venue": "The Krypt Spooky Bar", 
+  "footer.familyFriendly": "Peresõbralik",
+  "footer.inclusive": "LGBTQ+ Sõbralik",
+  "footer.copyright": "© 2025 Monster Ball Meeskond. Tehtud 🧡-ga Tallinna vikerkaarperede ja kogukonna jaoks."
 };
