@@ -1,6 +1,9 @@
+
 import { MapPin, Clock, Car, Train, Users, Accessibility } from "lucide-react";
+
 const VenueSection = () => {
-  return <section className="py-20 bg-background relative overflow-hidden">
+  return (
+    <section className="py-20 bg-background relative overflow-hidden">
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in-up">
@@ -115,28 +118,39 @@ const VenueSection = () => {
               </div>
             </div>
 
-            {/* Interactive Map Placeholder */}
+            {/* Interactive Map */}
             <div className="activity-card">
               <h3 className="text-2xl font-bold text-foreground mb-4">Find Us</h3>
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2029.0767673641792!2d24.74336577716389!3d59.431794202814594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46929538842b621d%3A0xc901337b226919cb!2sThe%20Krypt%20Spooky%20Bar%20%26%20Stage!5e0!3m2!1sen!2see!4v1756564875363!5m2!1sen!2see" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2029.0767673641792!2d24.74336577716389!3d59.431794202814594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46929538842b621d%3A0xc901337b226919cb!2sThe%20Krypt%20Spooky%20Bar%20%26%20Stage!5e0!3m2!1sen!2see!4v1756564875363!5m2!1sen!2see"
+                width="100%"
+                height="300"
+                style={{ border: 0, borderRadius: '8px' }}
+                allowFullScreen={true}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="w-full rounded-lg"
+              />
 
               <div className="mt-4 text-center">
                 <p className="text-sm text-muted-foreground mb-2">
                   Click for detailed directions and real-time navigation
                 </p>
-                <button className="nav-link text-sm"
+                <button 
+                  className="nav-link text-sm"
                   onClick={() => window.open('https://maps.app.goo.gl/BTYgJGhDec8Pdv5a6', '_blank')}
-                  >Open in Google Maps →</button>
+                >
+                  Open in Google Maps →
+                </button>
               </div>
             </div>
-
           </div>
         </div>
 
         {/* Safety Notice */}
-        
       </div>
-    </section>;
+    </section>
+  );
 };
+
 export default VenueSection;
