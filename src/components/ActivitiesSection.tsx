@@ -4,40 +4,43 @@ import eyeballPongIcon from "@/assets/eyeball-pong-icon.png";
 import crystalBallIcon from "@/assets/crystal-ball-icon.png";
 import tattooStationIcon from "@/assets/tattoo-station-icon.png";
 import monsterMakingIcon from "@/assets/monster-making-icon.png";
+import { useLanguage } from "@/contexts/LanguageContext";
 const ActivitiesSection = () => {
+  const { t } = useLanguage();
+  
   const activities = [{
     icon: eyeballPongIcon,
-    title: "Eyeball Pong",
-    description: "Test your aim with our spooky twist on beer pong! Family-friendly version with halloween prizes.",
+    title: t('activities.eyeball.title'),
+    description: t('activities.eyeball.description'),
     color: "text-halloween-orange"
   }, {
     icon: crystalBallIcon,
-    title: "Witches Brew Fortunes",
-    description: "Discover your Halloween destiny with mystical fortune telling and magical brew.",
+    title: t('activities.fortune.title'),
+    description: t('activities.fortune.description'),
     color: "text-halloween-purple"
   }, {
     icon: tattooStationIcon,
-    title: "Halloween Tattoo Station",
-    description: "Get temporary spooky tattoos! Monsters, pumpkins, and magical designs for all ages.",
+    title: t('activities.tattoo.title'),
+    description: t('activities.tattoo.description'),
     color: "text-halloween-green"
   }, {
     icon: monsterMakingIcon,
-    title: "Monster Making Station",
-    description: "Create your own friendly monster! Craft activities where imagination comes to life.",
+    title: t('activities.monster.title'),
+    description: t('activities.monster.description'),
     color: "text-halloween-pink"
   }];
   const entertainment = [{
     icon: "🎭",
-    title: "Family-Friendly Drag Performances",
-    description: "Spooktacular shows that celebrate creativity and diversity - appropriate for all ages!"
+    title: t('activities.drag.title'),
+    description: t('activities.drag.description')
   }, {
     icon: "🏆",
-    title: "Epic Costume Contest",
-    description: "Multiple categories and amazing prizes! From scariest to most creative - everyone wins!"
+    title: t('activities.costumeContest.title'),
+    description: t('activities.costumeContest.description')
   }, {
     icon: "🎵",
-    title: "Halloween Dance Party",
-    description: "Monster mash music for all ages! From classic Halloween hits to family favorites."
+    title: t('activities.dance.title'),
+    description: t('activities.dance.description')
   }];
   return <section className="py-20 bg-background relative overflow-hidden">
       {/* Background Pattern */}
@@ -55,10 +58,10 @@ const ActivitiesSection = () => {
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in-up">
           <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6 py-[10px]">
-            Spook-tacular Activities
+            {t('activities.title')}
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            From crafty monster-making to mystical fortune telling - we&apos;ve got thrills and chills for every age!
+            {t('activities.subtitle')}
           </p>
         </div>
 
@@ -87,7 +90,7 @@ const ActivitiesSection = () => {
         {/* Entertainment Section */}
         <div className="section-spooky rounded-3xl p-12 mb-16">
           <h3 className="text-4xl font-halloween gradient-text text-center mb-12">
-            Live Entertainment
+            {t('activities.entertainment.title')}
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {entertainment.map((item, index) => <div key={index} className="text-center group">
@@ -109,7 +112,7 @@ const ActivitiesSection = () => {
           <div className="flex items-center justify-center gap-4 mb-6">
             <Star className="text-white" size={32} />
             <h3 className="text-3xl font-bold text-white">
-              Costume Contest Categories
+              {t('activities.contest.title')}
             </h3>
             <Star className="text-white" size={32} />
           </div>
@@ -143,7 +146,7 @@ const ActivitiesSection = () => {
               Best Overall<br />Winner
             </div>
           </div>
-          <p className="text-white/90 mt-6 text-lg">Prizes for all categories! Every participant gets a special Monster Ball treat 🎁</p>
+          <p className="text-white/90 mt-6 text-lg">{t('activities.contest.prizes')}</p>
         </div>
       </div>
     </section>;

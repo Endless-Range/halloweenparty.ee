@@ -1,6 +1,8 @@
 import { Button } from "@/components/ui/button";
 import { Mail, Phone, MessageSquare, Instagram, Facebook, Globe } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 const ContactSection = () => {
+  const { t } = useLanguage();
   const socialLinks = [{
     icon: Instagram,
     name: "Instagram",
@@ -21,14 +23,14 @@ const ContactSection = () => {
     color: "text-halloween-green"
   }];
   const faqItems = [{
-    question: "Is this event really family-friendly?",
-    answer: "Absolutely! All activities are designed for all ages. Our drag performances are family-appropriate, and we have dedicated quiet spaces for anyone who needs a break."
+    question: t('contact.faq.familyFriendly.question'),
+    answer: t('contact.faq.familyFriendly.answer')
   }, {
-    question: "Do we need to wear costumes?",
-    answer: "Costumes are encouraged and you'll receive a discount on tickets with a costume! Whether you dress up or not, you're welcome."
+    question: t('contact.faq.costumes.question'),
+    answer: t('contact.faq.costumes.answer')
   }, {
-    question: "Can we bring our own food?",
-    answer: "The venue will have snacks and drinks available for purchase. Outside food is not permitted, but we accommodate dietary restrictions - just let us know!"
+    question: t('contact.faq.food.question'),
+    answer: t('contact.faq.food.answer')
   }];
   return <section className="py-20 section-spooky relative overflow-hidden">
       {/* Background Elements */}
@@ -44,11 +46,10 @@ const ContactSection = () => {
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in-up">
           <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6 py-[10px]">
-            Questions? We&apos;re Here!
+            {t('contact.title')}
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Have questions about Monster Ball? Need special accommodations? 
-            Want to become a sponsor? We&apos;d love to hear from you!
+            {t('contact.subtitle')}
           </p>
         </div>
 
@@ -56,7 +57,7 @@ const ContactSection = () => {
           {/* Contact Info */}
           <div className="space-y-8">
             <div className="activity-card">
-              <h3 className="text-2xl font-bold gradient-text mb-6">Get In Touch</h3>
+              <h3 className="text-2xl font-bold gradient-text mb-6">{t('contact.getInTouch')}</h3>
               
               <div className="space-y-6">
                 <div className="flex items-center gap-4">
@@ -64,7 +65,7 @@ const ContactSection = () => {
                     <Mail className="text-primary" size={24} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground">Email Us</h4>
+                    <h4 className="font-semibold text-foreground">{t('contact.email')}</h4>
                     <a href="mailto:hello@halloweenparty.ee" className="nav-link">
                       hello@halloweenparty.ee
                     </a>
@@ -79,7 +80,7 @@ const ContactSection = () => {
 
             {/* Social Media */}
             <div className="activity-card">
-              <h3 className="text-2xl font-bold gradient-text mb-6">Follow Our Journey</h3>
+              <h3 className="text-2xl font-bold gradient-text mb-6">{t('contact.social.title')}</h3>
               <div className="space-y-4">
                 {socialLinks.map((social, index) => <a key={index} href={social.url} className="flex items-center gap-4 p-4 bg-muted/30 rounded-lg hover:bg-muted/50 transition-colors group">
                     <social.icon className={`${social.color} group-hover:animate-bounce-halloween`} size={28} />
@@ -90,7 +91,7 @@ const ContactSection = () => {
                   </a>)}
               </div>
               <p className="text-muted-foreground text-sm mt-4">
-                Follow for updates, behind-the-scenes content, and community highlights!
+                {t('contact.social.description')}
               </p>
             </div>
 
@@ -99,7 +100,7 @@ const ContactSection = () => {
           {/* FAQ Section */}
           <div className="space-y-6">
             <h3 className="text-3xl font-bold gradient-text text-center mb-8">
-              Frequently Asked Questions
+              {t('contact.faq.title')}
             </h3>
             
             {faqItems.map((faq, index) => <div key={index} className="activity-card animate-fade-in-up" style={{
@@ -122,13 +123,13 @@ const ContactSection = () => {
         <div className="mt-16">
           <div className="bg-gradient-accent rounded-xl p-8 text-center max-w-4xl mx-auto">
             <h3 className="text-2xl font-bold text-white mb-4">
-              🎃 Join Our Spooky Newsletter
+              {t('contact.newsletter.title')}
             </h3>
             <p className="text-white/90 mb-6">
-              Be the first to know about future Monster Ball events and special announcements!
+              {t('contact.newsletter.description')}
             </p>
             <Button className="bg-white text-background hover:bg-white/90" onClick={() => window.open('mailto:hello@halloweenparty.ee?subject=Newsletter Signup', '_blank')}>
-              Subscribe to Updates
+              {t('contact.newsletter.subscribe')}
             </Button>
           </div>
         </div>
@@ -136,10 +137,10 @@ const ContactSection = () => {
         {/* Community Partners */}
         <div className="mt-20 text-center">
           <h3 className="text-3xl font-bold gradient-text mb-8">
-            Proudly Supported By Our Community
+            {t('contact.community.title')}
           </h3>
           <div className="bg-card rounded-2xl p-8 max-w-4xl mx-auto">
-            <p className="text-muted-foreground mb-6">Monster Ball is made possible by the incredible support of Tallinn's community organizations, family groups, and local businesses.</p>
+            <p className="text-muted-foreground mb-6">{t('contact.community.description')}</p>
             <div className="flex flex-wrap justify-center gap-4 text-sm">
               <span className="bg-muted px-4 py-2 rounded-full">QSpace</span>
               <span className="bg-muted px-4 py-2 rounded-full">Rainbow Family & Friends Tallinn</span>
@@ -147,7 +148,7 @@ const ContactSection = () => {
               
             </div>
             <p className="text-muted-foreground text-sm mt-6">
-              <button className="nav-link">Interested in becoming a sponsor?</button> We&apos;d love to chat!
+              <button className="nav-link">{t('contact.community.sponsor')}</button>
             </p>
           </div>
         </div>

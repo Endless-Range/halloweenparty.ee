@@ -1,7 +1,9 @@
 import { Button } from "@/components/ui/button";
 import { Check, Clock, Star } from "lucide-react";
 import { useState } from "react";
+import { useLanguage } from "@/contexts/LanguageContext";
 const TicketSection = () => {
+  const { t } = useLanguage();
   const [withCostume, setWithCostume] = useState(true);
   const pricingData = {
     "Early Bird": {
@@ -36,18 +38,18 @@ const TicketSection = () => {
     }
   };
   const getTicketTypes = () => [{
-    name: "Early Bird",
-    description: "Limited time offer",
+    name: t('tickets.early.name'),
+    description: t('tickets.early.description'),
     popular: true,
-    savings: withCostume ? "Best Value!" : "Save Early!"
+    savings: withCostume ? t('tickets.early.bestValue') : t('tickets.early.saveEarly')
   }, {
-    name: "Regular",
-    description: "Standard pricing",
+    name: t('tickets.regular.name'),
+    description: t('tickets.regular.description'),
     popular: false,
-    savings: withCostume ? "Great Deal!" : ""
+    savings: withCostume ? t('tickets.regular.greatDeal') : ""
   }, {
-    name: "Door",
-    description: "Day of event",
+    name: t('tickets.door.name'),
+    description: t('tickets.door.description'),
     popular: false,
     savings: ""
   }];
@@ -65,19 +67,19 @@ const TicketSection = () => {
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in-up">
           <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6 px-0 py-[10px]">
-            Get Your Tickets
+            {t('tickets.title')}
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8 font-normal">Secure your spot at Tallinn's most magical Halloween celebration! Early bird pricing available until the end of September. Discount for wearing a costume!</p>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8 font-normal">{t('tickets.subtitle')}</p>
           
           {/* Costume Toggle */}
           <div className="bg-card rounded-xl p-6 max-w-md mx-auto mb-8">
             <div className="flex items-center justify-center gap-4">
-              <span className="text-lg font-semibold">Costume Discount:</span>
+              <span className="text-lg font-semibold">{t('tickets.costume.discount')}</span>
               <button onClick={() => setWithCostume(!withCostume)} className={`relative inline-flex h-8 w-14 items-center rounded-full transition-colors ${withCostume ? 'bg-halloween-orange' : 'bg-muted'}`}>
                 <span className={`inline-block h-6 w-6 transform rounded-full bg-white transition-transform ${withCostume ? 'translate-x-7' : 'translate-x-1'}`} />
               </button>
               <span className={`text-lg ${withCostume ? 'text-halloween-green font-bold' : 'text-muted-foreground'}`}>
-                {withCostume ? 'With Costume' : 'No Costume'}
+                {withCostume ? t('tickets.costume.with') : t('tickets.costume.without')}
               </span>
             </div>
           </div>
@@ -91,7 +93,7 @@ const TicketSection = () => {
               {ticket.popular && <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 z-10">
                   <div className="bg-gradient-to-r from-halloween-orange to-primary text-white py-3 rounded-full flex items-center gap-2 font-bold text-sm md:text-base shadow-lg border-2 border-white/20 px-[10px]">
                     <Star size={18} className="animate-pulse" />
-                    Most Popular
+                    {t('tickets.mostPopular')}
                     <Star size={18} className="animate-pulse" />
                   </div>
                 </div>}
@@ -102,7 +104,7 @@ const TicketSection = () => {
                 
                 {/* Adult Pricing */}
                 <div className="mb-4">
-                  <h4 className="text-lg font-semibold text-foreground mb-2">Adults (18+)</h4>
+                  <h4 className="text-lg font-semibold text-foreground mb-2">{t('tickets.adults')}</h4>
                   <div className="flex items-center justify-center gap-3">
                     <span className="text-4xl font-bold text-primary">
                       {withCostume ? pricingData[ticket.name as keyof typeof pricingData].adults.with : pricingData[ticket.name as keyof typeof pricingData].adults.without}
@@ -112,7 +114,7 @@ const TicketSection = () => {
 
                 {/* Kids Pricing */}
                 <div className="mb-4">
-                  <h4 className="text-lg font-semibold text-foreground mb-2">Kids (4-17)</h4>
+                  <h4 className="text-lg font-semibold text-foreground mb-2">{t('tickets.kids')}</h4>
                   <div className="flex items-center justify-center gap-3">
                     <span className="text-3xl font-bold text-primary">
                       {withCostume ? pricingData[ticket.name as keyof typeof pricingData].kids.with : pricingData[ticket.name as keyof typeof pricingData].kids.without}
@@ -126,16 +128,16 @@ const TicketSection = () => {
               <ul className="space-y-3 mb-8">
                 <li className="flex items-start gap-3">
                   <Check className="text-halloween-green flex-shrink-0 mt-0.5" size={18} />
-                  <span className="text-muted-foreground">All activities included</span>
+                  <span className="text-muted-foreground">{t('tickets.allActivities')}</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="text-halloween-green flex-shrink-0 mt-0.5" size={18} />
-                  <span className="text-muted-foreground">Costume contest entry</span>
+                  <span className="text-muted-foreground">{t('tickets.contestEntry')}</span>
                 </li>
               </ul>
 
               <Button className={`w-full ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80'} group-hover:scale-105 transition-transform`} size="lg" onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}>
-                Choose This Ticket 🎃
+                {t('tickets.choose')}
               </Button>
             </div>)}
         </div>
@@ -143,24 +145,23 @@ const TicketSection = () => {
         {/* Additional Info */}
         <div className="bg-card rounded-2xl p-8 max-w-4xl mx-auto">
           <h3 className="text-2xl font-bold text-center mb-6 gradient-text">
-            Important Ticket Information
+            {t('tickets.info.title')}
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-muted-foreground">
             <div>
-              <h4 className="font-semibold text-foreground mb-3">🎭 Costume Policy</h4>
+              <h4 className="font-semibold text-foreground mb-3">{t('tickets.info.costume.title')}</h4>
               <ul className="space-y-2 text-sm">
-                <li>• Discount when wearing a costume</li>
-                <li>• Family-friendly themes only</li>
-                
-                <li>• Costume contest prizes available!</li>
+                <li>{t('tickets.info.costume.discount')}</li>
+                <li>{t('tickets.info.costume.themes')}</li>
+                <li>{t('tickets.info.costume.contest')}</li>
               </ul>
             </div>
             <div>
-              <h4 className="font-semibold text-foreground mb-3">👶 Age Guidelines</h4>
+              <h4 className="font-semibold text-foreground mb-3">{t('tickets.info.age.title')}</h4>
               <ul className="space-y-2 text-sm">
-                <li>• Kids under 4: FREE admission</li>
-                <li>• Ages 4-17: Kids pricing</li>
-                <li>• Adults must accompany children under 12</li>
+                <li>{t('tickets.info.age.free')}</li>
+                <li>{t('tickets.info.age.kids')}</li>
+                <li>{t('tickets.info.age.accompany')}</li>
                 
               </ul>
             </div>
@@ -168,11 +169,10 @@ const TicketSection = () => {
           
           <div className="mt-8 p-6 bg-gradient-accent rounded-xl text-center">
             <h4 className="font-bold text-white text-xl mb-2">
-              🎟️ Secure Online Ticketing
+              {t('tickets.secure.title')}
             </h4>
             <p className="text-white/90">
-              Safe, secure payment processing. Tickets delivered instantly via email. 
-              Mobile tickets accepted at the door.
+              {t('tickets.secure.description')}
             </p>
           </div>
         </div>
@@ -180,10 +180,10 @@ const TicketSection = () => {
         {/* Final CTA */}
         <div className="text-center mt-12">
           <Button size="lg" className="btn-hero text-xl px-10 py-4" onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}>
-            🎃 Buy Monster Ball Tickets Now!
+            {t('tickets.buy')}
           </Button>
           <p className="text-muted-foreground mt-4">
-            Questions about tickets? <button className="nav-link">Contact us here!</button>
+            {t('tickets.questions')} <button className="nav-link">{t('tickets.contact')}</button>
           </p>
         </div>
       </div>
