@@ -64,8 +64,17 @@ const VenueSection = () => {
               </div>
             </div>
 
-            {/* Accessibility */}
-            
+            {/* Venue Capacity */}
+            <div className="bg-gradient-accent rounded-xl p-6 text-center">
+              <div className="flex items-center justify-center gap-2 mb-3">
+                <Users className="text-white" size={24} />
+                <h3 className="text-xl font-bold text-white">Perfect Size for Families</h3>
+              </div>
+              <p className="text-white/90 text-sm leading-relaxed">
+                Intimate venue size ensures everyone can participate in activities while 
+                maintaining a cozy, community atmosphere. Space for 150+ monster families!
+              </p>
+            </div>
           </div>
 
           {/* Transportation & Map */}
@@ -126,17 +135,6 @@ const VenueSection = () => {
               </div>
             </div>
 
-            {/* Venue Capacity */}
-            <div className="bg-gradient-accent rounded-xl p-6 text-center">
-              <div className="flex items-center justify-center gap-2 mb-3">
-                <Users className="text-white" size={24} />
-                <h3 className="text-xl font-bold text-white">Perfect Size for Families</h3>
-              </div>
-              <p className="text-white/90 text-sm leading-relaxed">
-                Intimate venue size ensures everyone can participate in activities while 
-                maintaining a cozy, community atmosphere. Space for 150+ monster families!
-              </p>
-            </div>
           </div>
         </div>
 
