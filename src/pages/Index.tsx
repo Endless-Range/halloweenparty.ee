@@ -49,7 +49,7 @@ const Index = () => {
             <span className="text-4xl animate-float-spooky">🎃</span>
             <div>
               <h2 className="text-2xl font-halloween gradient-text">Monster Ball 2025</h2>
-              <p className="text-muted-foreground">KolliBall • HalloweenParty.ee</p>
+              <p className="text-muted-foreground">HalloweenParty.ee</p>
             </div>
             <span className="text-4xl animate-float-spooky" style={{animationDelay: '1s'}}>👻</span>
           </div>
