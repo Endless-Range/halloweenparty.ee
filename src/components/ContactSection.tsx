@@ -206,14 +206,11 @@ const ContactSection = () => {
           <div className="bg-card rounded-2xl p-8 max-w-4xl mx-auto">
             <p className="text-muted-foreground mb-6">
               Monster Ball is made possible by the incredible support of Tallinn&apos;s 
-              LGBTQ+ organizations, family groups, and local businesses who believe in 
-              inclusive community celebration.
+              community organizations, family groups, and local businesses.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm">
-              <span className="bg-muted px-4 py-2 rounded-full">Tallinn Pride</span>
-              <span className="bg-muted px-4 py-2 rounded-full">Rainbow Families Estonia</span>
-              <span className="bg-muted px-4 py-2 rounded-full">Expat Community Network</span>
-              <span className="bg-muted px-4 py-2 rounded-full">Local Business Partners</span>
+              <span className="bg-muted px-4 py-2 rounded-full">QSpace</span>
+              <span className="bg-muted px-4 py-2 rounded-full">Rainbow Family & Friends Tallinn</span>
             </div>
             <p className="text-muted-foreground text-sm mt-6">
               <button className="nav-link">Interested in becoming a sponsor?</button> We&apos;d love to chat!
