@@ -52,12 +52,13 @@ const Navigation = () => {
             </div>
 
             {/* Desktop Navigation */}
-            <div className="hidden md:flex items-center space-x-8" style={{ color: '#a431dd' }}>
+            <div className="hidden md:flex items-center space-x-8">
               {navItems.map((item) => (
                 <button
                   key={item.name}
                   onClick={() => scrollToSection(item.href)}
                   className="nav-link"
+                  style={{ color: '#a431dd' }}
                 >
                   {item.name}
                 </button>
