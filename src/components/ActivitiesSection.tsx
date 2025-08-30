@@ -119,31 +119,31 @@ const ActivitiesSection = () => {
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4 text-white/90 font-medium">
             <div className="bg-white/20 rounded-lg p-3">
               <div className="text-2xl mb-2">👶</div>
-              Little Monster<br />(0-7 years)
+              {t('activities.contest.littleMonster')}<br />{t('activities.contest.littleMonsterAge')}
             </div>
             <div className="bg-white/20 rounded-lg p-3">
               <div className="text-2xl mb-2">🧒</div>
-              Young Monster<br />(8-17 years)
+              {t('activities.contest.youngMonster')}<br />{t('activities.contest.youngMonsterAge')}
             </div>
             <div className="bg-white/20 rounded-lg p-3">
               <div className="text-2xl mb-2">😱</div>
-              Scariest<br />Costume
+              {t('activities.contest.scariest')}<br />{t('activities.contest.scariestType')}
             </div>
             <div className="bg-white/20 rounded-lg p-3">
               <div className="text-2xl mb-2">😂</div>
-              Funniest<br />Costume
+              {t('activities.contest.funniest')}<br />{t('activities.contest.funniestType')}
             </div>
             <div className="bg-white/20 rounded-lg p-3">
               <div className="text-2xl mb-2">✨</div>
-              Best Original<br />Costume
+              {t('activities.contest.bestOriginal')}<br />{t('activities.contest.bestOriginalType')}
             </div>
             <div className="bg-white/20 rounded-lg p-3">
               <div className="text-2xl mb-2">👨‍👩‍👧‍👦</div>
-              Family/Couple<br />Costume
+              {t('activities.contest.familyCouple')}<br />{t('activities.contest.familyCoupleType')}
             </div>
             <div className="bg-white/20 rounded-lg p-3">
               <div className="text-2xl mb-2">🏆</div>
-              Best Overall<br />Winner
+              {t('activities.contest.bestOverall')}<br />{t('activities.contest.bestOverallType')}
             </div>
           </div>
           <p className="text-white/90 mt-6 text-lg">{t('activities.contest.prizes')}</p>
