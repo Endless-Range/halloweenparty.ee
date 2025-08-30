@@ -6,16 +6,6 @@ const TicketSection = () => {
   const pricingData = {
     "Early Bird": {
       adults: {
-        with: "€12",
-        without: "€15"
-      },
-      kids: {
-        with: "€10",
-        without: "€12"
-      }
-    },
-    "Regular": {
-      adults: {
         with: "€15",
         without: "€18"
       },
@@ -24,20 +14,30 @@ const TicketSection = () => {
         without: "€15"
       }
     },
-    "Door": {
+    "Regular": {
       adults: {
-        with: "€20",
-        without: "€25"
+        with: "€18",
+        without: "€21"
       },
       kids: {
         with: "€15",
-        without: "€20"
+        without: "€18"
+      }
+    },
+    "Door": {
+      adults: {
+        with: "€25",
+        without: "€30"
+      },
+      kids: {
+        with: "€20",
+        without: "€25"
       }
     }
   };
   const getTicketTypes = () => [{
     name: "Early Bird",
-    description: "Valid until Sept 30",
+    description: "Limited time offer",
     popular: true,
     savings: withCostume ? "Best Value!" : "Save Early!"
   }, {
