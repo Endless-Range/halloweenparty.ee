@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
+import { getTranslations } from '@/translations';
 
 export type Language = 'ee' | 'en';
 
@@ -40,7 +41,7 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
   };
 
   const t = (key: string): string => {
-    const translations = require(`../translations/${language}.json`);
+    const translations = getTranslations(language);
     return translations[key] || key;
   };
 
