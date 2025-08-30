@@ -35,12 +35,9 @@ const AboutSection = () => {
               </div>
               <div className="flex items-center justify-center gap-2 mb-4">
                 <Users className="text-halloween-green" size={24} />
-                <h3 className="text-2xl font-bold text-foreground">Proudly Inclusive</h3>
+                <h3 className="text-2xl font-bold text-foreground">Community Connection</h3>
               </div>
-              <p className="text-muted-foreground leading-relaxed">
-                Celebrating diversity in all its forms. LGBTQ+ families, expat communities, 
-                and rainbow families are at the heart of our Monster Ball magic.
-              </p>
+              <p className="text-muted-foreground leading-relaxed">Building bonds through shared creativity and self-expression where imagination runs wild and new friendships form through the magic of costume, performance, and play.</p>
             </div>
           </div>
 
