@@ -1,9 +1,6 @@
-
 import { MapPin, Clock, Car, Train, Users, Accessibility } from "lucide-react";
-
 const VenueSection = () => {
-  return (
-    <section className="py-20 bg-background relative overflow-hidden">
+  return <section className="py-20 bg-background relative overflow-hidden">
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in-up">
@@ -25,7 +22,7 @@ const VenueSection = () => {
                 <div>
                   <h3 className="text-2xl font-bold text-foreground mb-2">Location</h3>
                   <p className="text-lg text-muted-foreground mb-2">
-                    The Krypt Spooky Bar<br/>
+                    The Krypt Spooky Bar<br />
                     Tallinn, Estonia
                   </p>
                   <p className="text-muted-foreground">
@@ -68,32 +65,7 @@ const VenueSection = () => {
             </div>
 
             {/* Accessibility */}
-            <div className="activity-card">
-              <div className="flex items-start gap-4">
-                <Accessibility className="text-halloween-green flex-shrink-0 mt-1" size={28} />
-                <div>
-                  <h3 className="text-2xl font-bold text-foreground mb-3">Accessibility & Family Features</h3>
-                  <ul className="space-y-2 text-muted-foreground">
-                    <li className="flex items-center gap-2">
-                      <span className="text-halloween-green">✓</span>
-                      Wheelchair accessible entrance and facilities
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="text-halloween-green">✓</span>
-                      Family restrooms with changing facilities
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="text-halloween-green">✓</span>
-                      Quiet space available for sensory breaks
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="text-halloween-green">✓</span>
-                      High chairs and family seating available
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
+            
           </div>
 
           {/* Transportation & Map */}
@@ -192,8 +164,6 @@ const VenueSection = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default VenueSection;
