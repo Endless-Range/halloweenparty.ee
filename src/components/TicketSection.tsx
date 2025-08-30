@@ -3,7 +3,9 @@ import { Check, Clock, Star } from "lucide-react";
 import { useState } from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
 const TicketSection = () => {
-  const { t } = useLanguage();
+  const {
+    t
+  } = useLanguage();
   const [withCostume, setWithCostume] = useState(true);
   const pricingData = {
     "Early Bird": {
@@ -94,7 +96,7 @@ const TicketSection = () => {
           animationDelay: `${index * 0.2}s`
         }}>
               {ticket.popular && <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 z-10">
-                  <div className="bg-gradient-to-r from-halloween-orange to-primary text-white py-3 rounded-full flex items-center gap-2 font-bold text-sm md:text-base shadow-lg border-2 border-white/20 px-[10px]">
+                  <div className="bg-gradient-to-r from-halloween-orange to-primary text-white rounded-full flex items-center gap-2 font-bold text-sm md:text-base shadow-lg border-2 border-white/20 px-[42px] py-0">
                     <Star size={18} className="animate-pulse" />
                     {t('tickets.mostPopular')}
                     <Star size={18} className="animate-pulse" />
