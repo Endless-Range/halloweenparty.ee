@@ -66,9 +66,9 @@ const HeroSection = () => {
       </div>
 
       {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce-halloween">
+      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce-halloween flex items-center gap-2">
         <div className="text-primary text-2xl">👇</div>
-        <p className="text-sm text-muted-foreground mt-2">{t('hero.scroll')}</p>
+        <p className="text-sm text-muted-foreground">{t('hero.scroll')}</p>
       </div>
     </section>;
 };
