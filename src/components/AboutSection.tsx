@@ -37,7 +37,7 @@ const AboutSection = () => {
                 <Users className="text-halloween-green" size={24} />
                 <h3 className="text-2xl font-bold text-foreground">Community Connection</h3>
               </div>
-              <p className="text-muted-foreground leading-relaxed">Building bonds through shared creativity and self-expression where imagination runs wild and new friendships form through the magic of costume, performance, and play.</p>
+              <p className="text-muted-foreground leading-relaxed">Building bonds through shared creativity and self-expression where imagination runs wild and new friendships form through costume, performance, and play.</p>
             </div>
           </div>
 
