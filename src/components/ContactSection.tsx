@@ -114,18 +114,6 @@ const ContactSection = () => {
               </p>
             </div>
 
-            {/* Newsletter Signup */}
-            <div className="bg-gradient-accent rounded-xl p-6 text-center">
-              <h3 className="text-xl font-bold text-white mb-3">
-                🎃 Join Our Spooky Newsletter
-              </h3>
-              <p className="text-white/90 text-sm mb-4">
-                Be the first to know about future Monster Ball events and special announcements!
-              </p>
-              <Button className="bg-white text-background hover:bg-white/90" onClick={() => window.open('mailto:hello@halloweenparty.ee?subject=Newsletter Signup', '_blank')}>
-                Subscribe to Updates
-              </Button>
-            </div>
           </div>
 
           {/* FAQ Section */}
@@ -147,6 +135,21 @@ const ContactSection = () => {
 
             {/* Special Accommodations */}
             
+          </div>
+        </div>
+
+        {/* Newsletter Signup */}
+        <div className="mt-16">
+          <div className="bg-gradient-accent rounded-xl p-8 text-center max-w-4xl mx-auto">
+            <h3 className="text-2xl font-bold text-white mb-4">
+              🎃 Join Our Spooky Newsletter
+            </h3>
+            <p className="text-white/90 mb-6">
+              Be the first to know about future Monster Ball events and special announcements!
+            </p>
+            <Button className="bg-white text-background hover:bg-white/90" onClick={() => window.open('mailto:hello@halloweenparty.ee?subject=Newsletter Signup', '_blank')}>
+              Subscribe to Updates
+            </Button>
           </div>
         </div>
 
