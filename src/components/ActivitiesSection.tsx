@@ -1,28 +1,32 @@
 import { Gamepad2, Sparkles, Palette, Star } from "lucide-react";
 import activitiesImage from "@/assets/halloween-activities.jpg";
+import eyeballPongIcon from "@/assets/eyeball-pong-icon.png";
+import crystalBallIcon from "@/assets/crystal-ball-icon.png";
+import tattooStationIcon from "@/assets/tattoo-station-icon.png";
+import monsterMakingIcon from "@/assets/monster-making-icon.png";
 
 const ActivitiesSection = () => {
   const activities = [
     {
-      icon: "🎯",
+      icon: eyeballPongIcon,
       title: "Eyeball Pong",
       description: "Test your aim with our spooky twist on beer pong! Family-friendly version with halloween prizes.",
       color: "text-halloween-orange"
     },
     {
-      icon: "🔮",
+      icon: crystalBallIcon,
       title: "Witches Brew Fortunes",
       description: "Discover your Halloween destiny with mystical fortune telling and magical brew.",
       color: "text-halloween-purple"
     },
     {
-      icon: "🎨",
+      icon: tattooStationIcon,
       title: "Halloween Tattoo Station",
       description: "Get temporary spooky tattoos! Monsters, pumpkins, and magical designs for all ages.",
       color: "text-halloween-green"
     },
     {
-      icon: "🧟",
+      icon: monsterMakingIcon,
       title: "Monster Making Station",
       description: "Create your own friendly monster! Craft activities where imagination comes to life.",
       color: "text-halloween-pink"
@@ -84,8 +88,12 @@ const ActivitiesSection = () => {
           {activities.map((activity, index) => (
             <div key={index} className="group animate-fade-in-up" style={{animationDelay: `${index * 0.1}s`}}>
               <div className="activity-card text-center h-full">
-                <div className="text-6xl mb-4 group-hover:animate-bounce-halloween">
-                  {activity.icon}
+                <div className="mb-4 group-hover:animate-bounce-halloween">
+                  <img 
+                    src={activity.icon} 
+                    alt={`${activity.title} icon`}
+                    className="w-16 h-16 mx-auto"
+                  />
                 </div>
                 <h3 className={`text-xl font-bold mb-3 ${activity.color}`}>
                   {activity.title}
