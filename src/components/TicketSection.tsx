@@ -96,7 +96,7 @@ const TicketSection = () => {
           animationDelay: `${index * 0.2}s`
         }}>
               {ticket.popular && <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 z-10">
-                  <div className="bg-gradient-to-r from-halloween-orange to-primary text-white rounded-full flex items-center justify-center gap-2 font-bold text-sm md:text-base shadow-lg border-2 border-white/20 px-[42px] py-0">
+                  <div className="bg-gradient-to-r from-halloween-orange to-primary text-white rounded-full flex items-center justify-center gap-2 font-bold text-sm md:text-base shadow-lg border-2 border-white/20 px-8 py-2 whitespace-nowrap">
                     <Star size={18} className="animate-pulse" />
                     {t('tickets.mostPopular')}
                     <Star size={18} className="animate-pulse" />
