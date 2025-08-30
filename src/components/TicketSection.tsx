@@ -162,7 +162,7 @@ const TicketSection = () => {
           
           <div className="mt-8 p-6 bg-gradient-accent rounded-xl text-center">
             <h4 className="font-bold text-white text-xl mb-2">
-              🎟️ Secure Online Ticketing via Fienta
+              🎟️ Secure Online Ticketing
             </h4>
             <p className="text-white/90">
               Safe, secure payment processing. Tickets delivered instantly via email. 
