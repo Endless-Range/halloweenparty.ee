@@ -18,7 +18,7 @@ const ActivitiesSection = () => {
     {
       icon: "🎨",
       title: "Halloween Tattoo Station",
-      description: "Get temporary spooky tattoos! Friendly monsters, pumpkins, and magical designs for all ages.",
+      description: "Get temporary spooky tattoos! Monsters, pumpkins, and magical designs for all ages.",
       color: "text-halloween-green"
     },
     {
