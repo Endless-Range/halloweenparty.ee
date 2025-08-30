@@ -1,17 +1,11 @@
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/monster-ball-hero.jpg";
 import { Calendar, Clock, MapPin } from "lucide-react";
-
 const HeroSection = () => {
-  return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+  return <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
-        <img 
-          src={heroImage} 
-          alt="Monster Ball Halloween celebration with friendly monsters and decorations"
-          className="w-full h-full object-cover"
-        />
+        <img src={heroImage} alt="Monster Ball Halloween celebration with friendly monsters and decorations" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background/90" />
       </div>
 
@@ -19,8 +13,12 @@ const HeroSection = () => {
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <div className="absolute top-20 left-10 text-6xl animate-float-spooky">🎃</div>
         <div className="absolute top-32 right-16 text-4xl animate-bounce-halloween">🦇</div>
-        <div className="absolute bottom-40 left-20 text-5xl animate-float-spooky" style={{animationDelay: '1s'}}>👻</div>
-        <div className="absolute top-40 left-1/3 text-3xl animate-bounce-halloween" style={{animationDelay: '2s'}}>🕷️</div>
+        <div className="absolute bottom-40 left-20 text-5xl animate-float-spooky" style={{
+        animationDelay: '1s'
+      }}>👻</div>
+        <div className="absolute top-40 left-1/3 text-3xl animate-bounce-halloween" style={{
+        animationDelay: '2s'
+      }}>🕷️</div>
       </div>
 
       {/* Main Content */}
@@ -30,9 +28,7 @@ const HeroSection = () => {
           <h1 className="text-7xl md:text-9xl font-halloween gradient-text mb-4 animate-glow-pulse">
             Monster Ball
           </h1>
-          <p className="text-3xl md:text-4xl text-secondary font-semibold mb-2">
-            KolliBall 2025
-          </p>
+          <p className="text-3xl md:text-4xl text-secondary font-semibold mb-2">2025</p>
           <p className="text-xl md:text-2xl text-foreground/90 italic">
             A Fang-tastic Family Halloween Celebration
           </p>
@@ -56,16 +52,10 @@ const HeroSection = () => {
 
         {/* Primary CTA */}
         <div className="space-y-4">
-          <Button 
-            size="lg"
-            className="btn-hero text-2xl px-12 py-6 animate-glow-pulse"
-            onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}
-          >
+          <Button size="lg" className="btn-hero text-2xl px-12 py-6 animate-glow-pulse" onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}>
             🎟️ Get Your Tickets Now!
           </Button>
-          <p className="text-muted-foreground">
-            Early Bird Prices Available • Family-Friendly • LGBTQ+ Inclusive
-          </p>
+          <p className="text-muted-foreground">Early Bird Prices Available • Fun for All Ages</p>
         </div>
 
         {/* Language Toggle */}
@@ -81,8 +71,6 @@ const HeroSection = () => {
         <div className="text-primary text-2xl">👇</div>
         <p className="text-sm text-muted-foreground mt-2">Scroll for more spooky details</p>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default HeroSection;
