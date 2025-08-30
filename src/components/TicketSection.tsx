@@ -1,45 +1,56 @@
 import { Button } from "@/components/ui/button";
 import { Check, Clock, Star } from "lucide-react";
 import { useState } from "react";
-
 const TicketSection = () => {
   const [withCostume, setWithCostume] = useState(true);
-
   const pricingData = {
     "Early Bird": {
-      adults: { with: "€12", without: "€15" },
-      kids: { with: "€10", without: "€12" }
+      adults: {
+        with: "€12",
+        without: "€15"
+      },
+      kids: {
+        with: "€10",
+        without: "€12"
+      }
     },
     "Regular": {
-      adults: { with: "€15", without: "€18" },
-      kids: { with: "€13", without: "€15" }
+      adults: {
+        with: "€15",
+        without: "€18"
+      },
+      kids: {
+        with: "€13",
+        without: "€15"
+      }
     },
     "Door": {
-      adults: { with: "€20", without: "€25" },
-      kids: { with: "€15", without: "€20" }
+      adults: {
+        with: "€20",
+        without: "€25"
+      },
+      kids: {
+        with: "€15",
+        without: "€20"
+      }
     }
   };
-
-  const getTicketTypes = () => [
-    {
-      name: "Early Bird",
-      description: "Limited time offer",
-      popular: true,
-      savings: withCostume ? "Best Value!" : "Save Early!"
-    },
-    {
-      name: "Regular",
-      description: "Standard pricing",
-      popular: false,
-      savings: withCostume ? "Great Deal!" : ""
-    },
-    {
-      name: "Door",
-      description: "Day of event",
-      popular: false,
-      savings: ""
-    }
-  ];
+  const getTicketTypes = () => [{
+    name: "Early Bird",
+    description: "Limited time offer",
+    popular: true,
+    savings: withCostume ? "Best Value!" : "Save Early!"
+  }, {
+    name: "Regular",
+    description: "Standard pricing",
+    popular: false,
+    savings: withCostume ? "Great Deal!" : ""
+  }, {
+    name: "Door",
+    description: "Day of event",
+    popular: false,
+    savings: ""
+  }];
   return <section className="py-20 section-spooky relative overflow-hidden">
       {/* Floating Halloween Elements */}
       <div className="absolute inset-0 pointer-events-none opacity-10">
@@ -65,17 +76,8 @@ const TicketSection = () => {
           <div className="bg-card rounded-xl p-6 max-w-md mx-auto mb-8">
             <div className="flex items-center justify-center gap-4">
               <span className="text-lg font-semibold">Costume Discount:</span>
-              <button
-                onClick={() => setWithCostume(!withCostume)}
-                className={`relative inline-flex h-8 w-14 items-center rounded-full transition-colors ${
-                  withCostume ? 'bg-halloween-orange' : 'bg-muted'
-                }`}
-              >
-                <span
-                  className={`inline-block h-6 w-6 transform rounded-full bg-white transition-transform ${
-                    withCostume ? 'translate-x-7' : 'translate-x-1'
-                  }`}
-                />
+              <button onClick={() => setWithCostume(!withCostume)} className={`relative inline-flex h-8 w-14 items-center rounded-full transition-colors ${withCostume ? 'bg-halloween-orange' : 'bg-muted'}`}>
+                <span className={`inline-block h-6 w-6 transform rounded-full bg-white transition-transform ${withCostume ? 'translate-x-7' : 'translate-x-1'}`} />
               </button>
               <span className={`text-lg ${withCostume ? 'text-halloween-green font-bold' : 'text-muted-foreground'}`}>
                 {withCostume ? 'With Costume' : 'No Costume'}
@@ -86,19 +88,16 @@ const TicketSection = () => {
 
         {/* Pricing Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-16">
-          {getTicketTypes().map((ticket, index) => (
-            <div key={index} className={`pricing-card group animate-fade-in-up ${ticket.popular ? 'featured' : ''}`} style={{
-              animationDelay: `${index * 0.2}s`
-            }}>
-              {ticket.popular && (
-                <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 z-10">
-                  <div className="bg-gradient-to-r from-halloween-orange to-primary text-white px-8 py-3 rounded-full flex items-center gap-2 font-bold text-sm md:text-base shadow-lg border-2 border-white/20">
+          {getTicketTypes().map((ticket, index) => <div key={index} className={`pricing-card group animate-fade-in-up ${ticket.popular ? 'featured' : ''}`} style={{
+          animationDelay: `${index * 0.2}s`
+        }}>
+              {ticket.popular && <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 z-10">
+                  <div className="bg-gradient-to-r from-halloween-orange to-primary text-white py-3 rounded-full flex items-center gap-2 font-bold text-sm md:text-base shadow-lg border-2 border-white/20 px-[10px]">
                     <Star size={18} className="animate-pulse" />
                     Most Popular
                     <Star size={18} className="animate-pulse" />
                   </div>
-                </div>
-              )}
+                </div>}
 
               <div className="text-center mb-6">
                 <h3 className="text-2xl font-bold text-foreground mb-2">{ticket.name}</h3>
@@ -124,9 +123,7 @@ const TicketSection = () => {
                   </div>
                 </div>
 
-                {ticket.savings && (
-                  <div className="text-halloween-green font-semibold text-sm">{ticket.savings}</div>
-                )}
+                {ticket.savings && <div className="text-halloween-green font-semibold text-sm">{ticket.savings}</div>}
               </div>
 
               <ul className="space-y-3 mb-8">
@@ -140,15 +137,10 @@ const TicketSection = () => {
                 </li>
               </ul>
 
-              <Button 
-                className={`w-full ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80'} group-hover:scale-105 transition-transform`} 
-                size="lg" 
-                onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}
-              >
+              <Button className={`w-full ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80'} group-hover:scale-105 transition-transform`} size="lg" onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}>
                 Choose This Ticket 🎃
               </Button>
-            </div>
-          ))}
+            </div>)}
         </div>
 
         {/* Additional Info */}
