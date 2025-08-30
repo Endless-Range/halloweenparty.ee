@@ -136,14 +136,14 @@ const ContactSection = () => {
 
             {/* Newsletter Signup */}
             <div className="bg-gradient-accent rounded-xl p-6 text-center">
-              <h3 className="text-xl font-bold text-background mb-3">
+              <h3 className="text-xl font-bold text-white mb-3">
                 🎃 Join Our Spooky Newsletter
               </h3>
-              <p className="text-background/90 text-sm mb-4">
+              <p className="text-white/90 text-sm mb-4">
                 Be the first to know about future Monster Ball events and special announcements!
               </p>
               <Button 
-                className="bg-background text-foreground hover:bg-background/90"
+                className="bg-white text-background hover:bg-white/90"
                 onClick={() => window.open('mailto:hello@halloweenparty.ee?subject=Newsletter Signup', '_blank')}
               >
                 Subscribe to Updates

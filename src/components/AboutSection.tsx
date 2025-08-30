@@ -71,14 +71,14 @@ const AboutSection = () => {
         {/* Call to Action */}
         <div className="text-center mt-16 animate-fade-in-up">
           <div className="bg-gradient-accent p-8 rounded-2xl max-w-4xl mx-auto">
-            <h3 className="text-3xl font-bold text-background mb-4">
+            <h3 className="text-3xl font-bold text-white mb-4">
               Ready to Join Our Monster Family?
             </h3>
-            <p className="text-lg text-background/90 mb-6">
+            <p className="text-lg text-white/90 mb-6">
               Whether you&apos;re new to Tallinn or a longtime resident, whether you have little ones 
               or are young at heart yourself - there&apos;s a place for you at Monster Ball!
             </p>
-            <div className="flex flex-wrap justify-center gap-4 text-sm font-medium text-background/80">
+            <div className="flex flex-wrap justify-center gap-4 text-sm font-medium text-white/90">
               <span className="flex items-center gap-1">
                 ✨ All Ages Welcome
               </span>
