@@ -139,28 +139,7 @@ const VenueSection = () => {
         </div>
 
         {/* Safety Notice */}
-        <div className="mt-16 bg-card rounded-2xl p-8 text-center max-w-4xl mx-auto">
-          <h3 className="text-2xl font-bold gradient-text mb-4">
-            🛡️ Safety & Comfort First
-          </h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-muted-foreground">
-            <div>
-              <div className="text-2xl mb-2">🏥</div>
-              <h4 className="font-semibold text-foreground mb-2">First Aid Available</h4>
-              <p className="text-sm">Trained staff on-site for any minor bumps or scares</p>
-            </div>
-            <div>
-              <div className="text-2xl mb-2">👨‍👩‍👧‍👦</div>
-              <h4 className="font-semibold text-foreground mb-2">Family-Supervised</h4>
-              <p className="text-sm">Adults must accompany children under 12 at all times</p>
-            </div>
-            <div>
-              <div className="text-2xl mb-2">🚭</div>
-              <h4 className="font-semibold text-foreground mb-2">Family-Friendly Environment</h4>
-              <p className="text-sm">Smoke-free space during event hours</p>
-            </div>
-          </div>
-        </div>
+        
       </div>
     </section>;
 };
