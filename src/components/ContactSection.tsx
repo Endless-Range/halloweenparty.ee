@@ -71,29 +71,9 @@ const ContactSection = () => {
                   </div>
                 </div>
 
-                <div className="flex items-center gap-4">
-                  <div className="bg-secondary/20 p-3 rounded-full">
-                    <MessageSquare className="text-secondary" size={24} />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground">Quick Questions</h4>
-                    <p className="text-muted-foreground text-sm">
-                      DM us on social media for quick responses
-                    </p>
-                  </div>
-                </div>
+                
 
-                <div className="flex items-center gap-4">
-                  <div className="bg-halloween-green/20 p-3 rounded-full">
-                    <Phone className="text-halloween-green" size={24} />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground">Event Day Support</h4>
-                    <p className="text-muted-foreground text-sm">
-                      Emergency contact available November 1st
-                    </p>
-                  </div>
-                </div>
+                
               </div>
             </div>
 
