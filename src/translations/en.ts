@@ -36,7 +36,7 @@ export const en = {
   "about.cta.costume": "🎭 Costume Contest",
 
   "activities.title": "Spook-tacular Activities",
-  "activities.subtitle": "From crafty monster-making to mystical fortune telling - we've got thrills and chills for every age!",
+  "activities.subtitle": "From live performances & costume contests, to crafty monster-making and mystical fortune telling - we've got thrills and chills for every age!",
   "activities.entertainment.title": "Live Entertainment",
   "activities.contest.title": "Costume Contest Categories",
   "activities.contest.prizes": "Prizes for all categories! Every participant gets a special Monster Ball treat 🎁",
