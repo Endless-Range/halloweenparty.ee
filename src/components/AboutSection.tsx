@@ -1,18 +1,12 @@
 import { Heart, Users, Sparkles } from "lucide-react";
-
 const AboutSection = () => {
-  return (
-    <section className="py-20 section-spooky">
+  return <section className="py-20 section-spooky">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 animate-fade-in-up">
           <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6">
             Join Our Spook-tacular Family
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Welcome to Tallinn&apos;s most inclusive Halloween celebration! Monster Ball brings together 
-            expat families, rainbow families, and the entire LGBTQ+ community for an unforgettable 
-            day of spooky fun that everyone can enjoy.
-          </p>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">Welcome to Tallinn's most inclusive Halloween celebration! Monster Ball brings together families of all colors, shapes and sizes for an unforgettable day of spooky fun that everyone can enjoy.</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-6xl mx-auto">
@@ -95,8 +89,6 @@ const AboutSection = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default AboutSection;
