@@ -23,6 +23,7 @@ const VenueSection = () => {
                   <h3 className="text-2xl font-bold text-foreground mb-2">Location</h3>
                   <p className="text-lg text-muted-foreground mb-2">
                     The Krypt Spooky Bar<br />
+                    Pärnu mnt. 19, 10141 Tallinn<br />
                     Tallinn, Estonia
                   </p>
                   <p className="text-muted-foreground">
