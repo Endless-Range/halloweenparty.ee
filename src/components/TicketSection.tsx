@@ -20,7 +20,7 @@ const TicketSection = () => {
     }
   };
 
-  const ticketTypes = [
+  const getTicketTypes = () => [
     {
       name: "Early Bird",
       description: "Limited time offer",
@@ -86,7 +86,7 @@ const TicketSection = () => {
 
         {/* Pricing Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-16">
-          {ticketTypes.map((ticket, index) => (
+          {getTicketTypes().map((ticket, index) => (
             <div key={index} className={`pricing-card group animate-fade-in-up ${ticket.popular ? 'featured' : ''}`} style={{
               animationDelay: `${index * 0.2}s`
             }}>
