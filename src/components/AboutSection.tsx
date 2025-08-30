@@ -3,7 +3,7 @@ const AboutSection = () => {
   return <section className="py-20 section-spooky">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 animate-fade-in-up">
-          <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6">
+          <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6 py-[10px]">
             Join Our Spook-tacular Family
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">Welcome to Tallinn's most inclusive Halloween celebration! Monster Ball brings together families of all colors, shapes and sizes for an unforgettable day of spooky fun that everyone can enjoy.</p>

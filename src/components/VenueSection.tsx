@@ -4,7 +4,7 @@ const VenueSection = () => {
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in-up">
-          <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6">
+          <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6 py-[10px]">
             The Krypt Spooky Bar
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
@@ -23,7 +23,6 @@ const VenueSection = () => {
                   <h3 className="text-2xl font-bold text-foreground mb-2">Location</h3>
                   <p className="text-lg text-muted-foreground mb-2">
                     The Krypt Spooky Bar<br />
-                    Pärnu mnt. 19, 10141 Tallinn<br />
                     Tallinn, Estonia
                   </p>
                   <p className="text-muted-foreground">
