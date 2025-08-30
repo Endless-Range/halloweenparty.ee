@@ -19,7 +19,6 @@ const Navigation = () => {
 
   const navItems = [
     { name: t('nav.home'), href: '#hero' },
-    { name: t('nav.about'), href: '#about' },
     { name: t('nav.activities'), href: '#activities' },
     { name: t('nav.tickets'), href: '#tickets' },
     { name: t('nav.venue'), href: '#venue' },

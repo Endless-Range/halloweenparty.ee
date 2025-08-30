@@ -1,5 +1,4 @@
 import HeroSection from "@/components/HeroSection";
-import AboutSection from "@/components/AboutSection";
 import ActivitiesSection from "@/components/ActivitiesSection";
 import TicketSection from "@/components/TicketSection";
 import VenueSection from "@/components/VenueSection";
@@ -18,11 +17,6 @@ const Index = () => {
       {/* Hero Section */}
       <section id="hero">
         <HeroSection />
-      </section>
-
-      {/* About Section */}
-      <section id="about">
-        <AboutSection />
       </section>
 
       {/* Activities Section */}
