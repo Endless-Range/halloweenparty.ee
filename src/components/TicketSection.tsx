@@ -1,61 +1,39 @@
-
 import { Button } from "@/components/ui/button";
 import { Check, Star, Clock } from "lucide-react";
-
 const TicketSection = () => {
-  const ticketTypes = [
-    {
-      name: "Early Bird Adult",
-      price: "€15",
-      originalPrice: "€20",
-      description: "Ages 18+",
-      features: [
-        "All activities included",
-        "Costume contest entry",
-        "Welcome drink",
-        "Priority seating"
-      ],
-      popular: false,
-      savings: "Save €5!"
-    },
-    {
-      name: "Early Bird Family Pack",
-      price: "€40",
-      originalPrice: "€55",
-      description: "2 Adults + 2 Kids",
-      features: [
-        "Perfect for families",
-        "All activities included",
-        "Costume contest entries",
-        "Family photo session",
-        "Kids activity pack"
-      ],
-      popular: true,
-      savings: "Save €15!"
-    },
-    {
-      name: "Kids Ticket",  
-      price: "€8",
-      originalPrice: "€12",
-      description: "Ages 4-17",
-      features: [
-        "All activities included",
-        "Age-appropriate contests",
-        "Monster making kit",
-        "Halloween treats"
-      ],
-      popular: false,
-      savings: "Save €4!"
-    }
-  ];
-
-  return (
-    <section className="py-20 section-spooky relative overflow-hidden">
+  const ticketTypes = [{
+    name: "Early Bird Adult",
+    price: "€15",
+    originalPrice: "€20",
+    description: "Ages 18+",
+    features: ["All activities included", "Costume contest entry", "Welcome drink", "Priority seating"],
+    popular: false,
+    savings: "Save €5!"
+  }, {
+    name: "Early Bird Family Pack",
+    price: "€40",
+    originalPrice: "€55",
+    description: "2 Adults + 2 Kids",
+    features: ["Perfect for families", "All activities included", "Costume contest entries", "Family photo session", "Kids activity pack"],
+    popular: true,
+    savings: "Save €15!"
+  }, {
+    name: "Kids Ticket",
+    price: "€8",
+    originalPrice: "€12",
+    description: "Ages 4-17",
+    features: ["All activities included", "Age-appropriate contests", "Monster making kit", "Halloween treats"],
+    popular: false,
+    savings: "Save €4!"
+  }];
+  return <section className="py-20 section-spooky relative overflow-hidden">
       {/* Floating Halloween Elements */}
       <div className="absolute inset-0 pointer-events-none opacity-10">
         <div className="absolute top-20 right-10 text-6xl animate-float-spooky">🎫</div>
         <div className="absolute bottom-20 left-10 text-5xl animate-bounce-halloween">💰</div>
-        <div className="absolute top-1/2 right-1/4 text-4xl animate-float-spooky" style={{animationDelay: '1s'}}>⭐</div>
+        <div className="absolute top-1/2 right-1/4 text-4xl animate-float-spooky" style={{
+        animationDelay: '1s'
+      }}>⭐</div>
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
@@ -83,21 +61,16 @@ const TicketSection = () => {
 
         {/* Pricing Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-16">
-          {ticketTypes.map((ticket, index) => (
-            <div 
-              key={index} 
-              className={`pricing-card group animate-fade-in-up ${ticket.popular ? 'featured' : ''}`}
-              style={{animationDelay: `${index * 0.2}s`}}
-            >
-              {ticket.popular && (
-                <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
+          {ticketTypes.map((ticket, index) => <div key={index} className={`pricing-card group animate-fade-in-up ${ticket.popular ? 'featured' : ''}`} style={{
+          animationDelay: `${index * 0.2}s`
+        }}>
+              {ticket.popular && <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
                   <div className="bg-primary text-primary-foreground px-6 py-2 rounded-full flex items-center gap-2 font-bold">
                     <Star size={16} />
                     Most Popular
                     <Star size={16} />
                   </div>
-                </div>
-              )}
+                </div>}
 
               <div className="text-center mb-6">
                 <h3 className="text-2xl font-bold text-foreground mb-2">{ticket.name}</h3>
@@ -115,23 +88,16 @@ const TicketSection = () => {
               </div>
 
               <ul className="space-y-3 mb-8">
-                {ticket.features.map((feature, featureIndex) => (
-                  <li key={featureIndex} className="flex items-start gap-3">
+                {ticket.features.map((feature, featureIndex) => <li key={featureIndex} className="flex items-start gap-3">
                     <Check className="text-halloween-green flex-shrink-0 mt-0.5" size={18} />
                     <span className="text-muted-foreground">{feature}</span>
-                  </li>
-                ))}
+                  </li>)}
               </ul>
 
-              <Button 
-                className={`w-full ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80'} group-hover:scale-105 transition-transform`}
-                size="lg"
-                onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}
-              >
+              <Button className={`w-full ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80'} group-hover:scale-105 transition-transform`} size="lg" onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}>
                 Choose This Ticket 🎃
               </Button>
-            </div>
-          ))}
+            </div>)}
         </div>
 
         {/* Additional Info */}
@@ -143,9 +109,9 @@ const TicketSection = () => {
             <div>
               <h4 className="font-semibold text-foreground mb-3">🎭 Costume Policy</h4>
               <ul className="space-y-2 text-sm">
-                <li>• Costumes encouraged but not required</li>
+                <li>• Discount when wearing a costume</li>
                 <li>• Family-friendly themes only</li>
-                <li>• No weapons or scary masks for kids areas</li>
+                
                 <li>• Costume contest prizes available!</li>
               </ul>
             </div>
@@ -155,7 +121,7 @@ const TicketSection = () => {
                 <li>• Kids under 4: FREE admission</li>
                 <li>• Ages 4-17: Kids pricing</li>
                 <li>• Adults must accompany children under 12</li>
-                <li>• Activities suitable for all ages</li>
+                
               </ul>
             </div>
           </div>
@@ -173,11 +139,7 @@ const TicketSection = () => {
 
         {/* Final CTA */}
         <div className="text-center mt-12">
-          <Button 
-            size="lg"
-            className="btn-hero text-xl px-10 py-4"
-            onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}
-          >
+          <Button size="lg" className="btn-hero text-xl px-10 py-4" onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}>
             🎃 Buy Monster Ball Tickets Now!
           </Button>
           <p className="text-muted-foreground mt-4">
@@ -185,8 +147,6 @@ const TicketSection = () => {
           </p>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default TicketSection;
