@@ -38,16 +38,19 @@ const TicketSection = () => {
     }
   };
   const getTicketTypes = () => [{
+    key: "Early Bird",
     name: t('tickets.early.name'),
     description: t('tickets.early.description'),
     popular: true,
     savings: withCostume ? t('tickets.early.bestValue') : t('tickets.early.saveEarly')
   }, {
+    key: "Regular",
     name: t('tickets.regular.name'),
     description: t('tickets.regular.description'),
     popular: false,
     savings: withCostume ? t('tickets.regular.greatDeal') : ""
   }, {
+    key: "Door",
     name: t('tickets.door.name'),
     description: t('tickets.door.description'),
     popular: false,
@@ -107,7 +110,7 @@ const TicketSection = () => {
                   <h4 className="text-lg font-semibold text-foreground mb-2">{t('tickets.adults')}</h4>
                   <div className="flex items-center justify-center gap-3">
                     <span className="text-4xl font-bold text-primary">
-                      {withCostume ? pricingData[ticket.name as keyof typeof pricingData].adults.with : pricingData[ticket.name as keyof typeof pricingData].adults.without}
+                      {withCostume ? pricingData[ticket.key as keyof typeof pricingData].adults.with : pricingData[ticket.key as keyof typeof pricingData].adults.without}
                     </span>
                   </div>
                 </div>
@@ -117,7 +120,7 @@ const TicketSection = () => {
                   <h4 className="text-lg font-semibold text-foreground mb-2">{t('tickets.kids')}</h4>
                   <div className="flex items-center justify-center gap-3">
                     <span className="text-3xl font-bold text-primary">
-                      {withCostume ? pricingData[ticket.name as keyof typeof pricingData].kids.with : pricingData[ticket.name as keyof typeof pricingData].kids.without}
+                      {withCostume ? pricingData[ticket.key as keyof typeof pricingData].kids.with : pricingData[ticket.key as keyof typeof pricingData].kids.without}
                     </span>
                   </div>
                 </div>
