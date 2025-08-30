@@ -88,12 +88,21 @@ const ActivitiesSection = () => {
         </div>
 
         {/* Costume Contest Section */}
+        <div className="text-center mb-12">
+          <h3 className="text-4xl font-halloween gradient-text mb-4">
+            {t('activities.contest.mainTitle')}
+          </h3>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+            {t('activities.contest.subtitle')}
+          </p>
+        </div>
+        
         <div className="bg-gradient-accent rounded-2xl p-8 text-center mb-20">
           <div className="flex items-center justify-center gap-4 mb-6">
             <Star className="text-white" size={32} />
-            <h3 className="text-3xl font-bold text-white">
-              {t('activities.contest.title')}
-            </h3>
+            <h4 className="text-3xl font-bold text-white">
+              {t('activities.contest.categoriesTitle')}
+            </h4>
             <Star className="text-white" size={32} />
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4 text-white/90 font-medium">
