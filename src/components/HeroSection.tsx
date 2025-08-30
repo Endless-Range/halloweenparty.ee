@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/monster-ball-hero.jpg";
+import heroImage from "@/assets/monster-ball-hero-blue-orb.jpg";
 import { Calendar, Clock, MapPin } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 const HeroSection = () => {
