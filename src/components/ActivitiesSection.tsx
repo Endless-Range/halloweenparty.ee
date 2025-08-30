@@ -113,7 +113,7 @@ const ActivitiesSection = () => {
             </h3>
             <Star className="text-white" size={32} />
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-4 text-white/90 font-medium">
+          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4 text-white/90 font-medium">
             <div className="bg-white/20 rounded-lg p-3">
               <div className="text-2xl mb-2">👶</div>
               Little Monster<br />(0-7 years)
@@ -129,6 +129,14 @@ const ActivitiesSection = () => {
             <div className="bg-white/20 rounded-lg p-3">
               <div className="text-2xl mb-2">😂</div>
               Funniest<br />Costume
+            </div>
+            <div className="bg-white/20 rounded-lg p-3">
+              <div className="text-2xl mb-2">✨</div>
+              Best Original<br />Costume
+            </div>
+            <div className="bg-white/20 rounded-lg p-3">
+              <div className="text-2xl mb-2">👨‍👩‍👧‍👦</div>
+              Family/Couple<br />Costume
             </div>
             <div className="bg-white/20 rounded-lg p-3">
               <div className="text-2xl mb-2">🏆</div>
