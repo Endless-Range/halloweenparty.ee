@@ -51,7 +51,7 @@ const TicketSection = () => {
     popular: false,
     savings: ""
   }];
-  return <section className="py-20 section-spooky relative overflow-hidden">
+  return <section className="section-spooky relative overflow-hidden py-[40px]">
       {/* Floating Halloween Elements */}
       <div className="absolute inset-0 pointer-events-none opacity-10">
         <div className="absolute top-20 right-10 text-6xl animate-float-spooky">🎫</div>
