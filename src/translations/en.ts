@@ -1,4 +1,4 @@
-{
+export const en = {
   "nav.home": "Home",
   "nav.about": "About",
   "nav.activities": "Activities",
@@ -34,4 +34,4 @@
   "about.cta.lgbtq": "🏳️‍🌈 LGBTQ+ Friendly",
   "about.cta.expat": "🌍 Expat Community",
   "about.cta.costume": "🎭 Costume Contest"
-}
+};

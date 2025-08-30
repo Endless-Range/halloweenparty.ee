@@ -1,4 +1,4 @@
-{
+export const ee = {
   "nav.home": "Avaleht",
   "nav.about": "Meist",
   "nav.activities": "Tegevused",
@@ -34,4 +34,4 @@
   "about.cta.lgbtq": "🏳️‍🌈 LGBTQ+ Sõbralik",
   "about.cta.expat": "🌍 Välismaalaste Kogukond",
   "about.cta.costume": "🎭 Kostüümikonkurss"
-}
+};
