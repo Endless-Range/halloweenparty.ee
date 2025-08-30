@@ -39,7 +39,7 @@ const TicketSection = () => {
       <div className="container mx-auto px-4 relative z-10">
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in-up">
-          <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6">
+          <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6 px-0 py-[10px]">
             Get Your Tickets
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
