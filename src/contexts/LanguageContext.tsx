@@ -9,7 +9,13 @@ interface LanguageContextType {
   t: (key: string) => string;
 }
 
-const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
+const defaultValue: LanguageContextType = {
+  language: 'ee',
+  setLanguage: () => {},
+  t: (key: string) => key
+};
+
+const LanguageContext = createContext<LanguageContextType>(defaultValue);
 
 // Detect browser language with Estonian fallback
 const detectBrowserLanguage = (): Language => {
@@ -33,6 +39,7 @@ interface LanguageProviderProps {
 }
 
 export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) => {
+  console.log('LanguageProvider: Initializing provider');
   const [language, setLanguageState] = useState<Language>(() => detectBrowserLanguage());
 
   const setLanguage = (lang: Language) => {
@@ -51,6 +58,8 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
     t
   };
 
+  console.log('LanguageProvider: Rendering provider with value:', value);
+  
   return (
     <LanguageContext.Provider value={value}>
       {children}
@@ -59,9 +68,8 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
 };
 
 export const useLanguage = () => {
+  console.log('useLanguage: Hook called');
   const context = useContext(LanguageContext);
-  if (!context) {
-    throw new Error('useLanguage must be used within a LanguageProvider');
-  }
+  console.log('useLanguage: Context value:', context);
   return context;
 };
