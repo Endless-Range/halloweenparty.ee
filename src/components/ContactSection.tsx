@@ -146,24 +146,7 @@ const ContactSection = () => {
               </div>)}
 
             {/* Special Accommodations */}
-            <div className="bg-card border-2 border-halloween-green/30 rounded-xl p-6">
-              <div className="flex items-center gap-2 mb-4">
-                <span className="text-2xl">♿</span>
-                <h4 className="text-lg font-bold text-foreground">Need Special Accommodations?</h4>
-              </div>
-              <p className="text-muted-foreground text-sm mb-4">
-                We want everyone to enjoy Monster Ball! Contact us about:
-              </p>
-              <ul className="text-sm text-muted-foreground space-y-1 mb-4">
-                <li>• Dietary restrictions or allergies</li>
-                <li>• Accessibility needs</li>
-                <li>• Sensory accommodations</li>
-                <li>• Large group bookings</li>
-              </ul>
-              <Button variant="outline" size="sm" onClick={() => window.open('mailto:accessibility@halloweenparty.ee', '_blank')}>
-                Contact Accessibility Team
-              </Button>
-            </div>
+            
           </div>
         </div>
 
