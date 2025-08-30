@@ -61,15 +61,15 @@ const ActivitiesSection = () => {
         </div>
 
         {/* Drag Performances Section - Featured First */}
-        <div className="bg-gradient-accent rounded-3xl p-12 mb-20 text-center">
+        <div className="rounded-3xl p-12 mb-20 text-center">
           <div className="flex items-center justify-center gap-4 mb-6">
             <div className="text-5xl">🎭</div>
-            <h3 className="text-4xl font-halloween text-white">
+            <h3 className="text-4xl font-halloween gradient-text">
               {t('activities.drag.expandedTitle')}
             </h3>
             <div className="text-5xl">🎭</div>
           </div>
-          <p className="text-xl text-white/90 max-w-4xl mx-auto mb-8 leading-relaxed">
+          <p className="text-xl text-muted-foreground max-w-4xl mx-auto mb-8 leading-relaxed">
             {t('activities.drag.expandedDescription')}
           </p>
           
