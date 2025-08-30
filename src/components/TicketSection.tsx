@@ -1,0 +1,191 @@
+import { Button } from "@/components/ui/button";
+import { Check, Star, Clock } from "lucide-react";
+
+const TicketSection = () => {
+  const ticketTypes = [
+    {
+      name: "Early Bird Adult",
+      price: "€15",
+      originalPrice: "€20",
+      description: "Ages 18+",
+      features: [
+        "All activities included",
+        "Costume contest entry",
+        "Welcome drink",
+        "Priority seating"
+      ],
+      popular: false,
+      savings: "Save €5!"
+    },
+    {
+      name: "Early Bird Family Pack",
+      price: "€40",
+      originalPrice: "€55",
+      description: "2 Adults + 2 Kids",
+      features: [
+        "Perfect for families",
+        "All activities included",
+        "Costume contest entries",
+        "Family photo session",
+        "Kids activity pack"
+      ],
+      popular: true,
+      savings: "Save €15!"
+    },
+    {
+      name: "Kids Ticket",  
+      price: "€8",
+      originalPrice: "€12",
+      description: "Ages 4-17",
+      features: [
+        "All activities included",
+        "Age-appropriate contests",
+        "Monster making kit",
+        "Halloween treats"
+      ],
+      popular: false,
+      savings: "Save €4!"
+    }
+  ];
+
+  return (
+    <section className="py-20 section-spooky relative overflow-hidden">
+      {/* Floating Halloween Elements */}
+      <div className="absolute inset-0 pointer-events-none opacity-10">
+        <div className="absolute top-20 right-10 text-6xl animate-float-spooky">🎫</div>
+        <div className="absolute bottom-20 left-10 text-5xl animate-bounce-halloween">💰</div>
+        <div className="absolute top-1/2 right-1/4 text-4xl animate-float-spooky" style={{animationDelay: '1s'}}>⭐</div>
+      </div>
+
+      <div className="container mx-auto px-4 relative z-10">
+        {/* Section Header */}
+        <div className="text-center mb-16 animate-fade-in-up">
+          <h2 className="text-5xl md:text-6xl font-halloween gradient-text mb-6">
+            Get Your Tickets
+          </h2>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
+            Secure your spot at Tallinn&apos;s most magical Halloween celebration! 
+            Early bird pricing available for a limited time.
+          </p>
+          
+          {/* Early Bird Notice */}
+          <div className="bg-halloween-orange/20 border border-halloween-orange/30 rounded-xl p-4 max-w-2xl mx-auto">
+            <div className="flex items-center justify-center gap-3 text-halloween-orange">
+              <Clock size={24} />
+              <span className="font-bold text-lg">Early Bird Special Ends Soon!</span>
+            </div>
+            <p className="text-foreground/80 mt-2">
+              Save up to €15 on family tickets. Regular prices apply after October 15th.
+            </p>
+          </div>
+        </div>
+
+        {/* Pricing Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-16">
+          {ticketTypes.map((ticket, index) => (
+            <div 
+              key={index} 
+              className={`pricing-card group animate-fade-in-up ${ticket.popular ? 'featured' : ''}`}
+              style={{animationDelay: `${index * 0.2}s`}}
+            >
+              {ticket.popular && (
+                <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                  <div className="bg-primary text-primary-foreground px-6 py-2 rounded-full flex items-center gap-2 font-bold">
+                    <Star size={16} />
+                    Most Popular
+                    <Star size={16} />
+                  </div>
+                </div>
+              )}
+
+              <div className="text-center mb-6">
+                <h3 className="text-2xl font-bold text-foreground mb-2">{ticket.name}</h3>
+                <p className="text-muted-foreground mb-4">{ticket.description}</p>
+                
+                <div className="mb-4">
+                  <div className="flex items-center justify-center gap-3">
+                    <span className="text-4xl font-bold text-primary">{ticket.price}</span>
+                    <div className="text-left">
+                      <div className="text-muted-foreground line-through text-lg">{ticket.originalPrice}</div>
+                      <div className="text-halloween-green font-semibold text-sm">{ticket.savings}</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <ul className="space-y-3 mb-8">
+                {ticket.features.map((feature, featureIndex) => (
+                  <li key={featureIndex} className="flex items-start gap-3">
+                    <Check className="text-halloween-green flex-shrink-0 mt-0.5" size={18} />
+                    <span className="text-muted-foreground">{feature}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <Button 
+                className={`w-full ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80'} group-hover:scale-105 transition-transform`}
+                size="lg"
+                onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}
+              >
+                Choose This Ticket 🎃
+              </Button>
+            </div>
+          ))}
+        </div>
+
+        {/* Additional Info */}
+        <div className="bg-card rounded-2xl p-8 max-w-4xl mx-auto">
+          <h3 className="text-2xl font-bold text-center mb-6 gradient-text">
+            Important Ticket Information
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-muted-foreground">
+            <div>
+              <h4 className="font-semibold text-foreground mb-3">🎭 Costume Policy</h4>
+              <ul className="space-y-2 text-sm">
+                <li>• Costumes encouraged but not required</li>
+                <li>• Family-friendly themes only</li>
+                <li>• No weapons or scary masks for kids areas</li>
+                <li>• Costume contest prizes available!</li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="font-semibold text-foreground mb-3">👶 Age Guidelines</h4>
+              <ul className="space-y-2 text-sm">
+                <li>• Kids under 4: FREE admission</li>
+                <li>• Ages 4-17: Kids pricing</li>
+                <li>• Adults must accompany children under 12</li>
+                <li>• Activities suitable for all ages</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div className="mt-8 p-6 bg-gradient-accent rounded-xl text-center">
+            <h4 className="font-bold text-background text-xl mb-2">
+              🎟️ Secure Online Ticketing via Fienta
+            </h4>
+            <p className="text-background/90">
+              Safe, secure payment processing. Tickets delivered instantly via email. 
+              Mobile tickets accepted at the door.
+            </p>
+          </div>
+        </div>
+
+        {/* Final CTA */}
+        <div className="text-center mt-12">
+          <Button 
+            size="lg"
+            className="btn-hero text-xl px-10 py-4"
+            onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}
+          >
+            🎃 Buy Monster Ball Tickets Now!
+          </Button>
+          <p className="text-muted-foreground mt-4">
+            Questions about tickets? <button className="nav-link">Contact us here!</button>
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default TicketSection;

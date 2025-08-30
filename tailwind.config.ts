@@ -52,16 +52,25 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
-				sidebar: {
-					DEFAULT: 'hsl(var(--sidebar-background))',
-					foreground: 'hsl(var(--sidebar-foreground))',
-					primary: 'hsl(var(--sidebar-primary))',
-					'primary-foreground': 'hsl(var(--sidebar-primary-foreground))',
-					accent: 'hsl(var(--sidebar-accent))',
-					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
-					border: 'hsl(var(--sidebar-border))',
-					ring: 'hsl(var(--sidebar-ring))'
+				// Halloween Theme Colors
+				halloween: {
+					orange: 'hsl(var(--halloween-orange))',
+					purple: 'hsl(var(--halloween-purple))',
+					green: 'hsl(var(--halloween-green))',
+					pink: 'hsl(var(--halloween-pink))',
+					gold: 'hsl(var(--halloween-gold))',
 				}
+			},
+			backgroundImage: {
+				'gradient-hero': 'var(--gradient-hero)',
+				'gradient-card': 'var(--gradient-card)',
+				'gradient-accent': 'var(--gradient-accent)',
+				'gradient-spooky': 'var(--gradient-spooky)',
+			},
+			boxShadow: {
+				'orange-glow': 'var(--shadow-orange-glow)',
+				'purple-glow': 'var(--shadow-purple-glow)',
+				'green-glow': 'var(--shadow-green-glow)',
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
@@ -69,26 +78,38 @@ export default {
 				sm: 'calc(var(--radius) - 4px)'
 			},
 			keyframes: {
-				'accordion-down': {
-					from: {
-						height: '0'
-					},
-					to: {
-						height: 'var(--radix-accordion-content-height)'
-					}
+				'float-spooky': {
+					'0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+					'50%': { transform: 'translateY(-10px) rotate(2deg)' }
 				},
-				'accordion-up': {
-					from: {
-						height: 'var(--radix-accordion-content-height)'
+				'glow-pulse': {
+					'0%, 100%': { boxShadow: 'var(--shadow-orange-glow)' },
+					'50%': { boxShadow: 'var(--shadow-purple-glow)' }
+				},
+				'bounce-halloween': {
+					'0%, 100%': { transform: 'translateY(0)' },
+					'50%': { transform: 'translateY(-5px)' }
+				},
+				'fade-in-up': {
+					'from': {
+						opacity: '0',
+						transform: 'translateY(30px)'
 					},
-					to: {
-						height: '0'
+					'to': {
+						opacity: '1',
+						transform: 'translateY(0)'
 					}
 				}
 			},
 			animation: {
-				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
+				'float-spooky': 'float-spooky 3s ease-in-out infinite',
+				'glow-pulse': 'glow-pulse 2s ease-in-out infinite',
+				'bounce-halloween': 'bounce-halloween 1s ease-in-out infinite',
+				'fade-in-up': 'fade-in-up 0.6s ease-out',
+			},
+			fontFamily: {
+				'spooky': ['Creepster', 'cursive'],
+				'halloween': ['Griffy', 'cursive'],
 			}
 		}
 	},

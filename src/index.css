@@ -2,41 +2,64 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Monster Ball Halloween Design System - All colors, gradients, fonts, etc defined here */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Halloween Color Palette */
+    --background: 254 43% 4%; /* Deep purple-black */
+    --foreground: 38 91% 98%; /* Warm white */
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card: 254 20% 8%; /* Dark purple card */
+    --card-foreground: 38 91% 98%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 254 20% 8%;
+    --popover-foreground: 38 91% 98%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Monster Ball Brand Colors */
+    --primary: 24 95% 53%; /* Vibrant Halloween Orange */
+    --primary-foreground: 254 43% 4%;
+    
+    --secondary: 275 83% 55%; /* Deep Halloween Purple */
+    --secondary-foreground: 38 91% 98%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --accent: 82 84% 67%; /* Spooky Lime Green */
+    --accent-foreground: 254 43% 4%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 254 15% 15%; /* Muted dark purple */
+    --muted-foreground: 38 45% 70%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Special Halloween Colors */
+    --halloween-orange: 24 95% 53%;
+    --halloween-purple: 275 83% 55%;
+    --halloween-green: 82 84% 67%;
+    --halloween-pink: 320 85% 70%; /* For rainbow/inclusive element */
+    --halloween-gold: 45 93% 58%; /* For prizes/awards */
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    /* Interactive States */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 38 91% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 254 15% 20%;
+    --input: 254 15% 15%;
+    --ring: 24 95% 53%;
 
-    --radius: 0.5rem;
+    --radius: 0.75rem;
+
+    /* Halloween Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(275 83% 55%), hsl(24 95% 53%));
+    --gradient-card: linear-gradient(145deg, hsl(254 20% 8%), hsl(254 15% 12%));
+    --gradient-accent: linear-gradient(90deg, hsl(82 84% 67%), hsl(320 85% 70%));
+    --gradient-spooky: linear-gradient(180deg, hsl(254 43% 4%), hsl(275 83% 25%));
+
+    /* Shadows with Halloween Glow */
+    --shadow-orange-glow: 0 10px 40px -10px hsl(24 95% 53% / 0.4);
+    --shadow-purple-glow: 0 8px 32px -8px hsl(275 83% 55% / 0.3);
+    --shadow-green-glow: 0 6px 24px -6px hsl(82 84% 67% / 0.3);
+
+    /* Smooth Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
 
     --sidebar-background: 0 0% 98%;
 
@@ -91,6 +114,101 @@ All colors MUST be HSL.
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  /* Custom Halloween Animations & Effects */
+  @keyframes float-spooky {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(2deg); }
+  }
+
+  @keyframes glow-pulse {
+    0%, 100% { box-shadow: var(--shadow-orange-glow); }
+    50% { box-shadow: var(--shadow-purple-glow); }
+  }
+
+  @keyframes bounce-halloween {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@layer components {
+  /* Hero Button Styles */
+  .btn-hero {
+    @apply bg-gradient-to-r from-primary to-secondary text-primary-foreground font-bold py-4 px-8 rounded-xl;
+    @apply transform transition-all duration-300 hover:scale-105 hover:shadow-2xl;
+    box-shadow: var(--shadow-orange-glow);
+  }
+
+  .btn-hero:hover {
+    box-shadow: var(--shadow-purple-glow);
+  }
+
+  /* Activity Card Styles */
+  .activity-card {
+    @apply bg-card border border-border rounded-xl p-6 transition-all duration-300;
+    @apply hover:border-primary hover:shadow-lg hover:-translate-y-1;
+    background: var(--gradient-card);
+  }
+
+  .activity-card:hover {
+    box-shadow: var(--shadow-green-glow);
+  }
+
+  /* Floating Animation */
+  .float-spooky {
+    animation: float-spooky 3s ease-in-out infinite;
+  }
+
+  /* Halloween Gradient Text */
+  .gradient-text {
+    background: var(--gradient-hero);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Spooky Section Background */
+  .section-spooky {
+    background: var(--gradient-spooky);
+  }
+
+  /* Pricing Card Styles */
+  .pricing-card {
+    @apply bg-card border-2 border-border rounded-2xl p-8 relative;
+    @apply transition-all duration-300 hover:border-accent hover:scale-105;
+    background: var(--gradient-card);
+  }
+
+  .pricing-card.featured {
+    @apply border-primary;
+    box-shadow: var(--shadow-orange-glow);
+  }
+
+  /* Smooth Scroll */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Navigation Styles */
+  .nav-link {
+    @apply text-foreground hover:text-primary transition-colors duration-300;
+    @apply relative after:content-[''] after:absolute after:w-full after:scale-x-0;
+    @apply after:h-0.5 after:bottom-0 after:left-0 after:bg-primary;
+    @apply after:origin-bottom-right after:transition-transform after:duration-300;
+    @apply hover:after:scale-x-100 hover:after:origin-bottom-left;
   }
 }
 
