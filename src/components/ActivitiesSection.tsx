@@ -143,9 +143,7 @@ const ActivitiesSection = () => {
               Best Overall<br />Winner
             </div>
           </div>
-          <p className="text-white/90 mt-6 text-lg">
-            Amazing prizes for all categories! Every participant gets a special Monster Ball treat 🎁
-          </p>
+          <p className="text-white/90 mt-6 text-lg">Prizes for all categories! Every participant gets a special Monster Ball treat 🎁</p>
         </div>
       </div>
     </section>;
