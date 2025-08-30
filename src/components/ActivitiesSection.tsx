@@ -12,7 +12,7 @@ const ActivitiesSection = () => {
     {
       icon: "🔮",
       title: "Witches Brew Fortunes",
-      description: "Discover your Halloween destiny with mystical fortune telling and magical brew tastings.",
+      description: "Discover your Halloween destiny with mystical fortune telling and magical brew.",
       color: "text-halloween-purple"
     },
     {
@@ -33,7 +33,7 @@ const ActivitiesSection = () => {
     {
       icon: "🎭",
       title: "Family-Friendly Drag Performances",
-      description: "Spectacular shows that celebrate creativity and diversity - appropriate for all ages!"
+      description: "Spooktacular shows that celebrate creativity and diversity - appropriate for all ages!"
     },
     {
       icon: "🏆",
