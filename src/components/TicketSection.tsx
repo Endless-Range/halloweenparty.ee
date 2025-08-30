@@ -37,7 +37,7 @@ const TicketSection = () => {
   };
   const getTicketTypes = () => [{
     name: "Early Bird",
-    description: "Limited time offer",
+    description: "Valid until Sept 30",
     popular: true,
     savings: withCostume ? "Best Value!" : "Save Early!"
   }, {
