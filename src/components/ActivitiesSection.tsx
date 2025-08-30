@@ -29,19 +29,14 @@ const ActivitiesSection = () => {
     description: t('activities.monster.description'),
     color: "text-halloween-pink"
   }];
-  const entertainment = [{
-    icon: "🎭",
-    title: t('activities.drag.title'),
-    description: t('activities.drag.description')
-  }, {
-    icon: "🏆",
-    title: t('activities.costumeContest.title'),
-    description: t('activities.costumeContest.description')
-  }, {
-    icon: "🎵",
-    title: t('activities.dance.title'),
-    description: t('activities.dance.description')
-  }];
+  
+  const AnnouncingSoon = () => (
+    <div className="inline-flex items-center gap-2 bg-gradient-accent px-4 py-2 rounded-full text-white font-semibold animate-pulse">
+      <Sparkles className="w-5 h-5" />
+      {t('activities.drag.announcingSoon')}
+      <Sparkles className="w-5 h-5" />
+    </div>
+  );
   return <section className="py-20 bg-background relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
@@ -65,50 +60,35 @@ const ActivitiesSection = () => {
           </p>
         </div>
 
-        {/* Featured Activities Image */}
-        
-
-        {/* Activities Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
-          {activities.map((activity, index) => <div key={index} className="group animate-fade-in-up" style={{
-          animationDelay: `${index * 0.1}s`
-        }}>
-              <div className="activity-card text-center h-full">
-                <div className="mb-4 group-hover:animate-bounce-halloween">
-                  <img src={activity.icon} alt={`${activity.title} icon`} className="w-16 h-16 mx-auto" />
-                </div>
-                <h3 className={`text-xl font-bold mb-3 ${activity.color}`}>
-                  {activity.title}
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  {activity.description}
-                </p>
-              </div>
-            </div>)}
-        </div>
-
-        {/* Entertainment Section */}
-        <div className="section-spooky rounded-3xl p-12 mb-16">
-          <h3 className="text-4xl font-halloween gradient-text text-center mb-12">
-            {t('activities.entertainment.title')}
-          </h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {entertainment.map((item, index) => <div key={index} className="text-center group">
-                <div className="text-5xl mb-4 group-hover:animate-bounce-halloween">
-                  {item.icon}
-                </div>
-                <h4 className="text-xl font-bold text-foreground mb-3">
-                  {item.title}
-                </h4>
-                <p className="text-muted-foreground leading-relaxed">
-                  {item.description}
-                </p>
-              </div>)}
+        {/* Drag Performances Section - Featured First */}
+        <div className="bg-gradient-accent rounded-3xl p-12 mb-20 text-center">
+          <div className="flex items-center justify-center gap-4 mb-6">
+            <div className="text-5xl">🎭</div>
+            <h3 className="text-4xl font-halloween text-white">
+              {t('activities.drag.expandedTitle')}
+            </h3>
+            <div className="text-5xl">🎭</div>
+          </div>
+          <p className="text-xl text-white/90 max-w-4xl mx-auto mb-8 leading-relaxed">
+            {t('activities.drag.expandedDescription')}
+          </p>
+          
+          <div className="mb-8">
+            <AnnouncingSoon />
+          </div>
+          
+          <div className="bg-white/10 rounded-2xl p-8">
+            <h4 className="text-2xl font-bold text-white mb-4">
+              {t('activities.drag.performersTitle')}
+            </h4>
+            <p className="text-white/80 text-lg leading-relaxed">
+              {t('activities.drag.performersPlaceholder')}
+            </p>
           </div>
         </div>
 
-        {/* Costume Contest Highlight */}
-        <div className="bg-gradient-accent rounded-2xl p-8 text-center">
+        {/* Costume Contest Section */}
+        <div className="bg-gradient-accent rounded-2xl p-8 text-center mb-20">
           <div className="flex items-center justify-center gap-4 mb-6">
             <Star className="text-white" size={32} />
             <h3 className="text-3xl font-bold text-white">
@@ -148,6 +128,26 @@ const ActivitiesSection = () => {
           </div>
           <p className="text-white/90 mt-6 text-lg">{t('activities.contest.prizes')}</p>
         </div>
+
+        {/* Activities Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
+          {activities.map((activity, index) => <div key={index} className="group animate-fade-in-up" style={{
+          animationDelay: `${index * 0.1}s`
+        }}>
+              <div className="activity-card text-center h-full">
+                <div className="mb-4 group-hover:animate-bounce-halloween">
+                  <img src={activity.icon} alt={`${activity.title} icon`} className="w-16 h-16 mx-auto" />
+                </div>
+                <h3 className={`text-xl font-bold mb-3 ${activity.color}`}>
+                  {activity.title}
+                </h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  {activity.description}
+                </p>
+              </div>
+            </div>)}
+        </div>
+
       </div>
     </section>;
 };
