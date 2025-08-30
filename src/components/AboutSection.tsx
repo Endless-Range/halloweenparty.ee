@@ -82,9 +82,7 @@ const AboutSection = () => {
               <span className="flex items-center gap-1">
                 🌍 Expat Community
               </span>
-              <span className="flex items-center gap-1">
-                🎭 Costume Optional
-              </span>
+              <span className="flex items-center gap-1">🎭 Costume Contest</span>
             </div>
           </div>
         </div>
