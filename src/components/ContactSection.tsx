@@ -7,7 +7,7 @@ const ContactSection = () => {
   // Newsletter signup URLs - different for each language
   const newsletterUrls = {
     en: 'https://halloween.sendsmaily.net/landing-pages/89477e95-d7b4-4f1d-9d97-0cd3842f271e/html/',
-    ee: 'https://halloween.sendsmaily.net/landing-pages/YOUR_ESTONIAN_LINK_HERE' // Replace with actual Estonian newsletter link
+    ee: 'https://halloween.sendsmaily.net/landing-pages/67ff1669-5168-4855-9126-9d3031b0ab02/html/' // Replace with actual Estonian newsletter link
   };
   
   const socialLinks = [{
