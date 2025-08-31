@@ -1,5 +1,6 @@
 name = "halloween-party"
 compatibility_date = "2025-08-31"
+main = "src/worker.js"
 
 [assets]
 directory = "./dist"
