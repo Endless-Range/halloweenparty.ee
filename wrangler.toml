@@ -1,13 +1,5 @@
 name = "halloween-party"
-compatibility_date = "2025-08-31"
-main = "worker.js"
-
-[assets]
-directory = "./dist"
-
-# wrangler.toml (wrangler v3.88.0^)
-[observability.logs]
-enabled = true
+pages_build_output_dir = "./dist"
 
 
 
