@@ -59,7 +59,7 @@ const ActivitiesSection = () => {
         </div>
 
         {/* Drag Performances Section - Featured First */}
-        <div className="rounded-3xl p-12 mb-20 text-center">
+        <div className="text-center mb-12 p-4 md:p-8">
           <div className="flex items-center justify-center gap-4 mb-6">
             <div className="text-5xl">🎭</div>
             <h3 className="text-4xl font-halloween gradient-text">
@@ -70,13 +70,12 @@ const ActivitiesSection = () => {
           <p className="text-xl text-muted-foreground max-w-4xl mx-auto mb-8 leading-relaxed">
             {t('activities.drag.expandedDescription')}
           </p>
-          {/* Drag Performances Announcing Soon */}
-          <div className="rounded-3xl p-12 mb-20 text-center">
+          
           <div className="mb-8">
             <AnnouncingSoon />
           </div>
           
-          <div className="bg-white/10 rounded-2xl p-8 py-[30px]">
+          <div className="bg-white/10 rounded-2xl p-4 md:p-8 py-[30px]">
             <h4 className="text-2xl font-bold text-white mb-4">
               {t('activities.drag.performersTitle')}
             </h4>
@@ -84,7 +83,6 @@ const ActivitiesSection = () => {
               {t('activities.drag.performersPlaceholder')}
             </p>
           </div>
-        </div>
         </div>
 
         {/* Costume Contest Section */}
