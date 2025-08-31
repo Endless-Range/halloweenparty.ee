@@ -35,7 +35,7 @@ const ActivitiesSection = () => {
       {t('activities.drag.announcingSoon')}
       <Sparkles className="w-5 h-5" />
     </div>;
-  return <section className="py-20 bg-background relative overflow-hidden">
+  return <section className="py-[40px] bg-background relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute top-10 left-10 text-8xl animate-float-spooky">🎃</div>
