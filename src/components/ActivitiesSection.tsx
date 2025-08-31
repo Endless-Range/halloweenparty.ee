@@ -70,11 +70,14 @@ const ActivitiesSection = () => {
           <p className="text-xl text-muted-foreground max-w-4xl mx-auto mb-8 leading-relaxed">
             {t('activities.drag.expandedDescription')}
           </p>
-          
+
+        </div>
+                {/* Drag Performances Section Announcing soon */}
+                  
           <div className="mb-8">
             <AnnouncingSoon />
           </div>
-          
+          <div className="flex items-center justify-center gap-4 mb-6">
           <div className="bg-white/10 rounded-2xl p-8 py-[30px]">
             <h4 className="text-2xl font-bold text-white mb-4">
               {t('activities.drag.performersTitle')}
