@@ -6,32 +6,36 @@ export default {
     const url = new URL(request.url);
     const pathname = url.pathname;
     
-    try {
-      // Check if this is a language route that should serve the React app
-      const isLanguageRoute = pathname.startsWith('/en/') || 
-                             pathname.startsWith('/et/') ||
-                             pathname === '/en' || 
-                             pathname === '/et';
+    // Check if this is a language route that should serve the React app
+    const isLanguageRoute = pathname.startsWith('/en/') || 
+                           pathname.startsWith('/et/') ||
+                           pathname === '/en' || 
+                           pathname === '/et';
+    
+    // For language routes, serve index.html
+    if (isLanguageRoute) {
+      // Create a new request for index.html
+      const indexRequest = new Request(new URL('/index.html', url.origin), {
+        method: 'GET',
+        headers: request.headers
+      });
       
-      // For language routes, serve index.html
-      if (isLanguageRoute) {
-        const indexUrl = new URL('/index.html', url.origin);
-        const indexResponse = await fetch(indexUrl.toString(), {
-          method: 'GET',
-          headers: request.headers
-        });
-        
-        if (indexResponse.ok) {
-          return indexResponse;
-        }
+      // Use ASSETS if available, otherwise fallback
+      if (env.ASSETS) {
+        return env.ASSETS.fetch(indexRequest);
+      } else {
+        // For Cloudflare Pages without ASSETS, rewrite the URL
+        const rewrittenUrl = new URL('/index.html', url.origin);
+        return Response.redirect(rewrittenUrl.toString(), 200);
       }
-      
-      // For all other requests, serve the original request
-      return fetch(request);
-      
-    } catch (error) {
-      // Fallback to serving the original request if anything fails
-      return fetch(request);
     }
+    
+    // For all other requests, use ASSETS if available
+    if (env.ASSETS) {
+      return env.ASSETS.fetch(request);
+    }
+    
+    // Fallback for other environments
+    return new Response('Not found', { status: 404 });
   }
 };
