@@ -72,13 +72,12 @@ const ActivitiesSection = () => {
           <p className="text-xl text-muted-foreground max-w-4xl mx-auto mb-8 leading-relaxed">
             {t('activities.drag.expandedDescription')}
           </p>
-        </div>   
-        
+          
           <div className="mb-8">
             <AnnouncingSoon />
           </div>
           
-          <div className="bg-white/10 rounded-2xl p-8">
+          <div className="bg-white/10 rounded-2xl p-4 md:p-8">
             <h4 className="text-2xl font-bold text-white mb-4">
               {t('activities.drag.performersTitle')}
             </h4>
@@ -86,7 +85,7 @@ const ActivitiesSection = () => {
               {t('activities.drag.performersPlaceholder')}
             </p>
           </div>
-
+        </div>
 
         {/* Costume Contest Section */}
         <div className="text-center mb-12">
