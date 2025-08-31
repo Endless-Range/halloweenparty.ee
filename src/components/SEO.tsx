@@ -50,12 +50,28 @@ const SEO: React.FC<SEOProps> = ({
       ogUrl.setAttribute('content', currentUrl);
     }
 
+    // Update OG image based on language
+    const ogImage = document.querySelector('meta[property="og:image"]');
+    if (ogImage) {
+      const baseUrl = 'https://halloweenparty.ee';
+      const imageName = language === 'ee' ? 'kolliball.png' : 'monster-ball.png';
+      ogImage.setAttribute('content', `${baseUrl}/${imageName}`);
+    }
+
     // Update Twitter meta tags
     const twitterTitle = document.querySelector('meta[name="twitter:title"]');
     if (twitterTitle) twitterTitle.setAttribute('content', title);
 
     const twitterDescription = document.querySelector('meta[name="twitter:description"]');
     if (twitterDescription) twitterDescription.setAttribute('content', description);
+
+    // Update Twitter image based on language
+    const twitterImage = document.querySelector('meta[name="twitter:image"]');
+    if (twitterImage) {
+      const baseUrl = 'https://halloweenparty.ee';
+      const imageName = language === 'ee' ? 'kolliball.png' : 'monster-ball.png';
+      twitterImage.setAttribute('content', `${baseUrl}/${imageName}`);
+    }
 
     // Update canonical URL
     let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement;
