@@ -1,7 +1,7 @@
 export const ee = {
   // SEO Meta Tags
-  "meta.title": "Monster Ball 2025 - Peresõbralik Halloween Tallinna | HalloweenParty.ee",
-  "meta.description": "Liitu Monster Ball 2025ga - fantastiliselt fangipärane perehaloween Tallinnas! 1. november The Kryptis. Mängud, auhinnad, kaasav kogukonna lõbu kõigile vanustele.",
+  "meta.title": "KolliBall 2025 - Halloweeni perepidu Tallinnas | HalloweenParty.ee",
+  "meta.description": "Liitu KolliBall 2025 – hirmus vahva Halloweeni perepidu Tallinnas! 1. novembril The Kryptis. Mängud, kostüümivõistlus, drag-etteasted – lusti jagub igas vanuses osalejatele!",
 
   "nav.home": "Avaleht",
   "nav.about": "Meist",
@@ -26,16 +26,16 @@ export const ee = {
   "about.family.title": "Peresõbralik",
   "about.family.description": "Tegevused igas vanuses osalejatele – tillukestest kollijuntsudest kuni suurte kummitusteni. Turvaline ja sõbralik keskkond, kus kogu pere saab luua maagilisi mälestusi.",
 
-  "about.community.title": "Kogukonna Ühendus", 
+  "about.community.title": "Kogukonna ühendus", 
   "about.community.description": "KolliBall ühendab inimesi läbi mängu, kostüümide ja ühise fantaasia. Siin saab ennast vabalt väljendada, uusi sõpru leida ja tunda, et kuulud.",
 
-  "about.bilingual.title": "Kakskeelne Pidu",
+  "about.bilingual.title": "Kakskeelne pidu",
   "about.bilingual.description": "Inglise ja eesti keeles – ehitame sildasid kultuuride vahel, et tähistada Halloweeni koos, mõlemas keeles.",
 
   "about.cta.title": "Liitu meie Kolliperega!",
   "about.cta.subtitle": "Oled sa Tallinnas uustulnuk või juba vana kala, väikeste kollide vanem või ise südames noor – KolliBall ootab sind avasüli!",
   "about.cta.allAges": "✨ Igas vanuses rahvas on teretulnud",
-  "about.cta.lgbtq": "🏳️‍🌈 LGBTQ+ Sõbralik",
+  "about.cta.lgbtq": "🏳️‍🌈 LGBTQ+ sõbralik",
   "about.cta.expat": "🌍 Rahvusvaheline seltskond",
   "about.cta.costume": "🎭 Kostüümivõistlus",
 
@@ -69,32 +69,32 @@ export const ee = {
   "activities.tattoo.description": "Ajutised tätoveeringud kollide, kõrvitsate ja maagiliste sümbolitega – sobivad igas vanuses osalejatele!",
   "activities.monster.title": "Meisterda oma Koll",
   "activities.monster.description": "Tule meisterda endale vahva ja veidi veider kollisõber! Loov tegevuskoht, kus fantaasial pole piire.",
-  "activities.drag.title": "Peresõbralik Drag-show",
+  "activities.drag.title": "Peresõbralik drag-show",
   "activities.drag.description": "Hirmägedad etteasted, mis tähistavad loovust ja mitmekesisust – sobivad igas vanuses pealtvaatajatele!",
   "activities.drag.announcingSoon": "Täpsem info peagi!",
   "activities.drag.expandedTitle": "Vaimustavalt vahvad drag-etteasted",
   "activities.drag.expandedDescription": "Valmistu lummavateks ja peresõbralikeks drag-show’deks, mis tähistavad loovust, eneseväljendust ja mitmekesisust! Meie andekad esinejad toovad lavale hirmägedad kostüümid, haaravad playback-numbrid ja kaasavad etteasted, mis pakuvad lusti igas vanuses külalistele.",
-  "activities.drag.performersTitle": "Esinejad Fookuses",
+  "activities.drag.performersTitle": "Esinejad fookuses",
   "activities.drag.performersPlaceholder": "Koostame imelise kavaga andekatest drag-artistidest, kes loovad peresõbralikku meelelahutust. Hoia silma peal – esinejate nimed kuulutame välja juba peagi!",
   "activities.interactive.title": "Kaasahaaravad tegevused",
   "activities.interactive.subtitle": "Lõbusad tegevused, kus meie väikseimad kollijütsid ja nende pered saavad ise kaasa lüüa.",
   "activities.costumeContest.title": "Eepiline kostüümivõistlus",
   "activities.costumeContest.description": "Mitmed kategooriad ja vägevad auhinnad! Alates kõige hirmsamast kuni kõige loovamani – igaüks on võitja!",
-  "activities.dance.title": "Halloweeni Tantsupidu",
+  "activities.dance.title": "Halloweeni tantsupidu",
   "activities.dance.description": "Kollilood igas vanuses tantsulõvidele – kõlab nii Halloweeni klassikat kui ka perede lemmiklugusid!",
 
   "tickets.title": "Kraba pilet!",
   "tickets.subtitle": "Kindlusta endale koht Tallinna kõige maagilisemal Halloweeni peol! Soodushinnad kehtivad septembri lõpuni. Kostüümiga tulijatele kehtib lisasoodustus!",
-  "tickets.costume.discount": "Kostüümi Soodustus:",
+  "tickets.costume.discount": "Kostüümi soodustus:",
   "tickets.costume.with": "Kostüümiga",
-  "tickets.costume.without": "Ilma Kostüümita",
+  "tickets.costume.without": "Ilma kostüümita",
   "tickets.early.name": "Varajane pilet",
   "tickets.early.description": "Saadaval piiratud aja",
   "tickets.early.bestValue": "Parim pakkumine!",
   "tickets.early.saveEarly": "Osta pilet varakult ja säästa!",
   "tickets.regular.name": "Tavapilet",
   "tickets.regular.description": "Standardhind",
-  "tickets.regular.greatDeal": "Suurepärane Pakkumine!",
+  "tickets.regular.greatDeal": "Suurepärane pakkumine!",
   "tickets.door.name": "Pilet ukselt",
   "tickets.door.description": "Samal päeval",
   "tickets.adults": "Täiskasvanud (18+)",
@@ -165,12 +165,12 @@ export const ee = {
   "footer.venue": "The Krypt Spooky Bar", 
   "footer.familyFriendly": "Peresõbralik",
   "footer.inclusive": "LGBTQ+ Sõbralik",
-  "footer.translatedBy": "Tõlgitud eesti keelde:",
+  "footer.translatedBy": "Tõlge eesti keelde:",
   "footer.copyright": "© 2025 Monster Ball Meeskond. Tehtud 🧡-ga Tallinna vikerkaarperede ja kogukonna jaoks.",
 
   // Newsletter Success Page
   "newsletter.success.title": "Õnnestus!",
-  "newsletter.success.subtitle": "Oled meie uudiskirjaga liitunud.",
-  "newsletter.success.message": "Aitäh meie kummitusliku kogukonnaga liitumise eest! Saad esimesena teada Monster Balli sündmustest ja uuendustest.",
-  "newsletter.success.backHome": "🎃 Tagasi Monster Balli juurde"
+  "newsletter.success.subtitle": "Oled tellinud meie uudiskirja.",
+  "newsletter.success.message": "Täname, et liitusid meie õudse kogukonnaga! Saad esimesena teada KolliBalli üritustest ja uudistest.",
+  "newsletter.success.backHome": "🎃 Tagasi KolliBalli"
 };
