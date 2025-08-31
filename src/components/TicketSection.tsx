@@ -141,7 +141,7 @@ const TicketSection = () => {
                 </li>
               </ul>
 
-              <Button className={`w-full ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80'} group-hover:scale-105 transition-transform`} size="lg" onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}>
+              <Button className={`w-full ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80'} group-hover:scale-105 transition-transform font-bold`} size="lg" onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}>
                 {t('tickets.choose')}
               </Button>
             </div>)}
