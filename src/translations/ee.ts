@@ -7,7 +7,7 @@ export const ee = {
   "nav.contact": "Kontakt",
   "nav.getTickets": "🎫 Hanki Piletid",
 
-  "hero.title": "Monster Ball",
+  "hero.title": "KolliBall",
   "hero.subtitle": "Fantastiliselt fangipärane perehaloween",
   "hero.date": "1. november 2025",
   "hero.time": "13:00 - 17:30",
