@@ -1,0 +1,5 @@
+# Serve index.html for SPA routes (not redirects - content stays on original URLs)
+/en    /index.html   200
+/et    /index.html   200
+/en/*  /index.html   200
+/et/*  /index.html   200
