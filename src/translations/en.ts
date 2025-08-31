@@ -165,5 +165,11 @@ export const en = {
   "footer.venue": "The Krypt Spooky Bar",
   "footer.familyFriendly": "Family-Friendly",
   "footer.inclusive": "LGBTQ+ Inclusive",
-  "footer.copyright": "© 2025 Monster Ball Team. Made with 🧡 for Tallinn's rainbow families and community."
+  "footer.copyright": "© 2025 Monster Ball Team. Made with 🧡 for Tallinn's rainbow families and community.",
+
+  // Newsletter Success Page
+  "newsletter.success.title": "Success!",
+  "newsletter.success.subtitle": "You have subscribed to our newsletter.",
+  "newsletter.success.message": "Thank you for joining our spooky community! You'll be the first to know about Monster Ball events and updates.",
+  "newsletter.success.backHome": "🎃 Back to Monster Ball"
 };

@@ -161,3 +161,8 @@ Footer Section,footer.venue,The Krypt Spooky Bar,Venue name
 Footer Section,footer.familyFriendly,Peresõbralik,Feature tag
 Footer Section,footer.inclusive,LGBTQ+ Sõbralik,Feature tag
 Footer Section,footer.copyright,© 2025 Monster Ball Meeskond. Tehtud 🧡-ga Tallinna vikerkaarperede ja kogukonna jaoks.,Copyright notice
+
+Newsletter Success Page,newsletter.success.title,Õnnestus!,Success page title
+Newsletter Success Page,newsletter.success.subtitle,Oled meie uudiskirjaga liitunud.,Success page subtitle
+Newsletter Success Page,newsletter.success.message,"Aitäh meie kummitusliku kogukonnaga liitumise eest! Saad esimesena teada Monster Balli sündmustest ja uuendustest.",Success message
+Newsletter Success Page,newsletter.success.backHome,🎃 Tagasi Monster Balli juurde,Back to home button

@@ -165,5 +165,11 @@ export const ee = {
   "footer.venue": "The Krypt Spooky Bar", 
   "footer.familyFriendly": "Peresõbralik",
   "footer.inclusive": "LGBTQ+ Sõbralik",
-  "footer.copyright": "© 2025 Monster Ball Meeskond. Tehtud 🧡-ga Tallinna vikerkaarperede ja kogukonna jaoks."
+  "footer.copyright": "© 2025 Monster Ball Meeskond. Tehtud 🧡-ga Tallinna vikerkaarperede ja kogukonna jaoks.",
+
+  // Newsletter Success Page
+  "newsletter.success.title": "Õnnestus!",
+  "newsletter.success.subtitle": "Oled meie uudiskirjaga liitunud.",
+  "newsletter.success.message": "Aitäh meie kummitusliku kogukonnaga liitumise eest! Saad esimesena teada Monster Balli sündmustest ja uuendustest.",
+  "newsletter.success.backHome": "🎃 Tagasi Monster Balli juurde"
 };
