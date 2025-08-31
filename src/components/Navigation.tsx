@@ -65,7 +65,7 @@ const Navigation = () => {
                 </button>
               ))}
               
-              {/* Language Toggle */}
+              {/* Desktop Language Toggle */}
               <div className="flex items-center bg-card/80 backdrop-blur-sm rounded-full p-1">
                 <button
                   onClick={() => setLanguage('ee')}
@@ -97,13 +97,40 @@ const Navigation = () => {
               </Button>
             </div>
 
-            {/* Mobile Menu Button */}
-            <button
-              className="md:hidden p-2 text-foreground hover:text-primary transition-colors"
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            >
-              {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
+            {/* Mobile Language Toggle & Menu Button */}
+            <div className="md:hidden flex items-center gap-3">
+              {/* Mobile Language Toggle */}
+              <div className="flex items-center bg-card/80 backdrop-blur-sm rounded-full p-1">
+                <button
+                  onClick={() => setLanguage('ee')}
+                  className={`px-2 py-1 rounded-full text-xs font-medium transition-all duration-300 ${
+                    language === 'ee' 
+                      ? 'bg-primary text-primary-foreground shadow-orange-glow' 
+                      : 'text-muted-foreground hover:text-foreground'
+                  }`}
+                >
+                  EE
+                </button>
+                <button
+                  onClick={() => setLanguage('en')}
+                  className={`px-2 py-1 rounded-full text-xs font-medium transition-all duration-300 ${
+                    language === 'en' 
+                      ? 'bg-primary text-primary-foreground shadow-orange-glow' 
+                      : 'text-muted-foreground hover:text-foreground'
+                  }`}
+                >
+                  EN
+                </button>
+              </div>
+              
+              {/* Mobile Menu Button */}
+              <button
+                className="p-2 text-foreground hover:text-primary transition-colors"
+                onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              >
+                {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+              </button>
+            </div>
           </div>
         </div>
 
@@ -121,30 +148,6 @@ const Navigation = () => {
                     {item.name}
                   </button>
                 ))}
-                
-                {/* Mobile Language Toggle */}
-                <div className="flex items-center bg-card/80 backdrop-blur-sm rounded-full p-1 w-fit">
-                  <button
-                    onClick={() => setLanguage('ee')}
-                    className={`px-3 py-1 rounded-full text-sm font-medium transition-all duration-300 ${
-                      language === 'ee' 
-                        ? 'bg-primary text-primary-foreground shadow-orange-glow' 
-                        : 'text-muted-foreground hover:text-foreground'
-                    }`}
-                  >
-                    EE
-                  </button>
-                  <button
-                    onClick={() => setLanguage('en')}
-                    className={`px-3 py-1 rounded-full text-sm font-medium transition-all duration-300 ${
-                      language === 'en' 
-                        ? 'bg-primary text-primary-foreground shadow-orange-glow' 
-                        : 'text-muted-foreground hover:text-foreground'
-                    }`}
-                  >
-                    EN
-                  </button>
-                </div>
 
                 <Button 
                   className="btn-hero mt-4"
