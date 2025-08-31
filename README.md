@@ -71,3 +71,36 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+
+## Design System
+
+### Brand Colors (Hex Codes)
+
+#### Primary Brand Colors:
+- **Halloween Orange**: `#FF6B35` (`hsl(24, 95%, 53%)`)
+- **Halloween Purple**: `#9333EA` (`hsl(275, 83%, 55%)`)  
+- **Spooky Green**: `#A3E635` (`hsl(82, 84%, 67%)`)
+- **Halloween Pink**: `#F472B6` (`hsl(320, 85%, 70%)`)
+- **Halloween Gold**: `#EAB308` (`hsl(45, 93%, 58%)`)
+
+#### Background Colors:
+- **Background**: `#0A0A0F` (`hsl(254, 43%, 4%)`) - Deep purple-black
+- **Card Background**: `#14141A` (`hsl(254, 20%, 8%)`) - Dark purple
+- **Foreground**: `#FEF7ED` (`hsl(38, 91%, 98%)`) - Warm white
+
+#### Additional Colors:
+- **Border**: `#2A2A35` (`hsl(254, 15%, 20%)`)
+- **Input**: `#1F1F26` (`hsl(254, 15%, 15%)`)
+- **Muted**: `#26262E` (`hsl(254, 15%, 15%)`)
+
+### Typography
+
+#### Fonts:
+- **Default**: System fonts (sans-serif stack)
+- **Spooky Headers**: Creepster (Google Font)
+- **Halloween Headers**: Griffy (Google Font)
+
+### Special Effects:
+- **Orange Glow**: Box shadow with Halloween Orange
+- **Purple Glow**: Box shadow with Halloween Purple  
+- **Green Glow**: Box shadow with Spooky Green

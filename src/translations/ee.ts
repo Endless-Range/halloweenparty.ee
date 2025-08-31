@@ -1,4 +1,8 @@
 export const ee = {
+  // SEO Meta Tags
+  "meta.title": "Monster Ball 2025 - Peresõbralik Halloween Tallinna | HalloweenParty.ee",
+  "meta.description": "Liitu Monster Ball 2025ga - fantastiliselt fangipärane perehaloween Tallinnas! 1. november The Kryptis. Mängud, auhinnad, kaasav kogukonna lõbu kõigile vanustele.",
+
   "nav.home": "Avaleht",
   "nav.about": "Meist",
   "nav.activities": "Tegevused",

@@ -4,6 +4,7 @@ import TicketSection from "@/components/TicketSection";
 import VenueSection from "@/components/VenueSection";
 import ContactSection from "@/components/ContactSection";
 import Navigation from "@/components/Navigation";
+import SEO from "@/components/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const Index = () => {
@@ -11,6 +12,9 @@ const Index = () => {
   
   return (
     <div className="min-h-screen bg-background text-foreground">
+      {/* SEO Meta Tags */}
+      <SEO />
+      
       {/* Navigation */}
       <Navigation />
       

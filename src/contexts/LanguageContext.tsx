@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { getTranslations } from '@/translations';
 
 export type Language = 'ee' | 'en';
@@ -10,18 +11,22 @@ interface LanguageContextType {
 }
 
 const defaultValue: LanguageContextType = {
-  language: 'ee',
+  language: 'en',
   setLanguage: () => {},
   t: (key: string) => key
 };
 
 const LanguageContext = createContext<LanguageContextType>(defaultValue);
 
-// Detect browser language with Estonian fallback
+// Get language from URL path
+const getLanguageFromPath = (pathname: string): Language => {
+  if (pathname.startsWith('/et')) return 'ee';
+  if (pathname.startsWith('/en')) return 'en';
+  return 'en'; // Default to English
+};
+
+// Detect browser language with English fallback (only used for initial redirect)
 const detectBrowserLanguage = (): Language => {
-  const savedLang = localStorage.getItem('monster-ball-language') as Language;
-  if (savedLang) return savedLang;
-  
   const browserLang = navigator.language.toLowerCase();
   const browserLangs = navigator.languages?.map(l => l.toLowerCase()) || [];
   
@@ -30,8 +35,8 @@ const detectBrowserLanguage = (): Language => {
     return 'ee';
   }
   
-  // Default to Estonian as requested
-  return 'ee';
+  // Default to English
+  return 'en';
 };
 
 interface LanguageProviderProps {
@@ -39,12 +44,52 @@ interface LanguageProviderProps {
 }
 
 export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) => {
-  console.log('LanguageProvider: Initializing provider');
-  const [language, setLanguageState] = useState<Language>(() => detectBrowserLanguage());
+  const navigate = useNavigate();
+  const location = useLocation();
+  const [language, setLanguageState] = useState<Language>(() => getLanguageFromPath(location.pathname));
+
+  // Update language when URL changes
+  useEffect(() => {
+    const urlLanguage = getLanguageFromPath(location.pathname);
+    if (urlLanguage !== language) {
+      setLanguageState(urlLanguage);
+    }
+  }, [location.pathname, language]);
+
+  // Handle initial redirect for root path
+  useEffect(() => {
+    if (location.pathname === '/') {
+      // Only do browser detection on very first visit
+      const isFirstVisit = !localStorage.getItem('monster-ball-language-visited');
+      if (isFirstVisit) {
+        localStorage.setItem('monster-ball-language-visited', 'true');
+        const detectedLang = detectBrowserLanguage();
+        if (detectedLang === 'ee') {
+          navigate('/et', { replace: true });
+        } else {
+          navigate('/en', { replace: true });
+        }
+      } else {
+        // For return visitors, redirect to English by default
+        navigate('/en', { replace: true });
+      }
+    }
+  }, [location.pathname, navigate]);
 
   const setLanguage = (lang: Language) => {
     setLanguageState(lang);
-    localStorage.setItem('monster-ball-language', lang);
+    // Navigate to the correct URL
+    const currentPath = location.pathname;
+    
+    if (lang === 'ee') {
+      // Navigate to /et path
+      const newPath = currentPath.replace(/^\/en/, '/et');
+      navigate(newPath, { replace: true });
+    } else if (lang === 'en') {
+      // Navigate to /en path
+      const newPath = currentPath.replace(/^\/et/, '/en');
+      navigate(newPath, { replace: true });
+    }
   };
 
   const t = (key: string): string => {
@@ -57,8 +102,6 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
     setLanguage,
     t
   };
-
-  console.log('LanguageProvider: Rendering provider with value:', value);
   
   return (
     <LanguageContext.Provider value={value}>
@@ -68,8 +111,6 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
 };
 
 export const useLanguage = () => {
-  console.log('useLanguage: Hook called');
   const context = useContext(LanguageContext);
-  console.log('useLanguage: Context value:', context);
   return context;
 };

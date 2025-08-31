@@ -1,4 +1,8 @@
 export const en = {
+  // SEO Meta Tags
+  "meta.title": "Monster Ball 2025 - Family-Friendly Halloween Party in Tallinn | HalloweenParty.ee",
+  "meta.description": "Join Monster Ball 2025 - A fang-tastic family Halloween celebration in Tallinn! November 1st at The Krypt. Games, costume contest, drag performances - fun for all ages.",
+
   "nav.home": "Home",
   "nav.about": "About",
   "nav.activities": "Activities",
