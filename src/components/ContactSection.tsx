@@ -152,7 +152,14 @@ const ContactSection = () => {
               <span className="bg-muted px-4 py-2 rounded-full">QSpace</span>
               <span className="bg-muted px-4 py-2 rounded-full">Rainbow Family & Friends Tallinn</span>
               <span className="bg-muted px-4 py-2 rounded-full">Heart Match</span>
-              
+              <a 
+                href="https://www.linkedin.com/in/diostrat/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
+              >
+                Di Ostrat
+              </a>
             </div>
             <p className="text-muted-foreground text-sm mt-6">
               <button className="nav-link">{t('contact.community.sponsor')}</button>
