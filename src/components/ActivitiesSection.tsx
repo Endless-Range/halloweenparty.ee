@@ -59,7 +59,7 @@ const ActivitiesSection = () => {
         </div>
 
         {/* Drag Performances Section - Featured First */}
-        <div className="bg-gradient-accent rounded-2xl p-8 text-center mb-12">
+        <div className="text-center mb-12 p-8">
           <div className="flex items-center justify-center gap-4 mb-6">
             <div className="text-5xl">🎭</div>
             <h3 className="text-4xl font-halloween gradient-text">
