@@ -2,7 +2,7 @@
 // This ensures /en, /et, and subpages serve the React app properly
 
 export default {
-  async fetch(request, env, ctx) {
+  async fetch(request, env) {
     const url = new URL(request.url);
     const pathname = url.pathname;
     
