@@ -110,7 +110,7 @@ export const en = {
   "tickets.info.age.accompany": "• Adults must accompany children under 12",
   "tickets.secure.title": "🎟️ Secure Online Ticketing",
   "tickets.secure.description": "Safe, secure payment processing. Tickets delivered instantly via email. Mobile tickets accepted at the door.",
-  "tickets.buy": "🎃 Buy Monster Ball Tickets Now!",
+  "tickets.buy": "🎃 Buy Tickets Now!",
   "tickets.questions": "Questions about tickets?",
   "tickets.contact": "Contact us here!",
 

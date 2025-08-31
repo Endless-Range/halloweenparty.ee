@@ -110,7 +110,7 @@ export const ee = {
   "tickets.info.age.accompany": "• Täiskasvanud peavad saatma alla 12-aastaseid lapsi",
   "tickets.secure.title": "🎟️ Turvaline Veebipiletiost",
   "tickets.secure.description": "Ohutu, turvaline maksete töötlemine. Piletid toimetatakse kohe e-postile. Mobiilpiletid aktsepteeritud ukselt.",
-  "tickets.buy": "🎃 Osta Monster Balli Piletid Kohe!",
+  "tickets.buy": "🎃 Osta Piletid Kohe!",
   "tickets.questions": "Küsimused piletite kohta?",
   "tickets.contact": "Võta meiega ühendust siin!",
 
