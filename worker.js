@@ -2,26 +2,36 @@
 // This ensures /en, /et, and subpages serve the React app properly
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const pathname = url.pathname;
     
-    // Check if this is a language route that should serve the React app
-    const isLanguageRoute = pathname.startsWith('/en/') || 
-                           pathname.startsWith('/et/') ||
-                           pathname === '/en' || 
-                           pathname === '/et';
-    
-    // For language routes, serve index.html
-    if (isLanguageRoute) {
-      const indexRequest = new Request(new URL('/index.html', url.origin), {
-        method: request.method,
-        headers: request.headers
-      });
-      return env.ASSETS.fetch(indexRequest);
+    try {
+      // Check if this is a language route that should serve the React app
+      const isLanguageRoute = pathname.startsWith('/en/') || 
+                             pathname.startsWith('/et/') ||
+                             pathname === '/en' || 
+                             pathname === '/et';
+      
+      // For language routes, serve index.html
+      if (isLanguageRoute) {
+        const indexUrl = new URL('/index.html', url.origin);
+        const indexResponse = await fetch(indexUrl.toString(), {
+          method: 'GET',
+          headers: request.headers
+        });
+        
+        if (indexResponse.ok) {
+          return indexResponse;
+        }
+      }
+      
+      // For all other requests, serve the original request
+      return fetch(request);
+      
+    } catch (error) {
+      // Fallback to serving the original request if anything fails
+      return fetch(request);
     }
-    
-    // For all other requests, serve from ASSETS
-    return env.ASSETS.fetch(request);
   }
 };
