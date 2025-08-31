@@ -6,8 +6,9 @@ import tattooStationIcon from "@/assets/tattoo-station-icon.png";
 import monsterMakingIcon from "@/assets/monster-making-icon.png";
 import { useLanguage } from "@/contexts/LanguageContext";
 const ActivitiesSection = () => {
-  const { t } = useLanguage();
-  
+  const {
+    t
+  } = useLanguage();
   const activities = [{
     icon: eyeballPongIcon,
     title: t('activities.eyeball.title'),
@@ -29,14 +30,11 @@ const ActivitiesSection = () => {
     description: t('activities.monster.description'),
     color: "text-halloween-pink"
   }];
-  
-  const AnnouncingSoon = () => (
-    <div className="inline-flex items-center gap-2 bg-gradient-accent px-4 py-2 rounded-full text-white font-semibold animate-pulse">
+  const AnnouncingSoon = () => <div className="inline-flex items-center gap-2 bg-gradient-accent px-4 py-2 rounded-full text-white font-semibold animate-pulse">
       <Sparkles className="w-5 h-5" />
       {t('activities.drag.announcingSoon')}
       <Sparkles className="w-5 h-5" />
-    </div>
-  );
+    </div>;
   return <section className="py-20 bg-background relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
@@ -76,8 +74,8 @@ const ActivitiesSection = () => {
           <div className="mb-8">
             <AnnouncingSoon />
           </div>
-          </div>        
-          <div className="bg-white/10 rounded-2xl p-8">
+          
+          <div className="bg-white/10 rounded-2xl p-8 py-[30px]">
             <h4 className="text-2xl font-bold text-white mb-4">
               {t('activities.drag.performersTitle')}
             </h4>
@@ -85,7 +83,7 @@ const ActivitiesSection = () => {
               {t('activities.drag.performersPlaceholder')}
             </p>
           </div>
-
+        </div>
 
         {/* Costume Contest Section */}
         <div className="text-center mb-12">
