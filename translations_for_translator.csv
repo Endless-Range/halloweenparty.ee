@@ -1,0 +1,160 @@
+Section,Key,Estonian Text,Context/Notes
+Navigation,nav.home,Avaleht,Main navigation menu
+Navigation,nav.about,Meist,Main navigation menu
+Navigation,nav.activities,Tegevused,Main navigation menu
+Navigation,nav.tickets,Piletid,Main navigation menu
+Navigation,nav.venue,Asukoht,Main navigation menu
+Navigation,nav.contact,Kontakt,Main navigation menu
+Navigation,nav.getTickets,🎫 Hanki Piletid,CTA button in navigation
+
+Hero Section,hero.title,KolliBall,Main event title
+Hero Section,hero.subtitle,Fantastiliselt fangipärane perehaloween,Event tagline
+Hero Section,hero.date,1. november 2025,Event date
+Hero Section,hero.time,13:00 - 17:30,Event time
+Hero Section,hero.venue,The Krypt Spooky Bar,Venue name
+Hero Section,hero.cta,🎟️ Hanki Oma Piletid Kohe!,Main call-to-action button
+Hero Section,hero.earlyBird,Varajased Linnuhinnad Saadaval • Lõbus Kõigile Vanustele,Promotional text
+Hero Section,hero.scroll,Keri alla kummitusliku info saamiseks,Scroll prompt
+
+About Section,about.title,Liitu Meie Kummitusliku Perega,About section heading
+About Section,about.subtitle,"Tere tulemast Tallinna kõige kaasavamale halloweeni tähistamisele! Monster Ball toob kokku kõikide värvide, kujude ja suuruste pered ununstamatuks kummituslikusks päevaks, mida kõik saavad nautida.",About description
+About Section,about.family.title,Peresõbralik,Feature title
+About Section,about.family.description,"Kõigi vanuste jaoks mõeldud tegevused, väikestest koletistest suurekasvuliste kummitusteni. Turvaline, külalislahke keskkond, kus pered saavad luua maagilisi mälestusi koos.",Feature description
+About Section,about.community.title,Kogukonna Ühendus,Feature title
+About Section,about.community.description,"Sidemete loomine ühise loovuse ja eneseväljenduse kaudu, kus fantaasia vabalt voolab ja uued sõprusesidemed tekivad kostüümide, etenduste ja mängu kaudu.",Feature description
+About Section,about.bilingual.title,Kakskeelne Pidu,Feature title
+About Section,about.bilingual.description,"Kogukondade ühendamine inglise ja eesti keele kaudu, luues sildu kultuuride vahel, samal ajal halloweeni koos tähistades.",Feature description
+About Section,about.cta.title,Valmis Liituma Meie Koletiste Perega?,CTA heading
+About Section,about.cta.subtitle,"Olenemata sellest, kas oled Tallinna uus või pikaaegne elanik, kas sul on väikesed lapsed või oled südamelt noor – Monster Ballil on sulle koht!",CTA description
+About Section,about.cta.allAges,✨ Kõik Vanused Oodatud,Feature bullet point
+About Section,about.cta.lgbtq,🏳️‍🌈 LGBTQ+ Sõbralik,Feature bullet point
+About Section,about.cta.expat,🌍 Välismaalaste Kogukond,Feature bullet point
+About Section,about.cta.costume,🎭 Kostüümikonkurss,Feature bullet point
+
+Activities Section,activities.title,Kummituslikud Tegevused,Activities section heading
+Activities Section,activities.subtitle,Loovast koletiste tegemisest müstilise ennustamiseni – meil on põnevust ja külmavärinaid kõigile vanustele!,Activities description
+Activities Section,activities.entertainment.title,Otseesinemine,Activity category
+Activities Section,activities.contest.title,Kostüümikonkursi Kategooriad,Activity category
+Activities Section,activities.contest.mainTitle,Epičiline Kostüümikonkurss,Contest heading
+Activities Section,activities.contest.subtitle,Näita oma kummituslikku stiili ja võistle hämmastavate auhindade eest mitmes kategoorias,Contest description
+Activities Section,activities.contest.categoriesTitle,Kategooriad,Contest categories heading
+Activities Section,activities.contest.prizes,Auhinnad kategooriatevõitjatele! Kõik võistlejad saavad tunnustuse oma loovuse eest 🎁,Prize information
+Activities Section,activities.contest.littleMonster,Väike Koletis,Contest category
+Activities Section,activities.contest.littleMonsterAge,(0-7 aastat),Age range
+Activities Section,activities.contest.youngMonster,Noor Koletis,Contest category
+Activities Section,activities.contest.youngMonsterAge,(8-17 aastat),Age range
+Activities Section,activities.contest.scariest,Kõige Hirmutavam,Contest category
+Activities Section,activities.contest.scariestType,Kostüüm,Category type
+Activities Section,activities.contest.funniest,Kõige Naljakam,Contest category
+Activities Section,activities.contest.funniestType,Kostüüm,Category type
+Activities Section,activities.contest.bestOriginal,Parim Originaal,Contest category
+Activities Section,activities.contest.bestOriginalType,Kostüüm,Category type
+Activities Section,activities.contest.familyCouple,Pere/Paari,Contest category
+Activities Section,activities.contest.familyCoupleType,Kostüüm,Category type
+Activities Section,activities.contest.bestOverall,Parim Üldine,Contest category
+Activities Section,activities.contest.bestOverallType,Võitja,Category type
+Activities Section,activities.eyeball.title,Silmamuna Pong,Activity name
+Activities Section,activities.eyeball.description,Testi oma täpsust meie kummitusliku õllepongiga! Peresõbralik versioon halloweeni auhindadega.,Activity description
+Activities Section,activities.fortune.title,Nõidade Joogi Ennustused,Activity name
+Activities Section,activities.fortune.description,Avasta oma halloweeni saatust müstilise ennustamise ja maagilise joogiga.,Activity description
+Activities Section,activities.tattoo.title,Halloweeni Tätoveerimisstuudio,Activity name
+Activities Section,activities.tattoo.description,Hangi endale ajutisi kummitusliku tattood! Koletised, kõrvitsad ja maagilised disainid kõigile vanustele.,Activity description
+Activities Section,activities.monster.title,Koletiste Tegemise Punkt,Activity name
+Activities Section,activities.monster.description,Loo oma sõbralik koletis! Käsitöötegevused, kus fantaasia ellu ärkab.,Activity description
+Activities Section,activities.drag.title,Peresõbralikud Drag Etendused,Activity name
+Activities Section,activities.drag.description,Kummituslikud show'd, mis tähistavad loovust ja mitmekesisust – sobivad kõigile vanustele!,Activity description
+Activities Section,activities.drag.announcingSoon,Kuulutame Varsti,Status message
+Activities Section,activities.drag.expandedTitle,Võrratute Drag Etendused,Expanded section title
+Activities Section,activities.drag.expandedDescription,"Valmistuge võluvate, peresõbralike drag etenduste jaoks, mis tähistavad loovust, eneseväljendust ja mitmekesisust! Meie andekatest esinejad võluavad teid kummituslike kostüümide, köitavate playback-esinemiste ja interaktiivsete show'dega, mis on loodud kõigi vanuste külalisi lõbustama.",Expanded description
+Activities Section,activities.drag.performersTitle,Esiletõstetud Esinejad,Performers section heading
+Activities Section,activities.drag.performersPlaceholder,"Koostame hämmastavat andekaist drag-artistide rida, kes on spetsialiseerunud peresõbralikule meelelahutusele. Püsi kuulal esinejate kuulutuste ootuses, mis tulevad varsti!",Placeholder text
+Activities Section,activities.interactive.title,Interaktiivsed Tegevused,Activity category
+Activities Section,activities.interactive.subtitle,Praktiline lõbu, mis on loodud spetsiaalselt meie noorimate koletiste ja nende perede jaoks,Category description
+Activities Section,activities.costumeContest.title,Epičiline Kostüümikonkurss,Activity name
+Activities Section,activities.costumeContest.description,Mitu kategooriat ja hämmastavad auhinnad! Kõige hirmsast kõige loomingulisemani – kõik võidavad!,Activity description
+Activities Section,activities.dance.title,Halloweeni Tantsu Pidu,Activity name
+Activities Section,activities.dance.description,Koletiste mash muusika kõigile vanustele! Klassikalistest halloweeni hittidest perelemmikuteni.,Activity description
+
+Tickets Section,tickets.title,Hangi Oma Piletid,Tickets section heading
+Tickets Section,tickets.subtitle,Kindlusta oma koht Tallinna kõige maagilisemal halloweeni tähistamisel! Varajased linnuhinnad saadaval septembri lõpuni. Allahindlus kostüümiga!,Tickets description
+Tickets Section,tickets.costume.discount,Kostüümi Allahindlus:,Discount label
+Tickets Section,tickets.costume.with,Kostüümiga,With costume option
+Tickets Section,tickets.costume.without,Ilma Kostüümita,Without costume option
+Tickets Section,tickets.early.name,Varajane Lind,Ticket tier name
+Tickets Section,tickets.early.description,Piiratud aja pakkumine,Ticket tier description
+Tickets Section,tickets.early.bestValue,Parim Väärtus!,Promotional tag
+Tickets Section,tickets.early.saveEarly,Säästa Varakult!,Promotional tag
+Tickets Section,tickets.regular.name,Tavaline,Ticket tier name
+Tickets Section,tickets.regular.description,Standardhinnad,Ticket tier description
+Tickets Section,tickets.regular.greatDeal,Suurepärane Pakkumine!,Promotional tag
+Tickets Section,tickets.door.name,Ukselt,Ticket tier name
+Tickets Section,tickets.door.description,Ürituse päeval,Ticket tier description
+Tickets Section,tickets.adults,Täiskasvanud (18+),Age category
+Tickets Section,tickets.kids,Lapsed (4-17),Age category
+Tickets Section,tickets.mostPopular,Kõige Populaarsem,Popular tag
+Tickets Section,tickets.allActivities,Kõik tegevused kaasas,Ticket inclusion
+Tickets Section,tickets.contestEntry,Kostüümikonkursi osalemine,Ticket inclusion
+Tickets Section,tickets.choose,Vali See Pilet 🎃,CTA button
+Tickets Section,tickets.info.title,Oluline Pileti Informatsioon,Information section heading
+Tickets Section,tickets.info.costume.title,🎭 Kostüümi Reeglid,Information category
+Tickets Section,tickets.info.costume.discount,• Allahindlus kostüümiga,Information bullet
+Tickets Section,tickets.info.costume.themes,• Ainult peresõbralikud teemad,Information bullet
+Tickets Section,tickets.info.costume.contest,• Kostüümikonkursi auhinnad saadaval!,Information bullet
+Tickets Section,tickets.info.age.title,👶 Vanuse Juhised,Information category
+Tickets Section,tickets.info.age.free,• Lapsed alla 4: TASUTA sissepääs,Information bullet
+Tickets Section,tickets.info.age.kids,• Vanuses 4-17: Lastehinnad,Information bullet
+Tickets Section,tickets.info.age.accompany,• Täiskasvanud peavad saatma alla 12-aastaseid lapsi,Information bullet
+Tickets Section,tickets.secure.title,🎟️ Turvaline Veebipiletiost,Information category
+Tickets Section,tickets.secure.description,"Ohutu, turvaline maksete töötlemine. Piletid toimetatakse kohe e-postile. Mobiilpiletid aktsepteeritud ukselt.",Information description
+Tickets Section,tickets.buy,🎃 Osta Piletid Kohe!,CTA button
+Tickets Section,tickets.questions,Küsimused piletite kohta?,Question prompt
+Tickets Section,tickets.contact,Võta meiega ühendust siin!,Contact link
+
+Venue Section,venue.title,The Krypt Spooky Bar,Venue section heading
+Venue Section,venue.subtitle,Ideaalne kummituslik koht meie peresõbralikule halloweeni tähistamisele Tallinna südames!,Venue description
+Venue Section,venue.location.title,Asukoht,Information category
+Venue Section,venue.location.description,"Asub Tallinna südames, kergesti ligipääsetav ühistranspordiga ja autoga.",Location description
+Venue Section,venue.schedule.title,Ürituse Ajakava,Information category
+Venue Section,venue.schedule.doors,🚪 Uksed Avanevad,Schedule item
+Venue Section,venue.schedule.activities,🎃 Tegevused Algavad,Schedule item
+Venue Section,venue.schedule.entertainment,🎭 Otseesinemine,Schedule item
+Venue Section,venue.schedule.contest,🏆 Kostüümikonkurss,Schedule item
+Venue Section,venue.schedule.ends,👋 Üritus Lõppeb,Schedule item
+Venue Section,venue.capacity.title,Ideaalne Suurus Peredele,Information category
+Venue Section,venue.capacity.description,"Intiimne asula suurus tagab, et kõik saavad tegevustes osaleda, säilitades samal ajal hubast, kogukondlikku õhkkonda. Ruumi 120 koletisele!",Capacity description
+Venue Section,venue.transport.title,Kuidas Sinna Jõuda,Information category
+Venue Section,venue.transport.public.title,Ühistransport,Transport option
+Venue Section,venue.transport.public.description,Kergesti ligipääsetav trammi- ja bussilineadega. Kontrolli TLT.ee reaalajas sõiduplaane.,Transport description
+Venue Section,venue.transport.public.recommended,"Soovitatud: Trammiliinid 1, 2, 3 või Bussid 5, 17, 24 Vabaduse väljakuni.",Transport recommendation
+Venue Section,venue.transport.car.title,Autoga,Transport option
+Venue Section,venue.transport.car.description,Tänavaparkimine saadaval lähedal. Tasuline parkimisala kesklinnas.,Transport description
+Venue Section,venue.transport.car.tip,Nipp: Saabu vara parema parkimiskoha leidmiseks,Transport tip
+Venue Section,venue.map.title,Leia Meid Üles,Map section heading
+
+Contact Section,contact.title,Küsimused? Oleme Siin!,Contact section heading
+Contact Section,contact.subtitle,On küsimusi Monster Balli kohta? Vajad erilisi võimalusi? Soovid saada sponsoriks? Tahame sinust kuulda!,Contact description
+Contact Section,contact.getInTouch,Võta Ühendust,Contact heading
+Contact Section,contact.email,Kirjuta Meile,Contact method
+Contact Section,contact.social.title,Jälgi Meie Teekonda,Social media section
+Contact Section,contact.social.description,"Jälgi uuendusi, kulisside taga sisu ja kogukonna esiletõstmist!",Social media description
+Contact Section,contact.faq.title,Korduma Kippuvad Küsimused,FAQ section heading
+Contact Section,contact.faq.familyFriendly.question,Kas see üritus on tõesti peresõbralik?,FAQ question
+Contact Section,contact.faq.familyFriendly.answer,"Absoluutselt! Kõik tegevused on kavandatud kõigile vanustele. Meie drag etendused on peresõbralikud ja meil on eraldatud vaiksed ruumid igaühele, kes vajab pausi.",FAQ answer
+Contact Section,contact.faq.costumes.question,Kas peame kandma kostüüme?,FAQ question
+Contact Section,contact.faq.costumes.answer,"Kostüümid on soovitatavad ja saad piletile allahindluse kostüümiga! Olenemata sellest, kas riietud üles või mitte, oled teretulnud.",FAQ answer
+Contact Section,contact.faq.food.question,Kas võime tuua oma toitu?,FAQ question
+Contact Section,contact.faq.food.answer,"Kohas on näksid ja joogid ostmiseks saadaval. Väljastpoolt toit ei ole lubatud, kuid arvestame toiduallergiatega - anna lihtsalt teada!",FAQ answer
+Contact Section,contact.newsletter.title,🎃 Liitu Meie Kummitusliku Uudiskirjaga,Newsletter section
+Contact Section,contact.newsletter.description,Saa esimesena teada tulevaste Monster Balli ürituste ja eriteadete kohta!,Newsletter description
+Contact Section,contact.newsletter.subscribe,Telli Uuendused,Newsletter CTA
+Contact Section,contact.community.title,Uhkelt Toetatud Meie Kogukonna Poolt,Community section
+Contact Section,contact.community.description,"Monster Ball on võimalik tänu Tallinna kogukonna organisatsioonide, peregruppide ja kohalike ettevõtete uskumatule toetusele.",Community description
+Contact Section,contact.community.sponsor,Huvitatud sponsoriks saamisest? Tahame rääkida!,Sponsor invitation
+
+Footer Section,footer.description,"Fantastiliselt fangipärane perehaloween, mis toob kokku Tallinna kõige kaasavamad kogukonnad kummitusliku lõbu jaoks, mida kõik saavad nautida.",Footer description
+Footer Section,footer.date,1. november 2025,Event date
+Footer Section,footer.time,13:00-17:30,Event time
+Footer Section,footer.venue,The Krypt Spooky Bar,Venue name
+Footer Section,footer.familyFriendly,Peresõbralik,Feature tag
+Footer Section,footer.inclusive,LGBTQ+ Sõbralik,Feature tag
+Footer Section,footer.copyright,© 2025 Monster Ball Meeskond. Tehtud 🧡-ga Tallinna vikerkaarperede ja kogukonna jaoks.,Copyright notice

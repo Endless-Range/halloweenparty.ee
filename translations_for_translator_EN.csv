@@ -1,0 +1,160 @@
+Section,Key,English Text,Context/Notes
+Navigation,nav.home,Home,Main navigation menu
+Navigation,nav.about,About,Main navigation menu
+Navigation,nav.activities,Activities,Main navigation menu
+Navigation,nav.tickets,Tickets,Main navigation menu
+Navigation,nav.venue,Venue,Main navigation menu
+Navigation,nav.contact,Contact,Main navigation menu
+Navigation,nav.getTickets,🎫 Get Tickets,CTA button in navigation
+
+Hero Section,hero.title,Monster Ball,Main event title
+Hero Section,hero.subtitle,A Fang-tastic Family Halloween Celebration,Event tagline
+Hero Section,hero.date,"November 1st, 2025",Event date
+Hero Section,hero.time,13:00 - 17:30,Event time
+Hero Section,hero.venue,The Krypt Spooky Bar,Venue name
+Hero Section,hero.cta,🎟️ Get Your Tickets Now!,Main call-to-action button
+Hero Section,hero.earlyBird,Early Bird Prices Available • Fun for All Ages,Promotional text
+Hero Section,hero.scroll,Scroll for more spooky details,Scroll prompt
+
+About Section,about.title,Join Our Spook-tacular Family,About section heading
+About Section,about.subtitle,"Welcome to Tallinn's most inclusive Halloween celebration! Monster Ball brings together families of all colors, shapes and sizes for an unforgettable day of spooky fun that everyone can enjoy.",About description
+About Section,about.family.title,Family-Friendly,Feature title
+About Section,about.family.description,"Activities designed for all ages, from tiny monsters to grown-up ghouls. Safe, welcoming environment where families can create magical memories together.",Feature description
+About Section,about.community.title,Community Connection,Feature title
+About Section,about.community.description,"Building bonds through shared creativity and self-expression where imagination runs wild and new friendships form through costume, performance, and play.",Feature description
+About Section,about.bilingual.title,Bilingual Celebration,Feature title
+About Section,about.bilingual.description,"Connecting communities through English and Estonian, creating bridges between cultures while we celebrate Halloween together.",Feature description
+About Section,about.cta.title,Ready to Join Our Monster Family?,CTA heading
+About Section,about.cta.subtitle,"Whether you're new to Tallinn or a longtime resident, whether you have little ones or are young at heart yourself - there's a place for you at Monster Ball!",CTA description
+About Section,about.cta.allAges,✨ All Ages Welcome,Feature bullet point
+About Section,about.cta.lgbtq,🏳️‍🌈 LGBTQ+ Friendly,Feature bullet point
+About Section,about.cta.expat,🌍 Expat Community,Feature bullet point
+About Section,about.cta.costume,🎭 Costume Contest,Feature bullet point
+
+Activities Section,activities.title,Spook-tacular Activities,Activities section heading
+Activities Section,activities.subtitle,"From live performances & costume contests, to crafty monster-making and mystical fortune telling - we've got thrills and chills for every age!",Activities description
+Activities Section,activities.entertainment.title,Live Entertainment,Activity category
+Activities Section,activities.contest.title,Costume Contest Categories,Activity category
+Activities Section,activities.contest.mainTitle,Epic Costume Contest,Contest heading
+Activities Section,activities.contest.subtitle,Show off your spooky style and compete for amazing prizes in multiple categories,Contest description
+Activities Section,activities.contest.categoriesTitle,Categories,Contest categories heading
+Activities Section,activities.contest.prizes,Prizes for category winners! All contestants receive recognition for their creativity 🎁,Prize information
+Activities Section,activities.contest.littleMonster,Little Monster,Contest category
+Activities Section,activities.contest.littleMonsterAge,(0-7 years),Age range
+Activities Section,activities.contest.youngMonster,Young Monster,Contest category
+Activities Section,activities.contest.youngMonsterAge,(8-17 years),Age range
+Activities Section,activities.contest.scariest,Scariest,Contest category
+Activities Section,activities.contest.scariestType,Costume,Category type
+Activities Section,activities.contest.funniest,Funniest,Contest category
+Activities Section,activities.contest.funniestType,Costume,Category type
+Activities Section,activities.contest.bestOriginal,Best Original,Contest category
+Activities Section,activities.contest.bestOriginalType,Costume,Category type
+Activities Section,activities.contest.familyCouple,Family/Couple,Contest category
+Activities Section,activities.contest.familyCoupleType,Costume,Category type
+Activities Section,activities.contest.bestOverall,Best Overall,Contest category
+Activities Section,activities.contest.bestOverallType,Winner,Category type
+Activities Section,activities.eyeball.title,Eyeball Pong,Activity name
+Activities Section,activities.eyeball.description,Test your aim with our spooky twist on beer pong! Family-friendly version with halloween prizes.,Activity description
+Activities Section,activities.fortune.title,Witches Brew Fortunes,Activity name
+Activities Section,activities.fortune.description,Discover your Halloween destiny with mystical fortune telling and magical brew.,Activity description
+Activities Section,activities.tattoo.title,Halloween Tattoo Station,Activity name
+Activities Section,activities.tattoo.description,"Get temporary spooky tattoos! Monsters, pumpkins, and magical designs for all ages.",Activity description
+Activities Section,activities.monster.title,Monster Making Station,Activity name
+Activities Section,activities.monster.description,Create your own friendly monster! Craft activities where imagination comes to life.,Activity description
+Activities Section,activities.drag.title,Family-Friendly Drag Performances,Activity name
+Activities Section,activities.drag.description,Spooktacular shows that celebrate creativity and diversity - appropriate for all ages!,Activity description
+Activities Section,activities.drag.announcingSoon,Announcing Soon,Status message
+Activities Section,activities.drag.expandedTitle,Ghoul-icious Drag Performances,Expanded section title
+Activities Section,activities.drag.expandedDescription,"Get ready for enchanting, family-friendly drag performances that celebrate creativity, self-expression, and diversity! Our talented performers will dazzle you with spooktacular costumes, captivating lip-sync performances, and interactive shows designed to entertain guests of all ages.",Expanded description
+Activities Section,activities.drag.performersTitle,Featured Performers,Performers section heading
+Activities Section,activities.drag.performersPlaceholder,"We're curating an amazing lineup of talented drag artists who specialize in family-friendly entertainment. Stay tuned for performer announcements coming very soon!",Placeholder text
+Activities Section,activities.interactive.title,Interactive Activities,Activity category
+Activities Section,activities.interactive.subtitle,Hands-on fun designed especially for our youngest monsters and their families,Category description
+Activities Section,activities.costumeContest.title,Epic Costume Contest,Activity name
+Activities Section,activities.costumeContest.description,Multiple categories and amazing prizes! From scariest to most creative - everyone wins!,Activity description
+Activities Section,activities.dance.title,Halloween Dance Party,Activity name
+Activities Section,activities.dance.description,Monster mash music for all ages! From classic Halloween hits to family favorites.,Activity description
+
+Tickets Section,tickets.title,Get Your Tickets,Tickets section heading
+Tickets Section,tickets.subtitle,Secure your spot at Tallinn's most magical Halloween celebration! Early bird pricing available until the end of September. Discount for wearing a costume!,Tickets description
+Tickets Section,tickets.costume.discount,Costume Discount:,Discount label
+Tickets Section,tickets.costume.with,With Costume,With costume option
+Tickets Section,tickets.costume.without,No Costume,Without costume option
+Tickets Section,tickets.early.name,Early Bird,Ticket tier name
+Tickets Section,tickets.early.description,Limited time offer,Ticket tier description
+Tickets Section,tickets.early.bestValue,Best Value!,Promotional tag
+Tickets Section,tickets.early.saveEarly,Save Early!,Promotional tag
+Tickets Section,tickets.regular.name,Regular,Ticket tier name
+Tickets Section,tickets.regular.description,Standard pricing,Ticket tier description
+Tickets Section,tickets.regular.greatDeal,Great Deal!,Promotional tag
+Tickets Section,tickets.door.name,Door,Ticket tier name
+Tickets Section,tickets.door.description,Day of event,Ticket tier description
+Tickets Section,tickets.adults,Adults (18+),Age category
+Tickets Section,tickets.kids,Kids (4-17),Age category
+Tickets Section,tickets.mostPopular,Most Popular,Popular tag
+Tickets Section,tickets.allActivities,All activities included,Ticket inclusion
+Tickets Section,tickets.contestEntry,Costume contest entry,Ticket inclusion
+Tickets Section,tickets.choose,Choose This Ticket 🎃,CTA button
+Tickets Section,tickets.info.title,Important Ticket Information,Information section heading
+Tickets Section,tickets.info.costume.title,🎭 Costume Policy,Information category
+Tickets Section,tickets.info.costume.discount,• Discount when wearing a costume,Information bullet
+Tickets Section,tickets.info.costume.themes,• Family-friendly themes only,Information bullet
+Tickets Section,tickets.info.costume.contest,• Costume contest prizes available!,Information bullet
+Tickets Section,tickets.info.age.title,👶 Age Guidelines,Information category
+Tickets Section,tickets.info.age.free,• Kids under 4: FREE admission,Information bullet
+Tickets Section,tickets.info.age.kids,• Ages 4-17: Kids pricing,Information bullet
+Tickets Section,tickets.info.age.accompany,• Adults must accompany children under 12,Information bullet
+Tickets Section,tickets.secure.title,🎟️ Secure Online Ticketing,Information category
+Tickets Section,tickets.secure.description,"Safe, secure payment processing. Tickets delivered instantly via email. Mobile tickets accepted at the door.",Information description
+Tickets Section,tickets.buy,🎃 Buy Tickets Now!,CTA button
+Tickets Section,tickets.questions,Questions about tickets?,Question prompt
+Tickets Section,tickets.contact,Contact us here!,Contact link
+
+Venue Section,venue.title,The Krypt Spooky Bar,Venue section heading
+Venue Section,venue.subtitle,The perfect spooky venue for our family-friendly Halloween celebration in the heart of Tallinn!,Venue description
+Venue Section,venue.location.title,Location,Information category
+Venue Section,venue.location.description,"Located in the heart of Tallinn, easily accessible by public transport and car.",Location description
+Venue Section,venue.schedule.title,Event Schedule,Information category
+Venue Section,venue.schedule.doors,🚪 Doors Open,Schedule item
+Venue Section,venue.schedule.activities,🎃 Activities Begin,Schedule item
+Venue Section,venue.schedule.entertainment,🎭 Live Entertainment,Schedule item
+Venue Section,venue.schedule.contest,🏆 Costume Contest,Schedule item
+Venue Section,venue.schedule.ends,👋 Event Ends,Schedule item
+Venue Section,venue.capacity.title,Perfect Size for Families,Information category
+Venue Section,venue.capacity.description,"Intimate venue size ensures everyone can participate in activities while maintaining a cozy, community atmosphere. Space for 120 monsters!",Capacity description
+Venue Section,venue.transport.title,Getting There,Information category
+Venue Section,venue.transport.public.title,Public Transport,Transport option
+Venue Section,venue.transport.public.description,Easily accessible by tram and bus lines. Check TLT.ee for real-time schedules.,Transport description
+Venue Section,venue.transport.public.recommended,"Recommended: Tram lines 1, 2, 3 or Bus 5, 17, 24 to Vabaduse väljak.",Transport recommendation
+Venue Section,venue.transport.car.title,By Car,Transport option
+Venue Section,venue.transport.car.description,Street parking available nearby. Paid parking zones in city center.,Transport description
+Venue Section,venue.transport.car.tip,Tip: Arrive early for better parking options,Transport tip
+Venue Section,venue.map.title,Find Us,Map section heading
+
+Contact Section,contact.title,Questions? We're Here!,Contact section heading
+Contact Section,contact.subtitle,Have questions about Monster Ball? Need special accommodations? Want to become a sponsor? We'd love to hear from you!,Contact description
+Contact Section,contact.getInTouch,Get In Touch,Contact heading
+Contact Section,contact.email,Email Us,Contact method
+Contact Section,contact.social.title,Follow Our Journey,Social media section
+Contact Section,contact.social.description,"Follow for updates, behind-the-scenes content, and community highlights!",Social media description
+Contact Section,contact.faq.title,Frequently Asked Questions,FAQ section heading
+Contact Section,contact.faq.familyFriendly.question,Is this event really family-friendly?,FAQ question
+Contact Section,contact.faq.familyFriendly.answer,"Absolutely! All activities are designed for all ages. Our drag performances are family-appropriate, and we have dedicated quiet spaces for anyone who needs a break.",FAQ answer
+Contact Section,contact.faq.costumes.question,Do we need to wear costumes?,FAQ question
+Contact Section,contact.faq.costumes.answer,"Costumes are encouraged and you'll receive a discount on tickets with a costume! Whether you dress up or not, you're welcome.",FAQ answer
+Contact Section,contact.faq.food.question,Can we bring our own food?,FAQ question
+Contact Section,contact.faq.food.answer,"The venue will have snacks and drinks available for purchase. Outside food is not permitted, but we accommodate dietary restrictions - just let us know!",FAQ answer
+Contact Section,contact.newsletter.title,🎃 Join Our Spooky Newsletter,Newsletter section
+Contact Section,contact.newsletter.description,Be the first to know about future Monster Ball events and special announcements!,Newsletter description
+Contact Section,contact.newsletter.subscribe,Subscribe to Updates,Newsletter CTA
+Contact Section,contact.community.title,Proudly Supported By Our Community,Community section
+Contact Section,contact.community.description,"Monster Ball is made possible by the incredible support of Tallinn's community organizations, family groups, and local businesses.",Community description
+Contact Section,contact.community.sponsor,Interested in becoming a sponsor? We'd love to chat!,Sponsor invitation
+
+Footer Section,footer.description,A fang-tastic family Halloween celebration bringing together Tallinn's most inclusive communities for spooky fun that everyone can enjoy.,Footer description
+Footer Section,footer.date,"November 1st, 2025",Event date
+Footer Section,footer.time,13:00-17:30,Event time
+Footer Section,footer.venue,The Krypt Spooky Bar,Venue name
+Footer Section,footer.familyFriendly,Family-Friendly,Feature tag
+Footer Section,footer.inclusive,LGBTQ+ Inclusive,Feature tag
+Footer Section,footer.copyright,© 2025 Monster Ball Team. Made with 🧡 for Tallinn's rainbow families and community.,Copyright notice
