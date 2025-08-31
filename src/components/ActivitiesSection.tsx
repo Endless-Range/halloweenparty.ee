@@ -76,8 +76,8 @@ const ActivitiesSection = () => {
           <div className="mb-8">
             <AnnouncingSoon />
           </div>
-          
-          <div className="bg-white/10 rounded-2xl p-4 md:p-8">
+          </div>        
+          <div className="bg-white/10 rounded-2xl p-8">
             <h4 className="text-2xl font-bold text-white mb-4">
               {t('activities.drag.performersTitle')}
             </h4>
@@ -85,7 +85,7 @@ const ActivitiesSection = () => {
               {t('activities.drag.performersPlaceholder')}
             </p>
           </div>
-        </div>
+
 
         {/* Costume Contest Section */}
         <div className="text-center mb-12">
