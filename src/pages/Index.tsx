@@ -72,6 +72,17 @@ const Index = () => {
           </div>
           
           <div className="border-t border-border pt-6 mt-6">
+            <p className="text-xs text-muted-foreground mb-2">
+              {t('footer.translatedBy')}{" "}
+              <a 
+                href="https://www.linkedin.com/in/diostrat/" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="nav-link hover:text-primary transition-colors"
+              >
+                Di Ostrat
+              </a>
+            </p>
             <p className="text-xs text-muted-foreground">
               {t('footer.copyright')}
             </p>
