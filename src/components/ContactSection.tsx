@@ -151,7 +151,7 @@ const ContactSection = () => {
             <div className="flex flex-wrap justify-center gap-4 text-sm">
               <span className="bg-muted px-4 py-2 rounded-full">QSpace</span>
                             <a 
-                href="https://www.linkedin.com/in/diostrat/" 
+                href="https://www.facebook.com/groups/371908268626449" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
@@ -160,7 +160,7 @@ const ContactSection = () => {
               </a>
               <span className="bg-muted px-4 py-2 rounded-full">Heart Match</span>
               <a 
-                href="https://www.facebook.com/groups/371908268626449" 
+                href="https://www.linkedin.com/in/diostrat/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
