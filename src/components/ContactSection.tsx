@@ -150,10 +150,17 @@ const ContactSection = () => {
             <p className="text-muted-foreground mb-6">{t('contact.community.description')}</p>
             <div className="flex flex-wrap justify-center gap-4 text-sm">
               <span className="bg-muted px-4 py-2 rounded-full">QSpace</span>
-              <span className="bg-muted px-4 py-2 rounded-full">Rainbow Family & Friends Tallinn</span>
+                            <a 
+                href="https://www.linkedin.com/in/diostrat/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
+              >
+                Rainbow Family & Friends Tallinn
+              </a>
               <span className="bg-muted px-4 py-2 rounded-full">Heart Match</span>
               <a 
-                href="https://www.linkedin.com/in/diostrat/" 
+                href="https://www.facebook.com/groups/371908268626449" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
