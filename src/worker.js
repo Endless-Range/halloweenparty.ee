@@ -1,3 +1,5 @@
+import { getAssetFromKV } from '@cloudflare/kv-asset-handler'
+
 // Cloudflare Worker to handle SPA routing for Monster Ball site
 // This ensures /en, /et, and subpages serve the React app properly
 
@@ -14,23 +16,23 @@ export default {
                              pathname === '/et';
 
       if (isLanguageRoute) {
-        // Create a new request for index.html
+        // Create a new request for index.html to serve SPA routes
         const indexUrl = new URL('/index.html', url.origin);
-        const indexRequest = new Request(indexUrl, {
-          method: request.method,
-          headers: request.headers
-        });
-        return await env.ASSETS.fetch(indexRequest);
+        const indexRequest = new Request(indexUrl, request);
+        return await getAssetFromKV({ request: indexRequest, waitUntil: ctx.waitUntil });
       }
 
       // For all other requests (assets, root, etc.), serve normally
-      return await env.ASSETS.fetch(request);
+      return await getAssetFromKV({ request, waitUntil: ctx.waitUntil });
     } catch (error) {
-      // Fallback error response
-      return new Response('Internal Server Error: ' + error.message, { 
-        status: 500,
-        headers: { 'Content-Type': 'text/plain' }
-      });
+      // If asset not found or other error, try serving index.html as fallback
+      try {
+        const indexUrl = new URL('/index.html', request.url);
+        const indexRequest = new Request(indexUrl, request);
+        return await getAssetFromKV({ request: indexRequest, waitUntil: ctx.waitUntil });
+      } catch (fallbackError) {
+        return new Response('Not Found', { status: 404 });
+      }
     }
   }
 };
