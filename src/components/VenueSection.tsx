@@ -43,23 +43,23 @@ const VenueSection = () => {
                   <div className="space-y-3 text-muted-foreground">
                     <div className="flex justify-between items-center py-2 border-b border-border">
                       <span>{t('venue.schedule.doors')}</span>
-                      <span className="font-semibold ml-8">13:00</span>
+                      <span className="font-semibold">13:00</span>
                     </div>
                     <div className="flex justify-between items-center py-2 border-b border-border">
                       <span>{t('venue.schedule.activities')}</span>
-                      <span className="font-semibold ml-8">13:30</span>
+                      <span className="font-semibold">13:30</span>
                     </div>
                     <div className="flex justify-between items-center py-2 border-b border-border">
                       <span>{t('venue.schedule.entertainment')}</span>
-                      <span className="font-semibold ml-8">15:00</span>
+                      <span className="font-semibold">15:00</span>
                     </div>
                     <div className="flex justify-between items-center py-2 border-b border-border">
                       <span>{t('venue.schedule.contest')}</span>
-                      <span className="font-semibold ml-8">16:00</span>
+                      <span className="font-semibold">16:00</span>
                     </div>
                     <div className="flex justify-between items-center py-2">
                       <span>{t('venue.schedule.ends')}</span>
-                      <span className="font-semibold ml-8">17:30</span>
+                      <span className="font-semibold">17:30</span>
                     </div>
                   </div>
                 </div>
