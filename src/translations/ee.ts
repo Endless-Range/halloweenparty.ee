@@ -55,7 +55,7 @@ export const ee = {
   "activities.contest.scariestType": "Kostüüm",
   "activities.contest.funniest": "Kõige naljakam",
   "activities.contest.funniestType": "Kostüüm",
-  "activities.contest.bestOriginal": "Parim originaalkostüüm",
+  "activities.contest.bestOriginal": "Parim",
   "activities.contest.bestOriginalType": "originaalkostüüm",
   "activities.contest.familyCouple": "Perekostüüm/",
   "activities.contest.familyCoupleType": "Paariskostüüm",
