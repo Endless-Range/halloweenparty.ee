@@ -2,7 +2,14 @@ import { Button } from "@/components/ui/button";
 import { Mail, Phone, MessageSquare, Instagram, Facebook, Globe } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 const ContactSection = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  
+  // Newsletter signup URLs - different for each language
+  const newsletterUrls = {
+    en: 'https://halloween.sendsmaily.net/landing-pages/89477e95-d7b4-4f1d-9d97-0cd3842f271e/html/',
+    ee: 'https://halloween.sendsmaily.net/landing-pages/YOUR_ESTONIAN_LINK_HERE' // Replace with actual Estonian newsletter link
+  };
+  
   const socialLinks = [{
     icon: Instagram,
     name: "Instagram",
@@ -128,7 +135,7 @@ const ContactSection = () => {
             <p className="text-white/90 mb-6">
               {t('contact.newsletter.description')}
             </p>
-            <Button className="bg-white text-background hover:bg-white/90" onClick={() => window.open('mailto:hello@halloweenparty.ee?subject=Newsletter Signup', '_blank')}>
+            <Button className="bg-white text-background hover:bg-white/90" onClick={() => window.open(newsletterUrls[language], '_blank')}>
               {t('contact.newsletter.subscribe')}
             </Button>
           </div>
