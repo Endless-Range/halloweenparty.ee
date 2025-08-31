@@ -12,18 +12,16 @@ export default {
                            pathname === '/en' || 
                            pathname === '/et';
     
-    // For language routes or any route that doesn't match static assets, serve index.html
-    if (isLanguageRoute || (!pathname.includes('.') && pathname !== '/')) {
-      const response = await env.ASSETS.fetch(new URL('/index.html', url.origin));
-      return new Response(response.body, {
-        headers: {
-          'Content-Type': 'text/html; charset=utf-8',
-          'Cache-Control': 'public, max-age=0, must-revalidate'
-        }
+    // For language routes, serve index.html
+    if (isLanguageRoute) {
+      const indexRequest = new Request(new URL('/index.html', url.origin), {
+        method: request.method,
+        headers: request.headers
       });
+      return env.ASSETS.fetch(indexRequest);
     }
     
-    // For all other requests (static assets), serve from ASSETS
+    // For all other requests, serve from ASSETS
     return env.ASSETS.fetch(request);
   }
 };
