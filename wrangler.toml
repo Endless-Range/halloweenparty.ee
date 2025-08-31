@@ -1,11 +1,5 @@
-name = "monster-ball-site"
+name = "halloween-party"
 compatibility_date = "2025-08-31"
 
 [assets]
 directory = "./dist"
-
-# SPA routing - redirect all routes to index.html
-[[assets.redirects]]
-from = "/*"
-to = "/index.html"
-status = 200
