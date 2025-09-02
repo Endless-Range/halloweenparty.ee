@@ -158,7 +158,14 @@ const ContactSection = () => {
               >
                 Rainbow Family & Friends Tallinn
               </a>
-              <span className="bg-muted px-4 py-2 rounded-full">Heart Match</span>
+                                          <a 
+                href="https://www.instagram.com/heartmatch_events" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
+              >
+                HeartMatch
+              </a>
               <a 
                 href="https://www.linkedin.com/in/diostrat/" 
                 target="_blank" 
