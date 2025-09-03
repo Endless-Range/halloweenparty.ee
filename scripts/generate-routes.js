@@ -6,6 +6,16 @@ const indexTemplate = fs.readFileSync('index.html', 'utf8');
 
 // Define meta data for each route
 const routes = {
+  '/index.html': {
+    title: 'Monster Ball 2025 - Family-Friendly Halloween Party in Tallinn | HalloweenParty.ee',
+    description: 'Join Monster Ball 2025 - A fang-tastic family Halloween celebration in Tallinn! November 1st at The Krypt. Games, prizes, inclusive community fun for all ages.',
+    ogTitle: 'Monster Ball 2025 - Family Halloween Party Tallinn',
+    ogImage: 'https://halloweenparty.ee/monster-ball.png',
+    ogUrl: 'https://halloweenparty.ee',
+    lang: 'en',
+    structuredDataName: 'Monster Ball 2025',
+    structuredDataAlt: 'KolliBall 2025'
+  },
   '/en/index.html': {
     title: 'Monster Ball 2025 - Family-Friendly Halloween Party in Tallinn | HalloweenParty.ee',
     description: 'Join Monster Ball 2025 - A fang-tastic family Halloween celebration in Tallinn! November 1st at The Krypt. Games, prizes, inclusive community fun for all ages.',
@@ -68,42 +78,5 @@ Object.entries(routes).forEach(([route, meta]) => {
   console.log(`Generated: ${filePath}`);
 });
 
-// Create a redirect-only root index.html
-const redirectHtml = `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Monster Ball 2025 - Halloween Party Tallinn</title>
-  <meta name="description" content="Join Monster Ball 2025 - A family-friendly Halloween celebration in Tallinn!">
-  <meta property="og:title" content="Monster Ball 2025 - Halloween Party Tallinn">
-  <meta property="og:description" content="Join Monster Ball 2025 - A family-friendly Halloween celebration in Tallinn!">
-  <meta property="og:image" content="https://halloweenparty.ee/monster-ball.png">
-  <meta property="og:url" content="https://halloweenparty.ee">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://halloweenparty.ee/monster-ball.png">
-  <script>
-    // Immediate redirect based on browser language
-    const browserLang = navigator.language.toLowerCase();
-    const browserLangs = navigator.languages?.map(l => l.toLowerCase()) || [];
-    
-    // Check if Estonian is preferred
-    if (browserLang.startsWith('et') || browserLangs.some(l => l.startsWith('et'))) {
-      window.location.replace('/et');
-    } else {
-      window.location.replace('/en');
-    }
-  </script>
-  <noscript>
-    <meta http-equiv="refresh" content="0; url=/en">
-  </noscript>
-</head>
-<body>
-  <p>Redirecting...</p>
-</body>
-</html>`;
-
-fs.writeFileSync(path.join(buildDir, 'index.html'), redirectHtml);
-console.log('Generated: dist/index.html (redirect only)');
 
 console.log('✅ Route-specific HTML files generated successfully!');
