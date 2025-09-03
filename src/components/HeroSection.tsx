@@ -55,7 +55,11 @@ const HeroSection = () => {
 
         {/* Primary CTA */}
         <div className="space-y-4">
-          <Button size="lg" className="btn-hero text-2xl px-12 py-6 animate-glow-pulse" onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}>
+          <Button 
+            size="lg" 
+            className="btn-hero text-2xl px-12 py-6 animate-glow-pulse" 
+            onClick={() => document.getElementById('tickets')?.scrollIntoView({ behavior: 'smooth' })}
+          >
             {t('hero.cta')}
           </Button>
           <p className="text-muted-foreground">{t('hero.earlyBird')}</p>

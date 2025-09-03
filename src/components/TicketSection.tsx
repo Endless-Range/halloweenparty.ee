@@ -4,9 +4,17 @@ import { useState } from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
 const TicketSection = () => {
   const {
-    t
+    t,
+    language
   } = useLanguage();
   const [withCostume, setWithCostume] = useState(true);
+  
+  // Get the correct Fienta URL based on language
+  const getFientaUrl = () => {
+    return language === 'ee' 
+      ? 'https://fienta.com/et/halloween-party-tallinn-2025'
+      : 'https://fienta.com/halloween-party-tallinn-2025';
+  };
   const pricingData = {
     "Early Bird": {
       adults: {
@@ -141,9 +149,12 @@ const TicketSection = () => {
                 </li>
               </ul>
 
-              <Button className={`w-full ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80'} group-hover:scale-105 transition-transform font-bold`} size="lg" onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}>
+              <a 
+                href={getFientaUrl()}
+                className={`w-full inline-block text-center ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80 text-secondary-foreground'} group-hover:scale-105 transition-transform font-bold py-3 px-6 rounded-lg fienta-ticket-link`}
+              >
                 {t('tickets.choose')}
-              </Button>
+              </a>
             </div>)}
         </div>
 
@@ -184,9 +195,12 @@ const TicketSection = () => {
 
         {/* Final CTA */}
         <div className="text-center mt-12">
-          <Button size="lg" className="btn-hero text-xl px-10 py-4" onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}>
+          <a 
+            href={getFientaUrl()} 
+            className="btn-hero text-xl px-10 py-4 inline-block rounded-xl fienta-ticket-link"
+          >
             {t('tickets.buy')}
-          </Button>
+          </a>
           <p className="text-muted-foreground mt-4">
             {t('tickets.questions')} <button className="nav-link">{t('tickets.contact')}</button>
           </p>

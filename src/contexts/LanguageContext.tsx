@@ -46,7 +46,11 @@ interface LanguageProviderProps {
 export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) => {
   const navigate = useNavigate();
   const location = useLocation();
-  const [language, setLanguageState] = useState<Language>(() => getLanguageFromPath(location.pathname));
+  const [isInitializing, setIsInitializing] = useState(location.pathname === '/');
+  const [language, setLanguageState] = useState<Language>(() => {
+    // Always initialize based on URL path to avoid flashing
+    return getLanguageFromPath(location.pathname);
+  });
 
   // Update language when URL changes
   useEffect(() => {
@@ -58,23 +62,20 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
 
   // Handle initial redirect for root path
   useEffect(() => {
-    if (location.pathname === '/') {
-      // Only do browser detection on very first visit
+    if (location.pathname === '/' && isInitializing) {
       const isFirstVisit = !localStorage.getItem('monster-ball-language-visited');
       if (isFirstVisit) {
         localStorage.setItem('monster-ball-language-visited', 'true');
         const detectedLang = detectBrowserLanguage();
-        if (detectedLang === 'ee') {
-          navigate('/et', { replace: true });
-        } else {
-          navigate('/en', { replace: true });
-        }
+        setLanguageState(detectedLang); // Set language immediately
+        navigate(detectedLang === 'ee' ? '/et' : '/en', { replace: true });
       } else {
-        // For return visitors, redirect to English by default
+        setLanguageState('en');
         navigate('/en', { replace: true });
       }
+      setIsInitializing(false);
     }
-  }, [location.pathname, navigate]);
+  }, [location.pathname, navigate, isInitializing]);
 
   const setLanguage = (lang: Language) => {
     setLanguageState(lang);
@@ -102,6 +103,11 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
     setLanguage,
     t
   };
+
+  // Don't render children while initializing to prevent flash
+  if (isInitializing) {
+    return null;
+  }
   
   return (
     <LanguageContext.Provider value={value}>
