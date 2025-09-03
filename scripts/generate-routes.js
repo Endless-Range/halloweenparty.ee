@@ -38,16 +38,16 @@ if (!fs.existsSync(buildDir)) {
 Object.entries(routes).forEach(([route, meta]) => {
   let html = indexTemplate;
   
-  // Replace meta tags (accounting for self-closing tags)
+  // Replace meta tags
   html = html.replace(/<title>.*<\/title>/, `<title>${meta.title}</title>`);
-  html = html.replace(/<meta name="description" content="[^"]*"(\s*\/)?>/, `<meta name="description" content="${meta.description}" />`);
-  html = html.replace(/<meta property="og:title" content="[^"]*"(\s*\/)?>/, `<meta property="og:title" content="${meta.ogTitle}" />`);
-  html = html.replace(/<meta property="og:description" content="[^"]*"(\s*\/)?>/, `<meta property="og:description" content="${meta.description}" />`);
-  html = html.replace(/<meta property="og:image" content="[^"]*"(\s*\/)?>/, `<meta property="og:image" content="${meta.ogImage}" />`);
-  html = html.replace(/<meta property="og:url" content="[^"]*"(\s*\/)?>/, `<meta property="og:url" content="${meta.ogUrl}" />`);
-  html = html.replace(/<meta name="twitter:title" content="[^"]*"(\s*\/)?>/, `<meta name="twitter:title" content="${meta.ogTitle}" />`);
-  html = html.replace(/<meta name="twitter:description" content="[^"]*"(\s*\/)?>/, `<meta name="twitter:description" content="${meta.description}" />`);
-  html = html.replace(/<meta name="twitter:image" content="[^"]*"(\s*\/)?>/, `<meta name="twitter:image" content="${meta.ogImage}" />`);
+  html = html.replace(/<meta name="description" content=".*">/, `<meta name="description" content="${meta.description}">`);
+  html = html.replace(/<meta property="og:title" content=".*">/, `<meta property="og:title" content="${meta.ogTitle}">`);
+  html = html.replace(/<meta property="og:description" content=".*">/, `<meta property="og:description" content="${meta.description}">`);
+  html = html.replace(/<meta property="og:image" content=".*">/, `<meta property="og:image" content="${meta.ogImage}">`);
+  html = html.replace(/<meta property="og:url" content=".*">/, `<meta property="og:url" content="${meta.ogUrl}">`);
+  html = html.replace(/<meta name="twitter:title" content=".*">/, `<meta name="twitter:title" content="${meta.ogTitle}">`);
+  html = html.replace(/<meta name="twitter:description" content=".*">/, `<meta name="twitter:description" content="${meta.description}">`);
+  html = html.replace(/<meta name="twitter:image" content=".*">/, `<meta name="twitter:image" content="${meta.ogImage}">`);
   html = html.replace(/<html lang="en">/, `<html lang="${meta.lang}">`);
   
   // Update structured data
@@ -74,14 +74,7 @@ const redirectHtml = `<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Monster Ball 2025 - Halloween Party Tallinn</title>
-  <meta name="description" content="Join Monster Ball 2025 - A family-friendly Halloween celebration in Tallinn!">
-  <meta property="og:title" content="Monster Ball 2025 - Halloween Party Tallinn">
-  <meta property="og:description" content="Join Monster Ball 2025 - A family-friendly Halloween celebration in Tallinn!">
-  <meta property="og:image" content="https://halloweenparty.ee/monster-ball.png">
-  <meta property="og:url" content="https://halloweenparty.ee">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://halloweenparty.ee/monster-ball.png">
+  <title>Redirecting...</title>
   <script>
     // Immediate redirect based on browser language
     const browserLang = navigator.language.toLowerCase();
