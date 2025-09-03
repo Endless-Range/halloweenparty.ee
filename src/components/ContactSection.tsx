@@ -13,8 +13,8 @@ const ContactSection = () => {
   const socialLinks = [{
     icon: Instagram,
     name: "Instagram",
-    handle: "@monsterball.ee",
-    url: "#",
+    handle: "@halloweenpartyee",
+    url: "https://www.instagram.com/halloweenpartyee",
     color: "text-halloween-pink"
   }, {
     icon: Facebook,
