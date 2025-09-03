@@ -50,12 +50,11 @@ const SEO: React.FC<SEOProps> = ({
       ogUrl.setAttribute('content', currentUrl);
     }
 
-    // Update OG image based on language
+    // Update OG image
     const ogImage = document.querySelector('meta[property="og:image"]');
     if (ogImage) {
       const baseUrl = 'https://halloweenparty.ee';
-      const imageName = language === 'ee' ? 'kolliball.png' : 'monster-ball.png';
-      ogImage.setAttribute('content', `${baseUrl}/${imageName}`);
+      ogImage.setAttribute('content', `${baseUrl}/monster-ball-kolliball.png`);
     }
 
     // Update Twitter meta tags
@@ -65,12 +64,11 @@ const SEO: React.FC<SEOProps> = ({
     const twitterDescription = document.querySelector('meta[name="twitter:description"]');
     if (twitterDescription) twitterDescription.setAttribute('content', description);
 
-    // Update Twitter image based on language
+    // Update Twitter image
     const twitterImage = document.querySelector('meta[name="twitter:image"]');
     if (twitterImage) {
       const baseUrl = 'https://halloweenparty.ee';
-      const imageName = language === 'ee' ? 'kolliball.png' : 'monster-ball.png';
-      twitterImage.setAttribute('content', `${baseUrl}/${imageName}`);
+      twitterImage.setAttribute('content', `${baseUrl}/monster-ball-kolliball.png`);
     }
 
     // Update canonical URL
