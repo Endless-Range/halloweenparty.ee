@@ -91,7 +91,7 @@ const Navigation = () => {
 
               <Button 
                 className="btn-hero px-6 py-2 text-sm"
-                onClick={() => window.open('https://fienta.com/monster-ball-2025', '_blank')}
+                onClick={() => scrollToSection('#tickets')}
               >
                 {t('nav.getTickets')}
               </Button>
@@ -152,7 +152,7 @@ const Navigation = () => {
                 <Button 
                   className="btn-hero mt-4"
                   onClick={() => {
-                    window.open('https://fienta.com/monster-ball-2025', '_blank');
+                    scrollToSection('#tickets');
                     setIsMobileMenuOpen(false);
                   }}
                 >
