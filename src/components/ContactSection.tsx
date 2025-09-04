@@ -14,7 +14,7 @@ const ContactSection = () => {
     icon: Instagram,
     name: "Instagram",
     handle: "@halloweenpartyee",
-    url: "https://www.instagram.com/halloweenpartyee",
+    url: "https://www.instagram.com/halloweenparty.ee",
     color: "text-halloween-pink"
   }, {
     icon: Facebook,
@@ -26,7 +26,7 @@ const ContactSection = () => {
     icon: Globe,
     name: "Website",
     handle: "HalloweenParty.ee",
-    url: "#",
+    url: "https://halloweenparty.ee",
     color: "text-halloween-green"
   }];
   const faqItems = [{
