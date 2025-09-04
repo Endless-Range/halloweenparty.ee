@@ -20,7 +20,7 @@ const ContactSection = () => {
     icon: Facebook,
     name: "Facebook",
     handle: "Monster Ball Tallinn",
-    url: "#",
+    url: "https://www.facebook.com/profile.php?id=61580112790982",
     color: "text-primary"
   }, {
     icon: Globe,
