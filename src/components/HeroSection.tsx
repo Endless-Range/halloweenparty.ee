@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/monster-ball-hero-clear-center.jpg";
+import heroImage from "@/assets/monster-ball-hero-monsters.png";
 import pumpkinSm from "@/assets/Pumpkin-sm.png";
 import ghostSm from "@/assets/Ghost-sm-1.png";
 import ravenSm from "@/assets/Raven-sm.png";

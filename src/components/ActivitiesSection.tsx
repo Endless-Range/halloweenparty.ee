@@ -155,7 +155,7 @@ const ActivitiesSection = () => {
         }}>
               <div className="activity-card text-center h-full">
                 <div className="mb-4 group-hover:animate-bounce-halloween">
-                  <img src={activity.icon} alt={`${activity.title} icon`} className="w-16 h-16 mx-auto" />
+                  <img src={activity.icon} alt={`${activity.title} icon`} className="w-16 h-16 mx-auto" style={{filter: 'drop-shadow(0 0 12px rgba(50, 205, 50, 0.8))'}} />
                 </div>
                 <h3 className={`text-xl font-bold mb-3 ${activity.color}`}>
                   {activity.title}
