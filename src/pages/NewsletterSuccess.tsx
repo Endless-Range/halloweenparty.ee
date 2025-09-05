@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
 import SEO from "@/components/SEO";
 import Navigation from "@/components/Navigation";
+import pumpkinSm from "@/assets/Pumpkin-sm.png";
 
 const NewsletterSuccess = () => {
   const { t, language } = useLanguage();
@@ -72,9 +73,10 @@ const NewsletterSuccess = () => {
           {/* Back to Home Button */}
           <Button 
             onClick={handleBackHome}
-            className="btn-hero px-8 py-4 text-lg animate-fade-in-up"
+            className="btn-hero px-8 py-4 text-lg animate-fade-in-up flex items-center justify-center gap-2"
             style={{ animationDelay: '0.6s' }}
           >
+            <img src={pumpkinSm} alt="Pumpkin" className="w-10 h-auto" />
             {t('newsletter.success.backHome')}
           </Button>
 

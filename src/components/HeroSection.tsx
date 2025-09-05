@@ -1,5 +1,9 @@
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/monster-ball-hero-clear-center.jpg";
+import pumpkinSm from "@/assets/Pumpkin-sm.png";
+import ghostSm from "@/assets/Ghost-sm-1.png";
+import ravenSm from "@/assets/Raven-sm.png";
+import spiderSm from "@/assets/Spider-sm.png";
 import { Calendar, Clock, MapPin } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 const HeroSection = () => {
@@ -14,14 +18,28 @@ const HeroSection = () => {
 
       {/* Floating Halloween Elements */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-20 left-10 text-6xl animate-float-spooky">🎃</div>
-        <div className="absolute top-32 right-16 text-4xl animate-bounce-halloween">🦇</div>
-        <div className="absolute bottom-40 left-20 text-5xl animate-float-spooky" style={{
-        animationDelay: '1s'
-      }}>👻</div>
-        <div className="absolute top-40 left-1/3 text-3xl animate-bounce-halloween" style={{
-        animationDelay: '2s'
-      }}>🕷️</div>
+        <img 
+          src={pumpkinSm} 
+          alt="Floating pumpkin" 
+          className="absolute top-20 left-10 w-16 h-auto animate-float-spooky"
+        />
+        <img 
+          src={ravenSm} 
+          alt="Floating raven" 
+          className="absolute top-32 right-16 w-24 h-auto animate-bounce-halloween -scale-x-100"
+        />
+        <img 
+          src={ghostSm} 
+          alt="Floating ghost" 
+          className="absolute bottom-40 left-20 w-14 h-auto animate-float-spooky" 
+          style={{animationDelay: '1s'}}
+        />
+        <img 
+          src={spiderSm} 
+          alt="Floating spider" 
+          className="absolute top-40 left-1/3 w-10 h-auto animate-bounce-halloween" 
+          style={{animationDelay: '2s'}}
+        />
       </div>
 
       {/* Main Content */}
@@ -60,7 +78,8 @@ const HeroSection = () => {
             className="btn-hero text-2xl px-12 py-6 animate-glow-pulse" 
             onClick={() => document.getElementById('tickets')?.scrollIntoView({ behavior: 'smooth' })}
           >
-            {t('hero.cta')}
+            <img src={spiderSm} alt="Spider" className="w-12 h-auto mr-2" />
+            Get Your Tickets Now!
           </Button>
           <p className="text-muted-foreground">{t('hero.earlyBird')}</p>
         </div>

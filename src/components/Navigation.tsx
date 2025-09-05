@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
+import pumpkinSm from "@/assets/Pumpkin-sm.png";
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -45,7 +46,11 @@ const Navigation = () => {
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <div className="flex items-center gap-3 cursor-pointer" onClick={() => scrollToSection('#hero')}>
-              <span className="text-3xl animate-bounce-halloween">🎃</span>
+              <img 
+                src={pumpkinSm} 
+                alt="Monster Ball logo" 
+                className="w-8 h-auto animate-bounce-halloween"
+              />
               <div>
                 <h1 className="text-xl font-halloween gradient-text">Monster Ball</h1>
                 <p className="text-xs text-muted-foreground">HalloweenParty.ee</p>

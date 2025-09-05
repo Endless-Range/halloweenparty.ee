@@ -4,6 +4,8 @@ import eyeballPongIcon from "@/assets/eyeball-pong-icon.png";
 import crystalBallIcon from "@/assets/crystal-ball-icon.png";
 import tattooStationIcon from "@/assets/tattoo-station-icon.png";
 import monsterMakingIcon from "@/assets/monster-making-icon.png";
+import ghostSm from "@/assets/Ghost-sm.png";
+import ghostSm1 from "@/assets/Ghost-sm-1.png";
 import { useLanguage } from "@/contexts/LanguageContext";
 const ActivitiesSection = () => {
   const {
@@ -61,11 +63,11 @@ const ActivitiesSection = () => {
         {/* Drag Performances Section - Featured First */}
         <div className="text-center mb-12 p-8">
           <div className="flex items-center justify-center gap-4 mb-6">
-            <div className="text-5xl">🎭</div>
+            <img src={ghostSm1} alt="Ghost" className="w-12 h-auto" />
             <h3 className="text-4xl font-halloween gradient-text">
               {t('activities.drag.expandedTitle')}
             </h3>
-            <div className="text-5xl">🎭</div>
+            <img src={ghostSm} alt="Ghost" className="w-12 h-auto" />
           </div>
           <p className="text-xl text-muted-foreground max-w-4xl mx-auto mb-8 leading-relaxed">
             {t('activities.drag.expandedDescription')}

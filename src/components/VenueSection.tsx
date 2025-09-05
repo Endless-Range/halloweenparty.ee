@@ -1,5 +1,6 @@
 import { MapPin, Clock, Car, Train, Users, Accessibility } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import pumpkinSm from "@/assets/Pumpkin-sm.png";
 const VenueSection = () => {
   const { t } = useLanguage();
   return <section className="py-20 bg-background relative overflow-hidden">
@@ -46,7 +47,10 @@ const VenueSection = () => {
                       <span className="font-semibold ml-8">13:00</span>
                     </div>
                     <div className="flex justify-between items-center py-2 border-b border-border">
-                      <span>{t('venue.schedule.activities')}</span>
+                      <span className="flex items-center gap-2">
+                        <img src={pumpkinSm} alt="Pumpkin" className="w-8 h-auto" />
+                        {t('venue.schedule.activities')}
+                      </span>
                       <span className="font-semibold ml-8">13:30</span>
                     </div>
                     <div className="flex justify-between items-center py-2 border-b border-border">

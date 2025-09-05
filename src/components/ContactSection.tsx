@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Mail, Phone, MessageSquare, Instagram, Facebook, Globe } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import spiderSm from "@/assets/Spider-sm.png";
 const ContactSection = () => {
   const { t, language } = useLanguage();
   
@@ -129,7 +130,8 @@ const ContactSection = () => {
         {/* Newsletter Signup */}
         <div className="mt-16">
           <div className="bg-gradient-accent rounded-xl p-8 text-center max-w-4xl mx-auto">
-            <h3 className="text-2xl font-bold text-white mb-4">
+            <h3 className="text-2xl font-bold text-white mb-4 flex items-center justify-center gap-3">
+              <img src={spiderSm} alt="Spider" className="w-12 h-auto" />
               {t('contact.newsletter.title')}
             </h3>
             <p className="text-white/90 mb-6">
@@ -150,7 +152,7 @@ const ContactSection = () => {
             <p className="text-muted-foreground mb-6">{t('contact.community.description')}</p>
             <div className="flex flex-wrap justify-center gap-4 text-sm">
               <span className="bg-muted px-4 py-2 rounded-full">QSpace</span>
-                            <a 
+              <a 
                 href="https://www.facebook.com/groups/371908268626449" 
                 target="_blank" 
                 rel="noopener noreferrer"
@@ -158,7 +160,7 @@ const ContactSection = () => {
               >
                 Rainbow Family & Friends Tallinn
               </a>
-                                          <a 
+              <a 
                 href="https://www.instagram.com/heartmatch_events" 
                 target="_blank" 
                 rel="noopener noreferrer"
@@ -173,6 +175,14 @@ const ContactSection = () => {
                 className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
               >
                 Di Ostrat
+              </a>
+              <a 
+                href="https://www.instagram.com/helmehirmutis/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
+              >
+                Helmehirmutis
               </a>
             </div>
             <p className="text-muted-foreground text-sm mt-6">

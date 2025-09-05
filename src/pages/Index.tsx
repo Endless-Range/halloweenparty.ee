@@ -6,6 +6,8 @@ import ContactSection from "@/components/ContactSection";
 import Navigation from "@/components/Navigation";
 import SEO from "@/components/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
+import pumpkinSm from "@/assets/Pumpkin-sm.png";
+import ghostSm from "@/assets/Ghost-sm.png";
 
 const Index = () => {
   const { t } = useLanguage();
@@ -47,12 +49,12 @@ const Index = () => {
       <footer className="py-12 bg-background border-t border-border">
         <div className="container mx-auto px-4 text-center">
           <div className="flex items-center justify-center gap-3 mb-6">
-            <span className="text-4xl animate-float-spooky">🎃</span>
+            <img src={pumpkinSm} alt="Pumpkin" className="w-10 h-auto animate-float-spooky" />
             <div>
               <h2 className="text-2xl font-halloween gradient-text">Monster Ball 2025</h2>
               <p className="text-muted-foreground">HalloweenParty.ee</p>
             </div>
-            <span className="text-4xl animate-float-spooky" style={{animationDelay: '1s'}}>👻</span>
+            <img src={ghostSm} alt="Ghost" className="w-10 h-auto animate-float-spooky" style={{animationDelay: '1s'}} />
           </div>
           
           <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
@@ -72,6 +74,17 @@ const Index = () => {
           </div>
           
           <div className="border-t border-border pt-6 mt-6">
+            <p className="text-xs text-muted-foreground mb-2">
+              {t('footer.illustratedBy')}{" "}
+              <a 
+                href="https://www.instagram.com/helmehirmutis/" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="nav-link hover:text-primary transition-colors"
+              >
+                Helmehirmutis
+              </a>
+            </p>
             <p className="text-xs text-muted-foreground mb-2">
               {t('footer.translatedBy')}{" "}
               <a 

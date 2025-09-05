@@ -2,6 +2,9 @@ import { Button } from "@/components/ui/button";
 import { Check, Clock, Star } from "lucide-react";
 import { useState } from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import pumpkinSm from "@/assets/Pumpkin-sm.png";
+import ghostSm from "@/assets/Ghost-sm.png";
+import ravenSm from "@/assets/Raven-sm.png";
 const TicketSection = () => {
   const {
     t,
@@ -151,8 +154,9 @@ const TicketSection = () => {
 
               <a 
                 href={getFientaUrl()}
-                className={`w-full inline-block text-center ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80 text-secondary-foreground'} group-hover:scale-105 transition-transform font-bold py-3 px-6 rounded-lg fienta-ticket-link`}
+                className={`w-full inline-block text-center ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80 text-secondary-foreground'} group-hover:scale-105 transition-transform font-bold py-3 px-6 rounded-lg fienta-ticket-link flex items-center justify-center gap-2`}
               >
+                <img src={pumpkinSm} alt="Pumpkin" className="w-10 h-auto" />
                 {t('tickets.choose')}
               </a>
             </div>)}
@@ -165,7 +169,10 @@ const TicketSection = () => {
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-muted-foreground">
             <div>
-              <h4 className="font-semibold text-foreground mb-3">{t('tickets.info.costume.title')}</h4>
+              <h4 className="font-semibold text-foreground mb-3 flex items-center gap-2">
+                <img src={ghostSm} alt="Ghost" className="w-5 h-auto" />
+                {t('tickets.info.costume.title')}
+              </h4>
               <ul className="space-y-2 text-sm">
                 <li>{t('tickets.info.costume.discount')}</li>
                 <li>{t('tickets.info.costume.themes')}</li>
@@ -173,7 +180,10 @@ const TicketSection = () => {
               </ul>
             </div>
             <div>
-              <h4 className="font-semibold text-foreground mb-3">{t('tickets.info.age.title')}</h4>
+              <h4 className="font-semibold text-foreground mb-3 flex items-center gap-2">
+                <img src={ravenSm} alt="Raven" className="w-10 h-auto" style={{filter: 'drop-shadow(0 0 12px rgba(50, 205, 50, 0.8))'}} />
+                {t('tickets.info.age.title')}
+              </h4>
               <ul className="space-y-2 text-sm">
                 <li>{t('tickets.info.age.free')}</li>
                 <li>{t('tickets.info.age.kids')}</li>
@@ -197,8 +207,9 @@ const TicketSection = () => {
         <div className="text-center mt-12">
           <a 
             href={getFientaUrl()} 
-            className="btn-hero text-xl px-10 py-4 inline-block rounded-xl fienta-ticket-link"
+            className="btn-hero text-xl px-10 py-4 rounded-xl fienta-ticket-link inline-flex items-center justify-center gap-2"
           >
+            <img src={pumpkinSm} alt="Pumpkin" className="w-12 h-auto" />
             {t('tickets.buy')}
           </a>
           <p className="text-muted-foreground mt-4">

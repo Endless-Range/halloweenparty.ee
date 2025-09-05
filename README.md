@@ -77,21 +77,21 @@ Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-trick
 ### Brand Colors (Hex Codes)
 
 #### Primary Brand Colors:
-- **Halloween Orange**: `#FF6B35` (`hsl(24, 95%, 53%)`)
-- **Halloween Purple**: `#9333EA` (`hsl(275, 83%, 55%)`)  
-- **Spooky Green**: `#A3E635` (`hsl(82, 84%, 67%)`)
-- **Halloween Pink**: `#F472B6` (`hsl(320, 85%, 70%)`)
-- **Halloween Gold**: `#EAB308` (`hsl(45, 93%, 58%)`)
+- **Halloween Orange**: `#FF4500` (`hsl(16, 100%, 50%)`) - Vibrant orange from pumpkin and ghost boots
+- **Witch Purple**: `#8B2CF5` (`hsl(268, 91%, 57%)`) - Rich purple from raven and spider illustrations  
+- **Monster Green**: `#32CD32` (`hsl(120, 61%, 50%)`) - Bright green from pumpkin stem and spider accents
+- **Halloween Pink**: `#F472B6` (`hsl(320, 85%, 70%)`) - For rainbow/inclusive elements
+- **Pumpkin Gold**: `#FFD700` (`hsl(51, 100%, 50%)`) - Complements the rainbow gradient in pumpkin's face
 
 #### Background Colors:
-- **Background**: `#0A0A0F` (`hsl(254, 43%, 4%)`) - Deep purple-black
-- **Card Background**: `#14141A` (`hsl(254, 20%, 8%)`) - Dark purple
-- **Foreground**: `#FEF7ED` (`hsl(38, 91%, 98%)`) - Warm white
+- **Deep Background**: `#1A0A2E` (`hsl(267, 64%, 11%)`) - Rich purple-black main background
+- **Card Background**: `#14141A` (`hsl(240, 13%, 9%)`) - Slightly lighter for content areas
+- **Ghost Cream**: `#F5F5DC` (`hsl(60, 56%, 91%)`) - Warm cream tone for text and foreground
 
 #### Additional Colors:
-- **Border**: `#2A2A35` (`hsl(254, 15%, 20%)`)
-- **Input**: `#1F1F26` (`hsl(254, 15%, 15%)`)
-- **Muted**: `#26262E` (`hsl(254, 15%, 15%)`)
+- **Border/Accent**: `#2A2A35` (`hsl(240, 12%, 19%)`) - Perfect for subtle boundaries
+- **Input**: `#14141A` (`hsl(240, 13%, 9%)`) - Matches card background
+- **Muted**: `#2A2A35` (`hsl(240, 12%, 19%)`) - For muted elements
 
 ### Typography
 
@@ -101,6 +101,9 @@ Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-trick
 - **Halloween Headers**: Griffy (Google Font)
 
 ### Special Effects:
-- **Orange Glow**: Box shadow with Halloween Orange
-- **Purple Glow**: Box shadow with Halloween Purple  
-- **Green Glow**: Box shadow with Spooky Green
+- **Orange Glow**: Box shadow with Halloween Orange (`#FF4500`)
+- **Purple Glow**: Box shadow with Witch Purple (`#8B2CF5`)  
+- **Green Glow**: Box shadow with Monster Green (`#32CD32`)
+
+### Visual Assets:
+- **Floating Elements**: PNG images (Pumpkin-sm.png, Ghost-sm.png, Raven-sm.png, Spider-sm.png) with `animate-float-spooky` and `animate-bounce-halloween` animations

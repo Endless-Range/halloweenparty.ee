@@ -7,55 +7,55 @@
 @layer base {
   :root {
     /* Halloween Color Palette */
-    --background: 254 43% 4%; /* Deep purple-black */
-    --foreground: 38 91% 98%; /* Warm white */
+    --background: 267 64% 11%; /* Deep Background #1A0A2E */
+    --foreground: 60 56% 91%; /* Ghost Cream #F5F5DC */
 
-    --card: 254 20% 8%; /* Dark purple card */
-    --card-foreground: 38 91% 98%;
+    --card: 240 13% 9%; /* Card Background #14141A */
+    --card-foreground: 60 56% 91%; /* Ghost Cream */
 
-    --popover: 254 20% 8%;
-    --popover-foreground: 38 91% 98%;
+    --popover: 240 13% 9%;
+    --popover-foreground: 60 56% 91%;
 
     /* Monster Ball Brand Colors */
-    --primary: 24 95% 53%; /* Vibrant Halloween Orange */
-    --primary-foreground: 254 43% 4%;
+    --primary: 16 100% 50%; /* Halloween Orange #FF4500 */
+    --primary-foreground: 267 64% 11%; /* Deep Background for contrast */
     
-    --secondary: 275 83% 55%; /* Deep Halloween Purple */
-    --secondary-foreground: 38 91% 98%;
+    --secondary: 268 91% 57%; /* Witch Purple #8B2CF5 */
+    --secondary-foreground: 60 56% 91%; /* Ghost Cream */
 
-    --accent: 82 84% 67%; /* Spooky Lime Green */
-    --accent-foreground: 254 43% 4%;
+    --accent: 120 61% 50%; /* Monster Green #32CD32 */
+    --accent-foreground: 267 64% 11%; /* Deep Background for contrast */
 
-    --muted: 254 15% 15%; /* Muted dark purple */
-    --muted-foreground: 38 45% 70%;
+    --muted: 240 12% 19%; /* Border/Accent #2A2A35 */
+    --muted-foreground: 60 40% 70%; /* Muted Ghost Cream */
 
     /* Special Halloween Colors */
-    --halloween-orange: 24 95% 53%;
-    --halloween-purple: 275 83% 55%;
-    --halloween-green: 82 84% 67%;
+    --halloween-orange: 16 100% 50%; /* #FF4500 */
+    --halloween-purple: 268 91% 57%; /* #8B2CF5 */
+    --halloween-green: 120 61% 50%; /* #32CD32 */
     --halloween-pink: 320 85% 70%; /* For rainbow/inclusive element */
-    --halloween-gold: 45 93% 58%; /* For prizes/awards */
+    --halloween-gold: 51 100% 50%; /* Pumpkin Gold #FFD700 */
 
     /* Interactive States */
     --destructive: 0 84% 60%;
-    --destructive-foreground: 38 91% 98%;
+    --destructive-foreground: 60 56% 91%;
 
-    --border: 254 15% 20%;
-    --input: 254 15% 15%;
-    --ring: 24 95% 53%;
+    --border: 240 12% 19%; /* Border/Accent #2A2A35 */
+    --input: 240 13% 9%; /* Card Background */
+    --ring: 16 100% 50%; /* Halloween Orange */
 
     --radius: 0.75rem;
 
     /* Halloween Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(275 83% 55%), hsl(24 95% 53%));
-    --gradient-card: linear-gradient(145deg, hsl(254 20% 8%), hsl(254 15% 12%));
-    --gradient-accent: linear-gradient(135deg, hsl(24 60% 35%), hsl(275 40% 25%));
-    --gradient-spooky: linear-gradient(180deg, hsl(254 43% 4%), hsl(254 25% 8%));
+    --gradient-hero: linear-gradient(135deg, hsl(268 91% 57%), hsl(16 100% 50%));
+    --gradient-card: linear-gradient(145deg, hsl(240 13% 9%), hsl(240 12% 19%));
+    --gradient-accent: linear-gradient(135deg, hsl(16 80% 35%), hsl(268 60% 35%));
+    --gradient-spooky: linear-gradient(180deg, hsl(267 64% 11%), hsl(240 13% 9%));
 
     /* Shadows with Halloween Glow */
-    --shadow-orange-glow: 0 10px 40px -10px hsl(24 95% 53% / 0.4);
-    --shadow-purple-glow: 0 8px 32px -8px hsl(275 83% 55% / 0.3);
-    --shadow-green-glow: 0 6px 24px -6px hsl(82 84% 67% / 0.3);
+    --shadow-orange-glow: 0 10px 40px -10px hsl(16 100% 50% / 0.4);
+    --shadow-purple-glow: 0 8px 32px -8px hsl(268 91% 57% / 0.3);
+    --shadow-green-glow: 0 6px 24px -6px hsl(120 61% 50% / 0.3);
 
     /* Smooth Transitions */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -147,9 +147,10 @@
 @layer components {
   /* Hero Button Styles */
   .btn-hero {
-    @apply bg-gradient-to-r from-primary to-secondary text-primary-foreground font-bold py-4 px-8 rounded-xl;
+    @apply bg-gradient-to-r from-primary to-secondary font-bold py-4 px-8 rounded-xl;
     @apply transform transition-all duration-300 hover:scale-105 hover:shadow-2xl;
     box-shadow: var(--shadow-orange-glow);
+    color: hsl(var(--foreground)) !important;
   }
 
   .btn-hero:hover {
