@@ -16,9 +16,15 @@ export const en = {
   "hero.date": "November 1st, 2025",
   "hero.time": "13:00 - 17:30",
   "hero.venue": "The Krypt Spooky Bar",
-  "hero.cta": "🕷️ Get Your Tickets Now!",
+  "hero.cta": "Get Your Tickets Now!",
   "hero.earlyBird": "Early Bird Prices Available • Fun for All Ages",
   "hero.scroll": "Scroll for more spooky details",
+
+  "mc.title": "Meet Your Master of Ceremonies",
+  "mc.subtitle": "Leading us through an evening of magical entertainment and spooky fun",
+  "mc.role": "Master of Ceremonies",
+  "mc.description": "Joelle is a passionate performer and entrepreneur dedicated to empowering LGBTQ+ and AuDHD folks to embody their spark. With infectious energy and a gift for bringing communities together, she'll guide us through an unforgettable Halloween celebration.",
+  "mc.excitement": "Get ready for an evening filled with laughter, surprises, and pure Halloween magic!",
 
   "about.title": "Join Our Spook-tacular Family",
   "about.subtitle": "Welcome to Tallinn's most inclusive Halloween celebration! Monster Ball brings together families of all colors, shapes and sizes for an unforgettable day of spooky fun that everyone can enjoy.",
@@ -166,6 +172,7 @@ export const en = {
   "footer.familyFriendly": "Family-Friendly",
   "footer.inclusive": "LGBTQ+ Inclusive",
   "footer.translatedBy": "Translations to Estonian by",
+  "footer.mcBy": "MC by",
   "footer.illustratedBy": "Illustrations by",
   "footer.copyright": "© 2025 Monster Ball Team. Made with 🧡 for Tallinn's rainbow families and community.",
 

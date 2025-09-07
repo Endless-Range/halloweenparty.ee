@@ -79,7 +79,7 @@ const HeroSection = () => {
             onClick={() => document.getElementById('tickets')?.scrollIntoView({ behavior: 'smooth' })}
           >
             <img src={spiderSm} alt="Spider" className="w-12 h-auto mr-2" />
-            Get Your Tickets Now!
+{t('hero.cta')}
           </Button>
           <p className="text-muted-foreground">{t('hero.earlyBird')}</p>
         </div>

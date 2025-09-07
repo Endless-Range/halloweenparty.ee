@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { Mail, Phone, MessageSquare, Instagram, Facebook, Globe } from "lucide-react";
+import { Mail, Phone, MessageSquare, Globe } from "lucide-react";
+import { FaTiktok, FaInstagram, FaFacebook } from "react-icons/fa";
 import { useLanguage } from "@/contexts/LanguageContext";
 import spiderSm from "@/assets/Spider-sm.png";
 const ContactSection = () => {
@@ -12,13 +13,19 @@ const ContactSection = () => {
   };
   
   const socialLinks = [{
-    icon: Instagram,
+    icon: FaInstagram,
     name: "Instagram",
     handle: "@halloweenpartyee",
     url: "https://www.instagram.com/halloweenparty.ee",
     color: "text-halloween-pink"
   }, {
-    icon: Facebook,
+    icon: FaTiktok,
+    name: "TikTok",
+    handle: "@halloweenparty.ee",
+    url: "https://www.tiktok.com/@halloweenparty.ee",
+    color: "text-foreground"
+  }, {
+    icon: FaFacebook,
     name: "Facebook",
     handle: "Monster Ball Tallinn",
     url: "https://www.facebook.com/profile.php?id=61580112790982",
@@ -167,6 +174,14 @@ const ContactSection = () => {
                 className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
               >
                 HeartMatch
+              </a>
+              <a 
+                href="https://www.instagram.com/jmantson/" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
+              >
+                Joelle Marcelle Antson
               </a>
               <a 
                 href="https://www.linkedin.com/in/diostrat/" 

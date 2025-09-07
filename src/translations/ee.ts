@@ -16,9 +16,15 @@ export const ee = {
   "hero.date": "1. november 2025",
   "hero.time": "13:00 - 17:30",
   "hero.venue": "The Krypt Spooky Bar",
-  "hero.cta": "🎟️ Haara endale pilet nüüd ja kohe!",
+  "hero.cta": "Haara endale pilet nüüd ja kohe!",
   "hero.earlyBird": "Varased piletiostjad saavad soodukat • Sobib igas vanuses osalejatele",
   "hero.scroll": "Keri allapoole, et teada saada kõiki hirmägedaid üksikasju!",
+
+  "mc.title": "Tutvu Meie Tseremoniameisuriga",
+  "mc.subtitle": "Juhatab meid läbi võlusa meelelahutuse ja kummitusliku lõbu õhtu",
+  "mc.role": "Tsereemoniamaster",
+  "mc.description": "Joelle on kirglik esineja ja ettevõtja, kes on pühendunud LGBTQ+ ja AuDHD inimeste julgustamisele oma säde kehastamisel. Nakkava energiaga ja andega kogukondi kokku tuua, juhib ta meid läbi unustamatu Halloween'i tähistamise.",
+  "mc.excitement": "Valmistuge nädalõpuks, mis on täis naeru, üllatusi ja puhtalt Halloween'i võlu!",
 
   "about.title": "Tule meie kollipere sekka!",
   "about.subtitle": "Tere tulemast Tallinna kõige kaasavamale Halloweeni peole! KolliBall toob kokku igasuguseid peresid – igas suuruses, igas toonis, igas koosluses – et veeta üks unustamatu päev täis lustakat kollitamist, mis sobib kõigile.",
@@ -166,6 +172,7 @@ export const ee = {
   "footer.familyFriendly": "Peresõbralik",
   "footer.inclusive": "LGBTQ+ Sõbralik",
   "footer.translatedBy": "Tõlge eesti keelde:",
+  "footer.mcBy": "Tseremooniamaster:",
   "footer.illustratedBy": "Illustreeris",
   "footer.copyright": "© 2025 Monster Ball Meeskond. Tehtud 🧡-ga Tallinna vikerkaarperede ja kogukonna jaoks.",
 
