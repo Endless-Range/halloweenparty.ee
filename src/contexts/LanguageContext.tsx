@@ -60,19 +60,12 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
     }
   }, [location.pathname, language]);
 
-  // Handle initial redirect for root path
+  // Handle initial redirect for root path only
   useEffect(() => {
     if (location.pathname === '/' && isInitializing) {
-      const isFirstVisit = !localStorage.getItem('monster-ball-language-visited');
-      if (isFirstVisit) {
-        localStorage.setItem('monster-ball-language-visited', 'true');
-        const detectedLang = detectBrowserLanguage();
-        setLanguageState(detectedLang); // Set language immediately
-        navigate(detectedLang === 'ee' ? '/et' : '/en', { replace: true });
-      } else {
-        setLanguageState('en');
-        navigate('/en', { replace: true });
-      }
+      const detectedLang = detectBrowserLanguage();
+      setLanguageState(detectedLang);
+      navigate(detectedLang === 'ee' ? '/et' : '/en', { replace: true });
       setIsInitializing(false);
     }
   }, [location.pathname, navigate, isInitializing]);
