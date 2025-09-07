@@ -89,6 +89,17 @@ export const ee = {
   "activities.dance.title": "Halloweeni tantsupidu",
   "activities.dance.description": "Kollilood igas vanuses tantsulõvidele – kõlab nii Halloweeni klassikat kui ka perede lemmiklugusid!",
 
+  "food.title": "Hirmägedad hõrgutised",
+  "food.subtitle": "Rahulda oma kollisuu maitseid meie ametliku toidumüüja taimsete roogadega, mida saab kohapeal osta!",
+  "food.vendor.name": "Hélène's Delicacies",
+  "food.vendor.official": "Ametlik toidumüüja",
+  "food.vendor.description": "Helene toob KolliBalli oma kirge taimsete roogade vastu – kunstipäraseid veganijuuste ja magusaid maiustusi, spetsiaalselt meie Halloweeni tähistamiseks valmistatud.",
+  "food.vendor.specialties": "Halloweeni eripakkumised:",
+  "food.vendor.cheese": "Kunstipärased veganijuustud",
+  "food.vendor.sweets": "Taimsed Halloweeni magusad",
+  "food.vendor.halloween": "Õudukujulised maiustused",
+  "food.vendor.photoPlaceholder": "Halloweeni juustude pildid peagi tulemas!",
+
   "tickets.title": "Kraba pilet!",
   "tickets.subtitle": "Kindlusta endale koht Tallinna kõige maagilisemal Halloweeni peol! Soodushinnad kehtivad septembri lõpuni. Kostüümiga tulijatele kehtib lisasoodustus!",
   "tickets.costume.discount": "Kostüümi soodustus:",

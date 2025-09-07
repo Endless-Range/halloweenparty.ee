@@ -89,6 +89,17 @@ export const en = {
   "activities.dance.title": "Halloween Dance Party",
   "activities.dance.description": "Monster mash music for all ages! From classic Halloween hits to family favorites.",
 
+  "food.title": "Devil-icious Treats",
+  "food.subtitle": "Satisfy your monster appetite with delicious vegan delights available to purchase from our official food vendor!",
+  "food.vendor.name": "Hélène's Delicacies",
+  "food.vendor.official": "Official Food Vendor",
+  "food.vendor.description": "Helene brings her passion for plant-based cuisine to Monster Ball with an array of artisanal vegan cheeses and sweets, specially crafted for our Halloween celebration.",
+  "food.vendor.specialties": "Halloween Specialties:",
+  "food.vendor.cheese": "Artisanal vegan cheeses",
+  "food.vendor.sweets": "Plant-based Halloween sweets",
+  "food.vendor.halloween": "Spooky-themed treats",
+  "food.vendor.photoPlaceholder": "Halloween cheese photos coming soon!",
+
   "tickets.title": "Get Your Tickets",
   "tickets.subtitle": "Secure your spot at Tallinn's most magical Halloween celebration! Early bird pricing available until the end of September. Discount for wearing a costume!",
   "tickets.costume.discount": "Costume Discount:",
