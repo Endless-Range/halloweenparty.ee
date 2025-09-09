@@ -1,5 +1,7 @@
 import HeroSection from "@/components/HeroSection";
+import MCSection from "@/components/MCSection";
 import ActivitiesSection from "@/components/ActivitiesSection";
+import FoodSection from "@/components/FoodSection";
 import TicketSection from "@/components/TicketSection";
 import VenueSection from "@/components/VenueSection";
 import ContactSection from "@/components/ContactSection";
@@ -28,6 +30,16 @@ const Index = () => {
       {/* Activities Section */}
       <section id="activities">
         <ActivitiesSection />
+      </section>
+
+      {/* MC Section */}
+      <section id="mc">
+        <MCSection />
+      </section>
+
+      {/* Food Section */}
+      <section id="food">
+        <FoodSection />
       </section>
 
       {/* Ticket Section */}

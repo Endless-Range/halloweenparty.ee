@@ -2,6 +2,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import pumpkinSm from "@/assets/Pumpkin-sm.png";
 import ghostSm from "@/assets/Ghost-sm.png";
 import spiderSm from "@/assets/Spider-sm.png";
+import helenesDelicaciesHalloween from "@/assets/helenesDelicaciesHalloween.jpeg";
 
 const FoodSection = () => {
   const { t } = useLanguage();
@@ -77,13 +78,14 @@ const FoodSection = () => {
                 </div>
               </div>
 
-              {/* Image Placeholder */}
+              {/* Vendor Image */}
               <div className="order-first lg:order-last">
-                <div className="bg-muted/30 rounded-xl p-8 text-center border-2 border-dashed border-muted">
-                  <img src={ghostSm} alt="Ghost" className="w-24 h-auto mx-auto mb-4 opacity-50" />
-                  <p className="text-muted-foreground">
-                    {t('food.vendor.photoPlaceholder')}
-                  </p>
+                <div className="rounded-xl overflow-hidden shadow-lg">
+                  <img 
+                    src={helenesDelicaciesHalloween} 
+                    alt="Helene's Delicacies Halloween treats" 
+                    className="w-full h-auto object-cover"
+                  />
                 </div>
               </div>
             </div>
