@@ -199,6 +199,14 @@ const ContactSection = () => {
               >
                 Helmehirmutis
               </a>
+                           <a 
+                href="https://www.behance.net/helenvakker" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
+              >
+                Helen Vakker
+              </a>
             </div>
             <p className="text-muted-foreground text-sm mt-6">
               <button className="nav-link">{t('contact.community.sponsor')}</button>
