@@ -158,7 +158,30 @@ const ContactSection = () => {
           <div className="bg-card rounded-2xl p-8 max-w-4xl mx-auto">
             <p className="text-muted-foreground mb-6">{t('contact.community.description')}</p>
             <div className="flex flex-wrap justify-center gap-4 text-sm">
-              <span className="bg-muted px-4 py-2 rounded-full">QSpace</span>
+              <a
+                href="https://www.q-space.ee/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
+              >
+                QSpace
+              </a>
+              <a
+                href="https://www.gammapeople.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
+              >
+                Gamma Tallinn
+              </a>
+              <a
+                href="https://www.instagram.com/pixiepotion.store"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
+              >
+                Pixie Potions
+              </a>
               <a 
                 href="https://www.facebook.com/groups/371908268626449" 
                 target="_blank" 
