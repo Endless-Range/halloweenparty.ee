@@ -175,6 +175,14 @@ const ContactSection = () => {
                 Gamma Tallinn
               </a>
               <a
+                href="https://www.facebook.com/karutalu.chocolate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
+              >
+                Karu Talu Chocolate
+              </a>
+              <a
                 href="https://www.instagram.com/pixiepotion.store"
                 target="_blank"
                 rel="noopener noreferrer"
