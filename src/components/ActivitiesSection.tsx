@@ -6,11 +6,49 @@ import tattooStationIcon from "@/assets/tattoo-station-icon.png";
 import monsterMakingIcon from "@/assets/monster-making-icon.png";
 import ghostSm from "@/assets/Ghost-sm.png";
 import ghostSm1 from "@/assets/Ghost-sm-1.png";
+import ghostReal from "@/assets/ghost-realistic.png";
+import joshKidding from "@/assets/josh-kidding.png";
+import missTiinaBiscuit from "@/assets/miss-tiina-biscuit.png";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { Instagram } from "lucide-react";
 const ActivitiesSection = () => {
   const {
     t
   } = useLanguage();
+
+  const performers = [
+    {
+      name: "Lisunova",
+      image: ghostReal,
+      instagramUrl: null,
+      isPlaceholder: true
+    },
+    {
+      name: "Josh Kidding",
+      image: joshKidding,
+      instagramUrl: "https://www.instagram.com/josh.pissing/",
+      isPlaceholder: false
+    },
+    {
+      name: "Madeline Kat",
+      image: ghostReal,
+      instagramUrl: null,
+      isPlaceholder: true
+    },
+    {
+      name: "Miss Tiina Biscuit",
+      image: missTiinaBiscuit,
+      instagramUrl: "https://www.instagram.com/misstiinabiscuit",
+      isPlaceholder: false
+    },
+    {
+      name: "Hundiratas",
+      image: ghostReal,
+      instagramUrl: "https://www.instagram.com/_hundiratas/",
+      isPlaceholder: true
+    }
+  ];
+
   const activities = [{
     icon: eyeballPongIcon,
     title: t('activities.eyeball.title'),
@@ -73,17 +111,50 @@ const ActivitiesSection = () => {
             {t('activities.drag.expandedDescription')}
           </p>
           
-          <div className="mb-8">
-            <AnnouncingSoon />
-          </div>
-          
           <div className="bg-white/10 rounded-2xl p-8 py-[30px]">
-            <h4 className="text-2xl font-bold text-white mb-4">
-              {t('activities.drag.performersTitle')}
-            </h4>
-            <p className="text-white/80 text-lg leading-relaxed">
-              {t('activities.drag.performersPlaceholder')}
-            </p>
+            <div className="flex items-center justify-center gap-4 mb-8">
+              <Star className="text-white" size={32} />
+              <h4 className="text-3xl font-bold text-white">
+                {t('activities.drag.performersTitle')}
+              </h4>
+              <Star className="text-white" size={32} />
+            </div>
+
+            {/* Featured Performers Grid */}
+            <div className="flex flex-wrap justify-center gap-12">
+              {performers.map((performer, index) => (
+                <div key={index} className="text-center group w-72">
+                  <div className="relative mb-6">
+                    <img
+                      src={performer.image}
+                      alt={performer.name}
+                      className={`w-48 h-48 md:w-56 md:h-56 rounded-full border-4 border-halloween-orange mx-auto transition-colors ${
+                        performer.isPlaceholder ? 'opacity-60 object-top' : 'object-cover'
+                      }`}
+                      style={{
+                        filter: performer.isPlaceholder
+                          ? 'drop-shadow(0 0 20px rgba(255, 255, 255, 0.3))'
+                          : 'drop-shadow(0 0 20px rgba(255, 165, 0, 0.3))'
+                      }}
+                    />
+                  </div>
+                  <div className="flex items-center justify-center gap-2">
+                    <h5 className="text-white font-bold text-xl">{performer.name}</h5>
+                    {performer.instagramUrl && (
+                      <a
+                        href={performer.instagramUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-white/70 hover:text-halloween-orange transition-colors"
+                        title={`@${performer.name} on Instagram`}
+                      >
+                        <Instagram size={16} />
+                      </a>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
 
