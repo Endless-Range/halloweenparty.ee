@@ -7,6 +7,7 @@ import monsterMakingIcon from "@/assets/monster-making-icon.png";
 import ghostSm from "@/assets/Ghost-sm.png";
 import ghostSm1 from "@/assets/Ghost-sm-1.png";
 import ghostReal from "@/assets/ghost-realistic.png";
+import missgender from "@/assets/miss-gender.png";
 import joshKidding from "@/assets/josh-kidding.png";
 import missTiinaBiscuit from "@/assets/miss-tiina-biscuit.png";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -18,22 +19,10 @@ const ActivitiesSection = () => {
 
   const performers = [
     {
-      name: "Lisunova",
-      image: ghostReal,
-      instagramUrl: null,
-      isPlaceholder: true
-    },
-    {
       name: "Josh Kidding",
       image: joshKidding,
       instagramUrl: "https://www.instagram.com/josh.pissing/",
       isPlaceholder: false
-    },
-    {
-      name: "Madeline Kat",
-      image: ghostReal,
-      instagramUrl: null,
-      isPlaceholder: true
     },
     {
       name: "Miss Tiina Biscuit",
@@ -42,9 +31,21 @@ const ActivitiesSection = () => {
       isPlaceholder: false
     },
     {
-      name: "Hundiratas",
-      image: ghostReal,
+      name: "Miss Gender",
+      image: missgender,
       instagramUrl: "https://www.instagram.com/_hundiratas/",
+      isPlaceholder: false
+    },
+        {
+      name: "Lisunova",
+      image: ghostReal,
+      instagramUrl: null,
+      isPlaceholder: true
+    },
+    {
+      name: "Madeline Kat",
+      image: ghostReal,
+      instagramUrl: null,
       isPlaceholder: true
     }
   ];
