@@ -155,7 +155,7 @@ const Navigation = () => {
                 ))}
 
                 <Button 
-                  className="btn-hero mt-4"
+                  className="btn-hero mt-4 plausible-event-name=Get+Tickets"
                   onClick={() => {
                     scrollToSection('#tickets');
                     setIsMobileMenuOpen(false);

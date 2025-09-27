@@ -120,7 +120,7 @@ const HeroSection = () => {
             <img src={spiderSm} alt="Spider" className="w-12 h-auto mr-2" />
 {t('hero.cta')}
           </Button>
-          <p className="text-muted-foreground">{t('hero.earlyBird')}</p>
+          <p className="text-muted-foreground plausible-event-name=Get+Tickets">{t('hero.earlyBird')}</p>
         </div>
 
         {/* Language Toggle */}
@@ -137,7 +137,7 @@ const HeroSection = () => {
       {showStickyButton && (
         <div className="fixed bottom-4 left-4 right-4 z-50 md:hidden">
           <Button
-            className="w-full btn-hero text-lg py-6 animate-glow-pulse shadow-2xl"
+            className="w-full btn-hero text-lg py-6 animate-glow-pulse shadow-2xl plausible-event-name=Get+Tickets+Sticky"
             onClick={() => document.getElementById('tickets')?.scrollIntoView({ behavior: 'smooth' })}
           >
             <img src={spiderSm} alt="Spider" className="w-6 h-auto mr-2" />
