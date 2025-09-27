@@ -204,7 +204,7 @@ const TicketSection = () => {
         </div>
 
         {/* Final CTA */}
-        <div className="text-center mt-12">
+        <div className="text-center mt-12 plausible-event-name=Buy+Button">
           <a 
             href={getFientaUrl()} 
             className="btn-hero text-xl px-10 py-4 rounded-xl fienta-ticket-link inline-flex items-center justify-center gap-2"
