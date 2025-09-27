@@ -6,9 +6,31 @@ import ravenSm from "@/assets/Raven-sm.png";
 import spiderSm from "@/assets/Spider-sm.png";
 import { Calendar, Clock, MapPin } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useEffect, useState } from "react";
 const HeroSection = () => {
   const { t } = useLanguage();
-  
+  const [showStickyButton, setShowStickyButton] = useState(true);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setShowStickyButton(!entry.isIntersecting);
+      },
+      { threshold: 0.1 }
+    );
+
+    const ticketsSection = document.getElementById('tickets');
+    if (ticketsSection) {
+      observer.observe(ticketsSection);
+    }
+
+    return () => {
+      if (ticketsSection) {
+        observer.unobserve(ticketsSection);
+      }
+    };
+  }, []);
+
   return <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
@@ -73,9 +95,9 @@ const HeroSection = () => {
 
         {/* Primary CTA */}
         <div className="space-y-4">
-          <Button 
-            size="lg" 
-            className="btn-hero text-2xl px-12 py-6 animate-glow-pulse" 
+          <Button
+            size="lg"
+            className="btn-hero text-2xl px-12 py-6 animate-glow-pulse"
             onClick={() => document.getElementById('tickets')?.scrollIntoView({ behavior: 'smooth' })}
           >
             <img src={spiderSm} alt="Spider" className="w-12 h-auto mr-2" />
@@ -93,6 +115,19 @@ const HeroSection = () => {
         <div className="text-primary text-2xl">👇</div>
         <p className="text-sm text-muted-foreground">{t('hero.scroll')}</p>
       </div>
+
+      {/* Sticky Mobile Ticket Button */}
+      {showStickyButton && (
+        <div className="fixed bottom-4 left-4 right-4 z-50 md:hidden">
+          <Button
+            className="w-full btn-hero text-lg py-4 animate-glow-pulse shadow-2xl"
+            onClick={() => document.getElementById('tickets')?.scrollIntoView({ behavior: 'smooth' })}
+          >
+            <img src={spiderSm} alt="Spider" className="w-6 h-auto mr-2" />
+            {t('hero.cta')}
+          </Button>
+        </div>
+      )}
     </section>;
 };
 export default HeroSection;
