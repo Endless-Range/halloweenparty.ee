@@ -116,7 +116,7 @@ export const en = {
   "tickets.door.description": "Day of event",
   "tickets.adults": "Adults (18+)",
   "tickets.kids": "Kids (4-17)",
-  "tickets.mostPopular": "Most Popular",
+  "tickets.mostPopular": "Available Now",
   "tickets.allActivities": "All activities included",
   "tickets.contestEntry": "Costume contest entry",
   "tickets.choose": "Choose This Ticket",

@@ -116,7 +116,7 @@ export const ee = {
   "tickets.door.description": "Samal päeval",
   "tickets.adults": "Täiskasvanud (18+)",
   "tickets.kids": "Lapsed (4-17)",
-  "tickets.mostPopular": "Kõige populaarsemad",
+  "tickets.mostPopular": "Nüüd saadaval",
   "tickets.allActivities": "Kõik tegevused on hinna sees",
   "tickets.contestEntry": "Kostüümivõistlusel osalemine",
   "tickets.choose": "Vali see pilet",

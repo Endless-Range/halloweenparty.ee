@@ -1,7 +1,6 @@
 
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
 import pumpkinSm from "@/assets/Pumpkin-sm.png";
 
@@ -25,6 +24,21 @@ const Navigation = () => {
     { name: t('nav.venue'), href: '#venue' },
     { name: t('nav.contact'), href: '#contact' }
   ];
+
+  const getFientaUrl = () => {
+    return language === 'ee'
+      ? 'https://fienta.com/et/halloween-party-tallinn-2025'
+      : 'https://fienta.com/halloween-party-tallinn-2025';
+  };
+
+  const handleNavClick = (item: typeof navItems[0]) => {
+    if (item.href === '#tickets') {
+      window.open(getFientaUrl(), '_blank');
+    } else {
+      scrollToSection(item.href);
+    }
+    setIsMobileMenuOpen(false);
+  };
 
   const scrollToSection = (href: string) => {
     const element = document.querySelector(href);
@@ -62,7 +76,7 @@ const Navigation = () => {
               {navItems.map((item) => (
                 <button
                   key={item.name}
-                  onClick={() => scrollToSection(item.href)}
+                  onClick={() => handleNavClick(item)}
                   className="nav-link"
                   style={{ color: '#a431dd' }}
                 >
@@ -94,12 +108,14 @@ const Navigation = () => {
                 </button>
               </div>
 
-              <Button 
-                className="btn-hero px-6 py-2 text-sm"
-                onClick={() => scrollToSection('#tickets')}
+              <a
+                href={getFientaUrl()}
+                className="btn-hero px-6 py-2 text-sm plausible-event-name=Get+Tickets+Nav inline-flex items-center justify-center"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 {t('nav.getTickets')}
-              </Button>
+              </a>
             </div>
 
             {/* Mobile Language Toggle & Menu Button */}
@@ -147,22 +163,22 @@ const Navigation = () => {
                 {navItems.map((item) => (
                   <button
                     key={item.name}
-                    onClick={() => scrollToSection(item.href)}
+                    onClick={() => handleNavClick(item)}
                     className="nav-link text-left py-2"
                   >
                     {item.name}
                   </button>
                 ))}
 
-                <Button 
-                  className="btn-hero mt-4 plausible-event-name=Get+Tickets"
-                  onClick={() => {
-                    scrollToSection('#tickets');
-                    setIsMobileMenuOpen(false);
-                  }}
+                <a
+                  href={getFientaUrl()}
+                  className="btn-hero mt-4 plausible-event-name=Get+Tickets+Mobile+Nav inline-flex items-center justify-center"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {t('nav.getTickets')}
-                </Button>
+                </a>
               </div>
             </div>
           </div>

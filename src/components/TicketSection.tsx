@@ -152,14 +152,20 @@ const TicketSection = () => {
                 </li>
               </ul>
 
-              <a 
-                href={getFientaUrl()}
-                className={`w-full inline-block text-center ${ticket.popular ? 'btn-hero' : 'bg-secondary hover:bg-secondary/80 text-secondary-foreground'} group-hover:scale-105 transition-transform font-bold py-3 px-6 rounded-lg fienta-ticket-link flex items-center justify-center gap-2`}
-              >
-                <img src={pumpkinSm} alt="Pumpkin" className="w-10 h-auto" />
-                {t('tickets.choose')}
-              </a>
             </div>)}
+        </div>
+
+        {/* Single CTA Button */}
+        <div className="text-center mb-16">
+          <a
+            href={getFientaUrl()}
+            className="btn-hero text-xl px-10 py-4 rounded-xl inline-flex items-center justify-center gap-2 plausible-event-name=Buy+Tickets"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src={pumpkinSm} alt="Pumpkin" className="w-12 h-auto" />
+            {t('tickets.buy')}
+          </a>
         </div>
 
         {/* Additional Info */}
@@ -205,15 +211,17 @@ const TicketSection = () => {
 
         {/* Final CTA */}
         <div className="text-center mt-12">
-          <a 
-            href={getFientaUrl()} 
-            className="btn-hero text-xl px-10 py-4 rounded-xl fienta-ticket-link inline-flex items-center justify-center gap-2"
+          <a
+            href={getFientaUrl()}
+            className="btn-hero text-xl px-10 py-4 rounded-xl inline-flex items-center justify-center gap-2 plausible-event-name=Buy+Tickets+Bottom"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <img src={pumpkinSm} alt="Pumpkin" className="w-12 h-auto" />
             {t('tickets.buy')}
           </a>
           <p className="text-muted-foreground mt-4">
-            {t('tickets.questions')} <button className="nav-link plausible-event-name=Choose+Ticket">{t('tickets.contact')}</button>
+            {t('tickets.questions')} <button className="nav-link plausible-event-name=Contact+Question">{t('tickets.contact')}</button>
           </p>
         </div>
       </div>

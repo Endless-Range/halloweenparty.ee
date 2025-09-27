@@ -1,4 +1,3 @@
-import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/monster-ball-hero-monsters.png";
 import pumpkinSm from "@/assets/Pumpkin-sm.png";
 import ghostSm from "@/assets/Ghost-sm-1.png";
@@ -8,19 +7,16 @@ import { Calendar, Clock, MapPin } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useEffect, useState } from "react";
 const HeroSection = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [showStickyButton, setShowStickyButton] = useState(true);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
-        const ticketsEntry = entries.find(entry => entry.target.id === 'tickets');
         const heroEntry = entries.find(entry => entry.target.id === 'hero');
-
-        const isOnTickets = ticketsEntry?.isIntersecting;
         const isOnHero = heroEntry?.isIntersecting;
 
-        setShowStickyButton(!isOnTickets && !isOnHero);
+        setShowStickyButton(!isOnHero);
       },
       {
         threshold: 0.5,
@@ -28,20 +24,13 @@ const HeroSection = () => {
       }
     );
 
-    const ticketsSection = document.getElementById('tickets');
     const heroSection = document.getElementById('hero');
 
-    if (ticketsSection) {
-      observer.observe(ticketsSection);
-    }
     if (heroSection) {
       observer.observe(heroSection);
     }
 
     return () => {
-      if (ticketsSection) {
-        observer.unobserve(ticketsSection);
-      }
       if (heroSection) {
         observer.unobserve(heroSection);
       }
@@ -112,14 +101,15 @@ const HeroSection = () => {
 
         {/* Primary CTA */}
         <div className="space-y-4">
-          <Button
-            size="lg"
-            className="btn-hero text-2xl px-12 py-6 animate-glow-pulse"
-            onClick={() => document.getElementById('tickets')?.scrollIntoView({ behavior: 'smooth' })}
+          <a
+            href={language === 'ee' ? 'https://fienta.com/et/halloween-party-tallinn-2025' : 'https://fienta.com/halloween-party-tallinn-2025'}
+            className="btn-hero text-2xl px-12 py-6 animate-glow-pulse inline-flex items-center justify-center gap-2 plausible-event-name=Get+Tickets"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <img src={spiderSm} alt="Spider" className="w-12 h-auto mr-2" />
-{t('hero.cta')}
-          </Button>
+            {t('hero.cta')}
+          </a>
           <p className="text-muted-foreground plausible-event-name=Get+Tickets">{t('hero.earlyBird')}</p>
         </div>
 
@@ -136,13 +126,15 @@ const HeroSection = () => {
       {/* Sticky Mobile Ticket Button */}
       {showStickyButton && (
         <div className="fixed bottom-4 left-4 right-4 z-50 md:hidden">
-          <Button
-            className="w-full btn-hero text-lg py-6 animate-glow-pulse shadow-2xl plausible-event-name=Get+Tickets+Sticky"
-            onClick={() => document.getElementById('tickets')?.scrollIntoView({ behavior: 'smooth' })}
+          <a
+            href={language === 'ee' ? 'https://fienta.com/et/halloween-party-tallinn-2025' : 'https://fienta.com/halloween-party-tallinn-2025'}
+            className="w-full btn-hero text-lg py-6 animate-glow-pulse shadow-2xl plausible-event-name=Get+Tickets+Sticky inline-flex items-center justify-center gap-2"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <img src={spiderSm} alt="Spider" className="w-6 h-auto mr-2" />
             {t('hero.cta')}
-          </Button>
+          </a>
         </div>
       )}
     </section>;
