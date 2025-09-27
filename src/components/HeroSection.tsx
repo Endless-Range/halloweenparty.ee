@@ -13,20 +13,37 @@ const HeroSection = () => {
 
   useEffect(() => {
     const observer = new IntersectionObserver(
-      ([entry]) => {
-        setShowStickyButton(!entry.isIntersecting);
+      (entries) => {
+        const ticketsEntry = entries.find(entry => entry.target.id === 'tickets');
+        const heroEntry = entries.find(entry => entry.target.id === 'hero');
+
+        const isOnTickets = ticketsEntry?.isIntersecting;
+        const isOnHero = heroEntry?.isIntersecting;
+
+        setShowStickyButton(!isOnTickets && !isOnHero);
       },
-      { threshold: 0.1 }
+      {
+        threshold: 0.5,
+        rootMargin: '0px 0px 50% 0px'
+      }
     );
 
     const ticketsSection = document.getElementById('tickets');
+    const heroSection = document.getElementById('hero');
+
     if (ticketsSection) {
       observer.observe(ticketsSection);
+    }
+    if (heroSection) {
+      observer.observe(heroSection);
     }
 
     return () => {
       if (ticketsSection) {
         observer.unobserve(ticketsSection);
+      }
+      if (heroSection) {
+        observer.unobserve(heroSection);
       }
     };
   }, []);
@@ -78,17 +95,17 @@ const HeroSection = () => {
         </div>
 
         {/* Event Details */}
-        <div className="flex flex-col md:flex-row gap-6 justify-center items-center mb-12 text-lg">
-          <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm px-6 py-3 rounded-full">
-            <Calendar className="text-primary" size={24} />
+        <div className="flex flex-col md:flex-row gap-2 md:gap-6 justify-center items-center mb-4 md:mb-12 text-lg">
+          <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm px-4 md:px-6 py-2 md:py-3 rounded-full">
+            <Calendar className="text-primary" size={20} />
             <span className="font-semibold">{t('hero.date')}</span>
           </div>
-          <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm px-6 py-3 rounded-full">
-            <Clock className="text-primary" size={24} />
+          <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm px-4 md:px-6 py-2 md:py-3 rounded-full">
+            <Clock className="text-primary" size={20} />
             <span className="font-semibold">{t('hero.time')}</span>
           </div>
-          <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm px-6 py-3 rounded-full">
-            <MapPin className="text-primary" size={24} />
+          <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm px-4 md:px-6 py-2 md:py-3 rounded-full">
+            <MapPin className="text-primary" size={20} />
             <span className="font-semibold">{t('hero.venue')}</span>
           </div>
         </div>
@@ -120,7 +137,7 @@ const HeroSection = () => {
       {showStickyButton && (
         <div className="fixed bottom-4 left-4 right-4 z-50 md:hidden">
           <Button
-            className="w-full btn-hero text-lg py-4 animate-glow-pulse shadow-2xl"
+            className="w-full btn-hero text-lg py-6 animate-glow-pulse shadow-2xl"
             onClick={() => document.getElementById('tickets')?.scrollIntoView({ behavior: 'smooth' })}
           >
             <img src={spiderSm} alt="Spider" className="w-6 h-auto mr-2" />
