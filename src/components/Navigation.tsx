@@ -32,11 +32,7 @@ const Navigation = () => {
   };
 
   const handleNavClick = (item: typeof navItems[0]) => {
-    if (item.href === '#tickets') {
-      window.open(getFientaUrl(), '_blank');
-    } else {
-      scrollToSection(item.href);
-    }
+    scrollToSection(item.href);
     setIsMobileMenuOpen(false);
   };
 

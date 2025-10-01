@@ -54,13 +54,14 @@ const TicketSection = () => {
     key: "Early Bird",
     name: t('tickets.early.name'),
     description: t('tickets.early.description'),
-    popular: true,
-    savings: withCostume ? t('tickets.early.bestValue') : t('tickets.early.saveEarly')
+    popular: false,
+    savings: "",
+    soldOut: true
   }, {
     key: "Regular",
     name: t('tickets.regular.name'),
     description: t('tickets.regular.description'),
-    popular: false,
+    popular: true,
     savings: withCostume ? t('tickets.regular.greatDeal') : ""
   }, {
     key: "Door",
@@ -103,7 +104,7 @@ const TicketSection = () => {
 
         {/* Pricing Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-16">
-          {getTicketTypes().map((ticket, index) => <div key={index} className={`pricing-card group animate-fade-in-up ${ticket.popular ? 'featured' : ''}`} style={{
+          {getTicketTypes().map((ticket, index) => <div key={index} className={`pricing-card group animate-fade-in-up ${ticket.popular ? 'featured' : ''} ${ticket.soldOut ? 'opacity-60' : ''}`} style={{
           animationDelay: `${index * 0.2}s`
         }}>
               {ticket.popular && <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 z-10">
