@@ -207,6 +207,14 @@ const ContactSection = () => {
                 HeartMatch
               </a>
               <a 
+                href="https://funbox.ee/?utm_source=partner&utm_medium=halloweenpartyee" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="bg-muted px-4 py-2 rounded-full hover:bg-muted/80 transition-colors nav-link"
+              >
+                FunBox.ee
+              </a>
+              <a 
                 href="https://www.instagram.com/jmantson/" 
                 target="_blank" 
                 rel="noopener noreferrer" 
