@@ -208,6 +208,44 @@ const ActivitiesSection = () => {
             </div>
           </div>
           <p className="text-white/90 mt-6 text-lg">{t('activities.contest.prizes')}</p>
+
+          <div className="mt-6 pt-6 border-t border-white/20">
+            <p className="text-white/70 text-sm mb-3">{t('activities.contest.prizeSponsors')}:</p>
+            <div className="flex flex-wrap justify-center gap-3">
+              <a
+                href="https://www.facebook.com/karutalu.chocolate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-white/10 px-4 py-2 rounded-full text-white/90 text-sm font-medium hover:bg-white/20 transition-colors nav-link"
+              >
+                Karu Talu
+              </a>
+              <a
+                href="https://helenesdelicacies.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-white/10 px-4 py-2 rounded-full text-white/90 text-sm font-medium hover:bg-white/20 transition-colors nav-link"
+              >
+                Helen's Delicacies
+              </a>
+              <a
+                href="https://funbox.ee/?utm_source=partner&utm_medium=halloweenpartyee"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-white/10 px-4 py-2 rounded-full text-white/90 text-sm font-medium hover:bg-white/20 transition-colors nav-link"
+              >
+                Funbox.ee
+              </a>
+              <a
+                href="https://www.instagram.com/pixiepotion.store"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-white/10 px-4 py-2 rounded-full text-white/90 text-sm font-medium hover:bg-white/20 transition-colors nav-link"
+              >
+                Pixie Potions
+              </a>
+            </div>
+          </div>
         </div>
 
         {/* Interactive Activities Section */}

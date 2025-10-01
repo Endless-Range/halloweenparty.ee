@@ -53,6 +53,7 @@ export const en = {
   "activities.contest.subtitle": "Show off your spooky style and compete for amazing prizes in multiple categories",
   "activities.contest.categoriesTitle": "Categories",
   "activities.contest.prizes": "Prizes for category winners! All contestants receive recognition for their creativity 🎁",
+  "activities.contest.prizeSponsors": "Prize Sponsors",
   "activities.contest.littleMonster": "Little Monster",
   "activities.contest.littleMonsterAge": "(0-7 years)",
   "activities.contest.youngMonster": "Young Monster", 

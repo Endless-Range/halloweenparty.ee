@@ -53,6 +53,7 @@ export const ee = {
   "activities.contest.subtitle": "Näita oma hirmuäratavalt imelist stiili ja võistle mitmes kategoorias hämmastavate auhindade eest.",
   "activities.contest.categoriesTitle": "Kategooriad",
   "activities.contest.prizes": "Kategooria võitjad saavad auhinnad! Kõiki osalejaid tunnustatakse nende loovuse eest 🎁",
+  "activities.contest.prizeSponsors": "Auhinnatoetajad",
   "activities.contest.littleMonster": "Pisikoll",
   "activities.contest.littleMonsterAge": "(0-7 aastat)",
   "activities.contest.youngMonster": "Kollijüts",
