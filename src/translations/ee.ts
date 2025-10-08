@@ -17,7 +17,7 @@ export const ee = {
   "hero.time": "13:00 - 17:30",
   "hero.venue": "The Krypt Spooky Bar",
   "hero.cta": "Haara endale pilet nüüd ja kohe!",
-  "hero.earlyBird": "Varased piletiostjad saavad soodukat • Sobib igas vanuses osalejatele",
+  "hero.earlyBird": "Sobib igas vanuses osalejatele",
   "hero.scroll": "Keri allapoole, et teada saada kõiki hirmägedaid üksikasju!",
 
   "dj.title": "Tutvu meie DJ-ga",

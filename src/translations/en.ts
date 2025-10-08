@@ -17,7 +17,7 @@ export const en = {
   "hero.time": "13:00 - 17:30",
   "hero.venue": "The Krypt Spooky Bar",
   "hero.cta": "Get Your Tickets Now!",
-  "hero.earlyBird": "Early Bird Prices Available • Fun for All Ages",
+  "hero.earlyBird": "Fun for All Ages",
   "hero.scroll": "Scroll for more spooky details",
 
   "dj.title": "Meet Your DJ",
