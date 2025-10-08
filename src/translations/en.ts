@@ -20,6 +20,11 @@ export const en = {
   "hero.earlyBird": "Early Bird Prices Available • Fun for All Ages",
   "hero.scroll": "Scroll for more spooky details",
 
+  "dj.title": "Meet Your DJ",
+  "dj.subtitle": "Dropping haunting beats for our monster bash",
+  "dj.role": "DJ",
+  "dj.description": "DJ Georgina, originally from Bolivia, loves blending different styles of music with tribal, especially South American beats, to create unique journeys at all kinds of events. For Monster Ball, she's bringing her signature sound with a spooky twist, mixing haunting melodies with infectious rhythms to keep the dance floor alive.",
+
   "mc.title": "Meet Your Master of Ceremonies",
   "mc.subtitle": "Leading us through an evening of magical entertainment and spooky fun",
   "mc.role": "Master of Ceremonies",

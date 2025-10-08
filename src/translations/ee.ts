@@ -20,6 +20,11 @@ export const ee = {
   "hero.earlyBird": "Varased piletiostjad saavad soodukat • Sobib igas vanuses osalejatele",
   "hero.scroll": "Keri allapoole, et teada saada kõiki hirmägedaid üksikasju!",
 
+  "dj.title": "Tutvu meie DJ-ga",
+  "dj.subtitle": "Loob rütmi unustamatuks peoks",
+  "dj.role": "DJ",
+  "dj.description": "DJ Georgina, kes on pärit Boliiviast, armastab segada erinevaid muusikastiile hõimumuusikaga, eriti Lõuna-Ameerika rütmidega, et luua ainulaadseid muusikalisi reise igasugustel üritustel. KolliBallil toob ta oma ainulaadse kõla koos kõheda lisandusega, segades kummitavaid meloodiaid nakatavate rütmidega, et hoida tantsupõrand elus.",
+
   "mc.title": "Tutvu õhtujuhiga",
   "mc.subtitle": "Tema juhatab meid läbi maagilise meelelahutuse ja mõnusalt kõheda Halloweeni melu!",
   "mc.role": "Õhtujuht",
