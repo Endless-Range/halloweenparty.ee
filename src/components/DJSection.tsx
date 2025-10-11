@@ -57,6 +57,15 @@ const DJSection = () => {
                   <h3 className="text-3xl md:text-4xl font-bold text-foreground">
                     DJ Georgina
                   </h3>
+                  <a
+                    href="https://www.instagram.com/geobalboavibes"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-muted-foreground hover:text-halloween-purple transition-colors"
+                    title="@geobalboavibes on Instagram"
+                  >
+                    <Instagram size={24} />
+                  </a>
                 </div>
                 <p className="text-xl text-halloween-purple font-semibold mb-4">
                   {t('dj.role')}
