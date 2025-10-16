@@ -9,6 +9,7 @@ import ghostSm1 from "@/assets/Ghost-sm-1.png";
 import ghostReal from "@/assets/ghost-realistic.png";
 import missgender from "@/assets/miss-gender.png";
 import joshKidding from "@/assets/josh-kidding.png";
+import lisandra from "@/assets/lisandra.png";
 import missTiinaBiscuit from "@/assets/miss-tiina-biscuit.png";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Instagram } from "lucide-react";
@@ -38,9 +39,9 @@ const ActivitiesSection = () => {
     },
         {
       name: "Lisunova",
-      image: ghostReal,
+      image: lisandra,
       instagramUrl: null,
-      isPlaceholder: true
+      isPlaceholder: false
     },
     {
       name: "Madeline Kat",
