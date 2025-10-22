@@ -95,6 +95,11 @@ export const ee = {
   "activities.dance.title": "Halloweeni tantsupidu",
   "activities.dance.description": "Kollilood igas vanuses tantsulõvidele – kõlab nii Halloweeni klassikat kui ka perede lemmiklugusid!",
 
+  "boom.title": "Kõrvitsakook üllatusega",
+  "boom.subtitle": "Vabasta peidus olev kommikaos",
+  "boom.name": "BoomTordid",
+  "boom.description": "Vaata, kuidas me lõhume lahti selle Halloweeni salapärase koogi, et paljastada selle sees peituvad kommid! Pärast suurt avamist saavad kõik koos koogitükke nautida. Magus üllatus meie kogu KolliBalli perele!",
+
   "food.title": "Kuradima head maiused",
   "food.subtitle": "Rahulda oma kolliisu maitsvate vegan-hõrgutistega, mida pakub meie ametlik toidupartner!",
   "food.vendor.name": "Hélène's Delicacies",

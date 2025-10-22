@@ -94,6 +94,13 @@ export const en = {
   "activities.costumeContest.description": "Multiple categories and amazing prizes! From scariest to most creative - everyone wins!",
   "activities.dance.title": "Halloween Dance Party",
   "activities.dance.description": "Monster mash music for all ages! From classic Halloween hits to family favorites.",
+  
+  "boom.title":"Smashing Pumpkin Cake",
+  "boom.subtitle": "Unleash the candy chaos within",
+  "boom.name": "Boom Tordid",
+  "boom.description": "Watch as we smash open this Halloween mystery cake to reveal the candy hidden inside! After the big reveal, everyone gets to enjoy pieces together. A sweet surprise for our whole Monster Ball family!",
+
+
 
   "food.title": "Devil-icious Treats",
   "food.subtitle": "Satisfy your monster appetite with delicious vegan delights available to purchase from our official food vendor!",
