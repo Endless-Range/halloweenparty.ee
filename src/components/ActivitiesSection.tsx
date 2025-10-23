@@ -245,6 +245,14 @@ const ActivitiesSection = () => {
               >
                 Pixie Potions
               </a>
+                            <a
+                href="https://www.boomtordid.ee"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-white/10 px-4 py-2 rounded-full text-white/90 text-sm font-medium hover:bg-white/20 transition-colors nav-link"
+              >
+                Boom Tordid
+              </a>
             </div>
           </div>
         </div>
