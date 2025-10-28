@@ -7,7 +7,7 @@ import monsterMakingIcon from "@/assets/monster-making-icon.png";
 import ghostSm from "@/assets/Ghost-sm.png";
 import ghostSm1 from "@/assets/Ghost-sm-1.png";
 import ghostReal from "@/assets/ghost-realistic.png";
-import missgender from "@/assets/miss-gender.png";
+import missgender from "@/assets/miss-gender-2.png";
 import joshKidding from "@/assets/josh-kidding.png";
 import lisandra from "@/assets/lisandra.png";
 import missTiinaBiscuit from "@/assets/miss-tiina-biscuit.png";
