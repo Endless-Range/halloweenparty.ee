@@ -118,7 +118,7 @@ const TicketSection = () => {
                 {ticket.key === "Door" ? (
                   /* All Ages Pricing for Door tickets */
                   <div className="mb-4">
-                    <h4 className="text-lg font-semibold text-foreground mb-2">All Ages</h4>
+                    <h4 className="text-lg font-semibold text-foreground mb-2">{t('tickets.allAges')}</h4>
                     <div className="flex items-center justify-center gap-3">
                       <span className="text-4xl font-bold text-primary">
                         {withCostume ? pricingData.Door.allAges.with : pricingData.Door.allAges.without}

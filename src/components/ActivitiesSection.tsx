@@ -3,7 +3,6 @@ import activitiesImage from "@/assets/halloween-activities.jpg";
 import eyeballPongIcon from "@/assets/eyeball-pong-icon.png";
 import crystalBallIcon from "@/assets/crystal-ball-icon.png";
 import tattooStationIcon from "@/assets/tattoo-station-icon.png";
-import monsterMakingIcon from "@/assets/monster-making-icon.png";
 import ghostSm from "@/assets/Ghost-sm.png";
 import ghostSm1 from "@/assets/Ghost-sm-1.png";
 import ghostReal from "@/assets/ghost-realistic.png";
@@ -55,22 +54,26 @@ const ActivitiesSection = () => {
     icon: eyeballPongIcon,
     title: t('activities.eyeball.title'),
     description: t('activities.eyeball.description'),
-    color: "text-halloween-orange"
+    color: "text-halloween-orange",
+    isImage: true
   }, {
     icon: crystalBallIcon,
     title: t('activities.fortune.title'),
     description: t('activities.fortune.description'),
-    color: "text-halloween-purple"
+    color: "text-halloween-purple",
+    isImage: true
   }, {
     icon: tattooStationIcon,
     title: t('activities.tattoo.title'),
     description: t('activities.tattoo.description'),
-    color: "text-halloween-green"
+    color: "text-halloween-green",
+    isImage: true
   }, {
-    icon: monsterMakingIcon,
-    title: t('activities.monster.title'),
-    description: t('activities.monster.description'),
-    color: "text-halloween-pink"
+    icon: "👻",
+    title: t('activities.ghostToss.title'),
+    description: t('activities.ghostToss.description'),
+    color: "text-halloween-pink",
+    isImage: false
   }];
   const AnnouncingSoon = () => <div className="inline-flex items-center gap-2 bg-gradient-accent px-4 py-2 rounded-full text-white font-semibold animate-pulse">
       <Sparkles className="w-5 h-5" />
@@ -274,7 +277,11 @@ const ActivitiesSection = () => {
         }}>
               <div className="activity-card text-center h-full">
                 <div className="mb-4 group-hover:animate-bounce-halloween">
-                  <img src={activity.icon} alt={`${activity.title} icon`} className="w-16 h-16 mx-auto" style={{filter: 'drop-shadow(0 0 12px rgba(50, 205, 50, 0.8))'}} />
+                  {activity.isImage ? (
+                    <img src={activity.icon} alt={`${activity.title} icon`} className="w-16 h-16 mx-auto" style={{filter: 'drop-shadow(0 0 12px rgba(50, 205, 50, 0.8))'}} />
+                  ) : (
+                    <div className="text-6xl mx-auto w-16 h-16 flex items-center justify-center" style={{filter: 'drop-shadow(0 0 12px rgba(50, 205, 50, 0.8))'}}>{activity.icon}</div>
+                  )}
                 </div>
                 <h3 className={`text-xl font-bold mb-3 ${activity.color}`}>
                   {activity.title}
