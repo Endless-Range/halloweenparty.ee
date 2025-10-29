@@ -40,11 +40,7 @@ const TicketSection = () => {
       }
     },
     "Door": {
-      adults: {
-        with: "€25",
-        without: "€30"
-      },
-      kids: {
+      allAges: {
         with: "€20",
         without: "€25"
       }
@@ -118,26 +114,40 @@ const TicketSection = () => {
               <div className="text-center mb-6">
                 <h3 className="text-2xl font-bold text-foreground mb-2">{ticket.name}</h3>
                 <p className="text-muted-foreground mb-4">{ticket.description}</p>
-                
-                {/* Adult Pricing */}
-                <div className="mb-4">
-                  <h4 className="text-lg font-semibold text-foreground mb-2">{t('tickets.adults')}</h4>
-                  <div className="flex items-center justify-center gap-3">
-                    <span className="text-4xl font-bold text-primary">
-                      {withCostume ? pricingData[ticket.key as keyof typeof pricingData].adults.with : pricingData[ticket.key as keyof typeof pricingData].adults.without}
-                    </span>
-                  </div>
-                </div>
 
-                {/* Kids Pricing */}
-                <div className="mb-4">
-                  <h4 className="text-lg font-semibold text-foreground mb-2">{t('tickets.kids')}</h4>
-                  <div className="flex items-center justify-center gap-3">
-                    <span className="text-3xl font-bold text-primary">
-                      {withCostume ? pricingData[ticket.key as keyof typeof pricingData].kids.with : pricingData[ticket.key as keyof typeof pricingData].kids.without}
-                    </span>
+                {ticket.key === "Door" ? (
+                  /* All Ages Pricing for Door tickets */
+                  <div className="mb-4">
+                    <h4 className="text-lg font-semibold text-foreground mb-2">All Ages</h4>
+                    <div className="flex items-center justify-center gap-3">
+                      <span className="text-4xl font-bold text-primary">
+                        {withCostume ? pricingData.Door.allAges.with : pricingData.Door.allAges.without}
+                      </span>
+                    </div>
                   </div>
-                </div>
+                ) : (
+                  <>
+                    {/* Adult Pricing */}
+                    <div className="mb-4">
+                      <h4 className="text-lg font-semibold text-foreground mb-2">{t('tickets.adults')}</h4>
+                      <div className="flex items-center justify-center gap-3">
+                        <span className="text-4xl font-bold text-primary">
+                          {withCostume ? pricingData[ticket.key as "Early Bird" | "Regular"].adults.with : pricingData[ticket.key as "Early Bird" | "Regular"].adults.without}
+                        </span>
+                      </div>
+                    </div>
+
+                    {/* Kids Pricing */}
+                    <div className="mb-4">
+                      <h4 className="text-lg font-semibold text-foreground mb-2">{t('tickets.kids')}</h4>
+                      <div className="flex items-center justify-center gap-3">
+                        <span className="text-3xl font-bold text-primary">
+                          {withCostume ? pricingData[ticket.key as "Early Bird" | "Regular"].kids.with : pricingData[ticket.key as "Early Bird" | "Regular"].kids.without}
+                        </span>
+                      </div>
+                    </div>
+                  </>
+                )}
 
                 {ticket.savings && <div className="text-halloween-green font-semibold text-sm">{ticket.savings}</div>}
               </div>
