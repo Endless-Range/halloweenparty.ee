@@ -1,4 +1,5 @@
 import { useLanguage } from "@/contexts/LanguageContext";
+import { Instagram } from "lucide-react";
 import pumpkinSm from "@/assets/Pumpkin-sm.png";
 import ghostSm from "@/assets/Ghost-sm.png";
 import spiderSm from "@/assets/Spider-sm.png";
@@ -50,9 +51,20 @@ const FoodSection = () => {
                 <div className="flex items-center gap-3 mb-4">
                   <img src={pumpkinSm} alt="Pumpkin" className="w-12 h-auto" />
                   <div>
-                    <h3 className="text-3xl font-bold gradient-text">
-                      {t('food.vendor.name')}
-                    </h3>
+                    <div className="flex items-center gap-2">
+                      <h3 className="text-3xl font-bold gradient-text">
+                        {t('food.vendor.name')}
+                      </h3>
+                      <a
+                        href="https://www.instagram.com/helene_vegan_kitchen_/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-muted-foreground hover:text-halloween-purple transition-colors"
+                        title="@helene_vegan_kitchen_ on Instagram"
+                      >
+                        <Instagram size={24} />
+                      </a>
+                    </div>
                     <p className="text-halloween-purple font-semibold">
                       {t('food.vendor.official')}
                     </p>
