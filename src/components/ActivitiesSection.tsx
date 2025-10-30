@@ -42,7 +42,7 @@ const ActivitiesSection = () => {
       name: "Lisunova",
       image: lisandra,
       instagramUrl: "https://www.instagram.com/lisunova.jpg/",
-      performance: "Glenda the Good",
+      performance: "Glinda the Good",
       isPlaceholder: false
     }
   ];
