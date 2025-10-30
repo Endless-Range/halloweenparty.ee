@@ -35,7 +35,7 @@ const ActivitiesSection = () => {
       name: "Miss Gender",
       image: missgender,
       instagramUrl: "https://www.instagram.com/_hundiratas/",
-      performance: "TBA",
+      performance: "Monster High",
       isPlaceholder: false
     },
     {
