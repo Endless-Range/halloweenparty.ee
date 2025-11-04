@@ -1,0 +1,147 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import NavigationAstro from '../../../../components/NavigationAstro.astro';
+import GalleryGrid from '../../../../components/GalleryGrid';
+import { useTranslations } from '../../../../i18n/utils';
+import pumpkinSm from "@/assets/Pumpkin-sm.png";
+import ghostSm from "@/assets/Ghost-sm.png";
+import galleryMetadata from '../../../../assets/gallery/2025/metadata.json';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'en' } },
+    { params: { lang: 'et' } }
+  ];
+}
+
+const { lang } = Astro.params;
+const t = useTranslations(lang as 'en' | 'et');
+
+// Import all professional photos and sort by timestamp
+const professionalImages = import.meta.glob('/src/assets/gallery/2025/professional/*.{jpg,jpeg,png}', { eager: true });
+const professionalPhotos = Object.entries(professionalImages)
+  .map(([path, module]) => ({
+    src: (module as any).default,
+    filename: path.split('/').pop() || '',
+    path: path
+  }))
+  .sort((a, b) => {
+    // Sort by modification time (embedded in the image metadata)
+    // Since we can't access file stats in Astro build, we'll sort by src.src which contains timestamp info
+    return a.src.src.localeCompare(b.src.src);
+  });
+
+// Import all community photos
+const communityImages = import.meta.glob('/src/assets/gallery/2025/community/*.{jpg,jpeg,png}', { eager: true });
+const communityPhotos = Object.entries(communityImages).map(([path, module]) => ({
+  src: (module as any).default,
+  filename: path.split('/').pop() || ''
+}));
+
+const title = lang === 'en'
+  ? "Monster Ball 2025 Gallery | HalloweenParty.ee"
+  : "Monster Ball 2025 Galerii | HalloweenParty.ee";
+
+const description = lang === 'en'
+  ? "Browse photos from Monster Ball 2025 - our spooktacular Halloween party in Tallinn!"
+  : "Vaata fotosid Monster Ball 2025 peolt - meie vaimustav Halloweeni pidu Tallinnas!";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang as 'en' | 'et'}
+>
+  <div class="min-h-screen bg-background text-foreground">
+    <NavigationAstro lang={lang as 'en' | 'et'} t={t} />
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-4 bg-gradient-to-b from-background to-background/50">
+      <div class="container mx-auto px-4 text-center">
+        <h1 class="text-5xl md:text-7xl font-halloween gradient-text mb-8 py-4 animate-glow-pulse">
+          {t('gallery.title')}
+        </h1>
+        <p class="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto">
+          {t('gallery.subtitle')}
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery Grid with Lightbox (React Island) -->
+    <GalleryGrid
+      client:load
+      professionalPhotos={professionalPhotos}
+      communityPhotos={communityPhotos}
+      metadata={galleryMetadata}
+      translations={{
+        professionalTitle: t('gallery.professional.title'),
+        professionalBy: t('gallery.professional.by'),
+        visitWebsite: t('gallery.professional.visitWebsite'),
+        buyMeCoffee: t('gallery.professional.buyMeCoffee'),
+        supportTitle: t('gallery.professional.supportTitle'),
+        supportDescription: t('gallery.professional.supportDescription'),
+        supportCTA: t('gallery.professional.supportCTA'),
+        communityTitle: t('gallery.community.title'),
+        communitySharedBy: t('gallery.community.sharedBy'),
+      }}
+    />
+
+    <!-- Footer -->
+    <footer class="py-12 bg-background border-t border-border">
+      <div class="container mx-auto px-4 text-center">
+        <div class="flex items-center justify-center gap-3 mb-6">
+          <img src={pumpkinSm.src} alt="Pumpkin" class="w-10 h-auto animate-float-spooky" />
+          <div>
+            <h2 class="text-2xl font-halloween gradient-text">Monster Ball 2025</h2>
+            <p class="text-muted-foreground">HalloweenParty.ee</p>
+          </div>
+          <img src={ghostSm.src} alt="Ghost" class="w-10 h-auto animate-float-spooky" style="animation-delay: 1s;" />
+        </div>
+
+        <p class="text-muted-foreground mb-6 max-w-2xl mx-auto">
+          {t('footer.description')}
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-6 text-sm text-muted-foreground mb-6">
+          <span>{t('footer.date')}</span>
+          <span>•</span>
+          <span>{t('footer.time')}</span>
+          <span>•</span>
+          <span>{t('footer.venue')}</span>
+          <span>•</span>
+          <span>{t('footer.familyFriendly')}</span>
+          <span>•</span>
+          <span>{t('footer.inclusive')}</span>
+        </div>
+
+        <div class="border-t border-border pt-6 mt-6">
+          <p class="text-xs text-muted-foreground mb-2">
+            {t('footer.illustratedBy')}{" "}
+            <a
+              href="https://www.instagram.com/helmehirmutis/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nav-link hover:text-primary transition-colors"
+            >
+              Helmehirmutis
+            </a>
+          </p>
+          <p class="text-xs text-muted-foreground mb-2">
+            {t('footer.translatedBy')}{" "}
+            <a
+              href="https://www.linkedin.com/in/diostrat/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nav-link hover:text-primary transition-colors"
+            >
+              Di Ostrat
+            </a>
+          </p>
+          <p class="text-xs text-muted-foreground">
+            {t('footer.copyright')}
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</BaseLayout>

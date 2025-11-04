@@ -9,33 +9,45 @@ import BoomTordidSection from '../../../components/BoomTordidSection.astro';
 import VenueSection from '../../../components/VenueSection.astro';
 import CommunitySection from '../../../components/CommunitySection.astro';
 import ContactSectionAstro from '../../../components/ContactSectionAstro.astro';
+import HeroGalleryCTA from '../../../components/HeroGalleryCTA.astro';
 import { useTranslations } from '../../../i18n/utils';
 import pumpkinSm from "@/assets/Pumpkin-sm.png";
 import ghostSm from "@/assets/Ghost-sm.png";
 
-const lang = 'et';
-const t = useTranslations(lang);
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'en' } },
+    { params: { lang: 'et' } }
+  ];
+}
+
+const { lang } = Astro.params;
+const t = useTranslations(lang as 'en' | 'et');
+
+const title = lang === 'en'
+  ? "Monster Ball 2025 - Event Details | HalloweenParty.ee"
+  : "Monster Ball 2025 - Ürituse Detailid | HalloweenParty.ee";
+
+const description = lang === 'en'
+  ? "Discover all the spooktacular activities, entertainment, food, and fun at Monster Ball 2025 - Tallinn's most inclusive Halloween party!"
+  : "Avasta kõik põnevad tegevused, meelelahutus, toit ja lõbu Monster Ball 2025 - Tallinna kõige kaasavam Halloween pidu!";
 ---
 
 <BaseLayout
-  title="Monster Ball 2025 - Ürituse Detailid | HalloweenParty.ee"
-  description="Avasta kõik põnevad tegevused, meelelahutus, toit ja lõbu Monster Ball 2025 - Tallinna kõige kaasavam Halloween pidu!"
-  lang={lang}
+  title={title}
+  description={description}
+  lang={lang as 'en' | 'et'}
 >
   <div class="min-h-screen bg-background text-foreground">
     <!-- Navigation -->
-    <NavigationAstro lang={lang} t={t} />
+    <NavigationAstro lang={lang as 'en' | 'et'} t={t} />
 
-    <!-- Page Header -->
-    <section class="pt-32 pb-16 bg-gradient-to-b from-background to-background/50">
-      <div class="container mx-auto px-4 text-center">
-        <h1 class="text-6xl md:text-8xl font-halloween gradient-text mb-4 animate-glow-pulse">
-          Monster Ball 2025
-        </h1>
-        <p class="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto">
-          {t('hero.subtitle')}
-        </p>
-      </div>
+    <!-- Hero with Gallery CTA -->
+    <HeroGalleryCTA t={t} lang={lang as 'en' | 'et'} />
+
+    <!-- Community Partners -->
+    <section id="community">
+      <CommunitySection t={t} />
     </section>
 
     <!-- Activities Section -->
@@ -68,14 +80,9 @@ const t = useTranslations(lang);
       <VenueSection t={t} />
     </section>
 
-    <!-- Community Partners -->
-    <section id="community">
-      <CommunitySection t={t} />
-    </section>
-
     <!-- Contact Section -->
     <section id="contact">
-      <ContactSectionAstro t={t} lang={lang} />
+      <ContactSectionAstro t={t} lang={lang as 'en' | 'et'} />
     </section>
 
     <!-- Footer -->

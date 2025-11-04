@@ -1,0 +1,80 @@
+---
+import { Image } from 'astro:assets';
+
+interface Props {
+  t: (key: string) => string;
+  lang: 'en' | 'et';
+}
+
+const { t, lang } = Astro.props;
+
+// Import specific preview images (you can customize these filenames)
+const previewFilenames = [
+  'best-costume-winner.jpg',
+  'MC-Joelle-Marcelle_Antson-1.jpg',
+  'photo-028.jpg',
+  'photo-036.jpg'
+];
+
+// Import all images
+const allImages = import.meta.glob('/src/assets/gallery/2025/professional/*.{jpg,jpeg,png}', { eager: true });
+
+// Filter to get only the preview images
+const previewPhotos = previewFilenames.map(filename => {
+  const path = `/src/assets/gallery/2025/professional/${filename}`;
+  const module = allImages[path];
+  return module ? {
+    src: (module as any).default,
+    filename: filename
+  } : null;
+}).filter(Boolean);
+
+const totalPhotos = 268; // 197 professional + 71 community
+---
+
+<section class="pt-32 pb-16 bg-gradient-to-b from-background to-background/50">
+  <div class="container mx-auto px-4">
+    <div class="max-w-6xl mx-auto">
+      <!-- Hero Title -->
+      <div class="text-center mb-12">
+        <h1 class="text-6xl md:text-8xl font-halloween gradient-text mb-8 py-4 animate-glow-pulse">
+          Monster Ball 2025
+        </h1>
+        <p class="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-2">
+          {t('gallery.cta.subtitle')}
+        </p>
+        <p class="text-muted-foreground max-w-2xl mx-auto">
+          {t('gallery.cta.description')}
+        </p>
+      </div>
+
+      <!-- Photo Preview Grid -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+        {previewPhotos.map((photo) => (
+          <div class="relative aspect-square overflow-hidden rounded-lg bg-muted group">
+            <Image
+              src={photo.src}
+              alt="Preview photo from Monster Ball 2025"
+              class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
+          </div>
+        ))}
+      </div>
+
+      <!-- CTA Button -->
+      <div class="text-center">
+        <a
+          href={`/${lang}/2025/gallery`}
+          class="btn-hero inline-flex items-center justify-center gap-2 px-8 py-4 text-lg font-bold animate-glow-pulse"
+        >
+          {t('gallery.cta.button')}
+        </a>
+        <p class="text-sm text-muted-foreground mt-4">
+          {totalPhotos} {t('gallery.cta.photoCount')}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

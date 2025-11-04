@@ -8,6 +8,7 @@ export const ee = {
   "nav.activities": "Tegevused",
   "nav.tickets": "Piletid",
   "nav.venue": "Toimumiskoht",
+  "nav.gallery": "Galerii",
   "nav.contact": "Kontakt",
   "nav.getTickets": "🎫 Kraba pilet!",
 
@@ -19,6 +20,10 @@ export const ee = {
   "hero.cta": "Haara endale pilet nüüd ja kohe!",
   "hero.earlyBird": "Sobib igas vanuses osalejatele",
   "hero.scroll": "Keri allapoole, et teada saada kõiki hirmägedaid üksikasju!",
+
+  "comingSoon.subtitle": "Tuleb varsti 2026. aastal",
+  "comingSoon.description": "Valmistame ette midagi tõeliselt kõhedalt vahvat järgmiseks aastaks! Jää kuulama uudiseid meie 2026. aasta üritusel.",
+  "comingSoon.cta": "Vaata 2025 Üritust",
 
   "dj.title": "Saa tuttavaks meie ägeda DJga",
   "dj.subtitle": "Tema hoolitseb selle eest, et meie kollipidu kõlaks nagu tõeline hauatagune disko!",
@@ -168,6 +173,23 @@ export const ee = {
   "venue.transport.car.tip": "Nipp: tule veidi varem, et leida parem parkimiskoht!",
   "venue.map.title": "Leia meid",
 
+  "gallery.title": "Monster Ball 2025 Galerii",
+  "gallery.subtitle": "Vaata tagasi meie Halloweeni peo vaimustavatele hetkedele!",
+  "gallery.professional.title": "Professionaalne Fotograafia",
+  "gallery.professional.by": "autor",
+  "gallery.professional.visitWebsite": "Külasta Veebilehte",
+  "gallery.professional.buyMeCoffee": "Osta talle kohvi",
+  "gallery.professional.supportTitle": "Meeldivad need fotod?",
+  "gallery.professional.supportDescription": "Anna jäädvustas need imelised hetked meie kogukonna jaoks. Näita oma tänu, toetades tema tööd!",
+  "gallery.professional.supportCTA": "Toeta Anna tööd",
+  "gallery.community.title": "Kogukonna Fotod",
+  "gallery.community.sharedBy": "Pildistanud",
+  "gallery.cta.title": "Fotogalerii",
+  "gallery.cta.subtitle": "Vaata tagasi KolliBall 2025 maagia juurde!",
+  "gallery.cta.description": "Sirvi professionaalseid fotosid ja kogukonna hetketõmmiseid meie vaimustavalt vahvalt Halloweeni peolt.",
+  "gallery.cta.button": "Vaata Fotogaleriid",
+  "gallery.cta.photoCount": "fotot ürituselt",
+
   "contact.title": "Küsimusi? Oleme olemas!",
   "contact.subtitle": "On sul küsimusi seoses KolliBalliga? Vajad erilahendusi või soovid tulla toetajaks? Võta julgelt ühendust – meil on hea meel sinust kuulda!",
   "contact.getInTouch": "Võta ühendust",
@@ -187,6 +209,15 @@ export const ee = {
   "contact.community.title": "KolliBall toimub meie kogukonna toel",
   "contact.community.description": "KolliBall saab teoks tänu Tallinna kogukonnaorganisatsioonide, pererühmade ja kohalike ettevõtete imetabasele toetusele.",
   "contact.community.sponsor": "Soovid tulla toetajaks? Võta meiega ühendust ja arutame asja!",
+
+  "sponsor.title": "Loome koos maagia",
+  "sponsor.subtitle": "Planeerime KolliBall 2026 ja otsime partnereid, kes jagavad meie visiooni luua kaasav, peresõbralik Halloweeni tähistamine Tallinnas.",
+  "sponsor.getInTouch": "Võta ühendust",
+  "sponsor.email": "Kirjuta meile",
+  "sponsor.social.title": "Jälgi meie teekonda",
+  "sponsor.social.description": "Hoia end kursis uuendustega, piilu telgitagustesse ja saa osa kogukonna säravatest hetkedest!",
+  "sponsor.opportunities.title": "Partnerluse võimalused",
+  "sponsor.opportunities.description": "Otsime sponsoreid ja kogukonna partnereid, kes aitaksid muuta KolliBall 2026 veelgi maagilisemaks. Olgu teie kohalik ettevõte, organisatsioon või bränd, mis hindab kaasatust ja kogukonda – tahaksime arutada, kuidas saaksime koos töötada.",
 
   "footer.description": "Hirmuäratavalt vahva Halloweeni perepidu, mis toob kokku Tallinna kõige kaasavamad kogukonnad, et veeta üheskoos üks jube lõbus päev.",
   "footer.date": "1. november 2025",

@@ -1,33 +1,44 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import HeroSection from '../../components/HeroSection.astro';
-import ContactSectionAstro from '../../components/ContactSectionAstro.astro';
+import ComingSoonHero from '../../components/ComingSoonHero.astro';
+import SponsorContact from '../../components/SponsorContact.astro';
 import NavigationAstro from '../../components/NavigationAstro.astro';
+import GalleryCTA from '../../components/GalleryCTA.astro';
 import { useTranslations } from '../../i18n/utils';
 import pumpkinSm from "@/assets/Pumpkin-sm.png";
 import ghostSm from "@/assets/Ghost-sm.png";
 
-const lang = 'et';
-const t = useTranslations(lang);
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'en' } },
+    { params: { lang: 'et' } }
+  ];
+}
+
+const { lang } = Astro.params;
+const t = useTranslations(lang as 'en' | 'et');
 ---
 
 <BaseLayout
   title={t('meta.title')}
   description={t('meta.description')}
-  lang={lang}
+  lang={lang as 'en' | 'et'}
 >
   <div class="min-h-screen bg-background text-foreground">
     <!-- Navigation -->
-    <NavigationAstro lang={lang} t={t} />
+    <NavigationAstro lang={lang as 'en' | 'et'} t={t} />
 
-    <!-- Hero Section -->
+    <!-- Coming Soon Hero Section -->
     <section id="hero">
-      <HeroSection t={t} lang={lang} />
+      <ComingSoonHero t={t} lang={lang as 'en' | 'et'} />
     </section>
 
-    <!-- Contact Section -->
+    <!-- Gallery CTA -->
+    <GalleryCTA t={t} lang={lang as 'en' | 'et'} />
+
+    <!-- Sponsor Contact Section -->
     <section id="contact">
-      <ContactSectionAstro t={t} lang={lang} />
+      <SponsorContact t={t} lang={lang as 'en' | 'et'} />
     </section>
 
     <!-- Footer -->
@@ -36,27 +47,15 @@ const t = useTranslations(lang);
         <div class="flex items-center justify-center gap-3 mb-6">
           <img src={pumpkinSm.src} alt="Pumpkin" class="w-10 h-auto animate-float-spooky" />
           <div>
-            <h2 class="text-2xl font-halloween gradient-text">Monster Ball 2025</h2>
+            <h2 class="text-2xl font-halloween gradient-text">Monster Ball 2026</h2>
             <p class="text-muted-foreground">HalloweenParty.ee</p>
           </div>
           <img src={ghostSm.src} alt="Ghost" class="w-10 h-auto animate-float-spooky" style="animation-delay: 1s;" />
         </div>
 
         <p class="text-muted-foreground mb-6 max-w-2xl mx-auto">
-          {t('footer.description')}
+          {t('comingSoon.description')}
         </p>
-
-        <div class="flex flex-wrap justify-center gap-6 text-sm text-muted-foreground mb-6">
-          <span>{t('footer.date')}</span>
-          <span>•</span>
-          <span>{t('footer.time')}</span>
-          <span>•</span>
-          <span>{t('footer.venue')}</span>
-          <span>•</span>
-          <span>{t('footer.familyFriendly')}</span>
-          <span>•</span>
-          <span>{t('footer.inclusive')}</span>
-        </div>
 
         <div class="border-t border-border pt-6 mt-6">
           <p class="text-xs text-muted-foreground mb-2">
