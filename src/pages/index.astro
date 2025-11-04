@@ -1,0 +1,42 @@
+---
+// Root page that detects language and redirects
+// This prevents duplicate content issues
+
+// This page will use client-side detection via a script
+// to redirect to the appropriate language version
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monster Ball 2025 - Halloween Party Tallinn</title>
+    <meta name="description" content="Monster Ball 2025 - The most spooktacular Halloween party in Tallinn for families and friends!">
+    <meta name="robots" content="noindex, follow">
+    <script is:inline>
+        // Detect browser language and redirect
+        (function() {
+            const userLang = navigator.language || navigator.userLanguage;
+            const isEstonian = userLang.toLowerCase().startsWith('et');
+            const targetPath = isEstonian ? '/et' : '/en';
+
+            // Redirect to the appropriate language
+            window.location.replace(targetPath);
+        })();
+    </script>
+    <noscript>
+        <meta http-equiv="refresh" content="0; url=/en">
+    </noscript>
+</head>
+<body>
+    <div style="text-align: center; padding: 50px; font-family: system-ui, -apple-system, sans-serif;">
+        <h1>Monster Ball 2025</h1>
+        <p>Redirecting to your language...</p>
+        <p>
+            <a href="/en" style="margin: 0 10px;">English</a>
+            <a href="/et" style="margin: 0 10px;">Eesti</a>
+        </p>
+    </div>
+</body>
+</html>
