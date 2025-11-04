@@ -10,8 +10,8 @@ interface Props {
 const { lang, t } = Astro.props;
 
 const navItems = [
-  { name: t('nav.home'), href: `/${lang}` },
-  { name: '2025', href: `/${lang}/2025` },
+  { name: t('nav.home'), href: `/${lang}/` },
+  { name: '2025', href: `/${lang}/2025/` },
   { name: t('nav.contact'), href: '#contact' }
 ];
 
@@ -19,16 +19,17 @@ const otherLang = lang === 'en' ? 'et' : 'en';
 const otherLangLabel = lang === 'en' ? 'EST' : 'ENG';
 
 // Get current path without language prefix to preserve context when switching languages
-const currentPath = Astro.url.pathname.replace(/^\/(en|et)/, '') || '';
-const enUrl = `/en${currentPath}`;
-const etUrl = `/et${currentPath}`;
+const currentPath = Astro.url.pathname.replace(/^\/(en|et)/, '') || '/';
+// Ensure trailing slash for language URLs
+const enUrl = `/en${currentPath}${currentPath.endsWith('/') ? '' : '/'}`;
+const etUrl = `/et${currentPath}${currentPath.endsWith('/') ? '' : '/'}`;
 ---
 
 <nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-background/95 backdrop-blur-sm border-b border-border shadow-lg">
   <div class="container mx-auto px-4">
     <div class="flex items-center justify-between h-20">
       <!-- Logo/Brand -->
-      <a href={`/${lang}`} class="flex items-center gap-3 group">
+      <a href={`/${lang}/`} class="flex items-center gap-3 group">
         <img
           src={pumpkinSm.src}
           alt="Monster Ball Logo"
