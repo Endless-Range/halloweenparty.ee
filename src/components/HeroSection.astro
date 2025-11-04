@@ -13,7 +13,8 @@ interface Props {
 }
 
 const { t, lang } = Astro.props;
-const ticketUrl = lang === 'et' ? 'https://fienta.com/et/halloween-party-tallinn-2025' : 'https://fienta.com/halloween-party-tallinn-2025';
+const event2025Url = `/${lang}/2025`;
+const exploreText = lang === 'et' ? 'Avasta 2025 üritus' : 'Explore 2025 Event';
 ---
 
 <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
@@ -81,15 +82,13 @@ const ticketUrl = lang === 'et' ? 'https://fienta.com/et/halloween-party-tallinn
     <!-- Primary CTA -->
     <div class="space-y-4">
       <a
-        href={ticketUrl}
-        class="btn-hero text-2xl px-12 py-6 animate-glow-pulse inline-flex items-center justify-center gap-2 plausible-event-name=Get+Tickets"
-        target="_blank"
-        rel="noopener noreferrer"
+        href={event2025Url}
+        class="btn-hero text-2xl px-12 py-6 animate-glow-pulse inline-flex items-center justify-center gap-2"
       >
         <img src={spiderSm.src} alt="Spider" class="w-12 h-auto mr-2" />
-        {t('hero.cta')}
+        {exploreText}
       </a>
-      <p class="text-muted-foreground plausible-event-name=Get+Tickets">{t('hero.earlyBird')}</p>
+      <p class="text-muted-foreground">{lang === 'et' ? 'Vaata tegevusi, toitu ja palju muud!' : 'View activities, food, and more!'}</p>
     </div>
   </div>
 
@@ -98,12 +97,4 @@ const ticketUrl = lang === 'et' ? 'https://fienta.com/et/halloween-party-tallinn
     <div class="text-primary text-2xl">👇</div>
     <p class="text-sm text-muted-foreground">{t('hero.scroll')}</p>
   </div>
-
-  <!-- Sticky Mobile Ticket Button (React Island for interactivity) -->
-  <StickyTicketButton
-    client:load
-    ticketUrl={ticketUrl}
-    buttonText={t('hero.cta')}
-    spiderImage={spiderSm.src}
-  />
 </section>

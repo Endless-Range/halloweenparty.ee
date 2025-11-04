@@ -10,14 +10,18 @@ interface Props {
 const { lang, t } = Astro.props;
 
 const navItems = [
-  { name: t('nav.home'), href: '#hero' },
-  { name: t('nav.activities'), href: '#activities' },
-  { name: t('nav.venue'), href: '#venue' },
+  { name: t('nav.home'), href: `/${lang}` },
+  { name: '2025', href: `/${lang}/2025` },
   { name: t('nav.contact'), href: '#contact' }
 ];
 
 const otherLang = lang === 'en' ? 'et' : 'en';
 const otherLangLabel = lang === 'en' ? 'EST' : 'ENG';
+
+// Get current path without language prefix to preserve context when switching languages
+const currentPath = Astro.url.pathname.replace(/^\/(en|et)/, '') || '';
+const enUrl = `/en${currentPath}`;
+const etUrl = `/et${currentPath}`;
 ---
 
 <nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-background/95 backdrop-blur-sm border-b border-border shadow-lg">
@@ -52,7 +56,7 @@ const otherLangLabel = lang === 'en' ? 'EST' : 'ENG';
         <!-- Language Toggle -->
         <div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-muted/50 border border-border">
           <a
-            href="/en"
+            href={enUrl}
             class={`px-3 py-1 rounded-full text-sm font-medium transition-all ${
               lang === 'en'
                 ? 'bg-primary text-primary-foreground shadow-sm'
@@ -62,7 +66,7 @@ const otherLangLabel = lang === 'en' ? 'EST' : 'ENG';
             EN
           </a>
           <a
-            href="/et"
+            href={etUrl}
             class={`px-3 py-1 rounded-full text-sm font-medium transition-all ${
               lang === 'et'
                 ? 'bg-primary text-primary-foreground shadow-sm'
@@ -99,7 +103,7 @@ const otherLangLabel = lang === 'en' ? 'EST' : 'ENG';
       <!-- Language Toggle for Mobile -->
       <div class="flex items-center justify-center gap-2 px-3 py-1.5 rounded-full bg-muted/50 border border-border mx-auto w-fit">
         <a
-          href="/en"
+          href={enUrl}
           class={`px-3 py-1 rounded-full text-sm font-medium transition-all ${
             lang === 'en'
               ? 'bg-primary text-primary-foreground shadow-sm'
@@ -109,7 +113,7 @@ const otherLangLabel = lang === 'en' ? 'EST' : 'ENG';
           EN
         </a>
         <a
-          href="/et"
+          href={etUrl}
           class={`px-3 py-1 rounded-full text-sm font-medium transition-all ${
             lang === 'et'
               ? 'bg-primary text-primary-foreground shadow-sm'

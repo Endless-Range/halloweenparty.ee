@@ -1,12 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import HeroSection from '../../components/HeroSection.astro';
-import ActivitiesSection from '../../components/ActivitiesSection.astro';
-import DJSection from '../../components/DJSection.astro';
-import MCSection from '../../components/MCSection.astro';
-import FoodSection from '../../components/FoodSection.astro';
-import BoomTordidSection from '../../components/BoomTordidSection.astro';
-import VenueSection from '../../components/VenueSection.astro';
 import ContactSectionAstro from '../../components/ContactSectionAstro.astro';
 import NavigationAstro from '../../components/NavigationAstro.astro';
 import { useTranslations } from '../../i18n/utils';
@@ -31,37 +25,7 @@ const t = useTranslations(lang);
       <HeroSection t={t} lang={lang} />
     </section>
 
-    <!-- Activities Section -->
-    <section id="activities">
-      <ActivitiesSection t={t} />
-    </section>
-
-    <!-- DJ Section -->
-    <section id="dj">
-      <DJSection t={t} />
-    </section>
-
-    <!-- MC Section -->
-    <section id="mc">
-      <MCSection t={t} />
-    </section>
-
-    <!-- Food Section -->
-    <section id="food">
-      <FoodSection t={t} />
-    </section>
-
-    <!-- Boom Section -->
-    <section id="boom">
-      <BoomTordidSection t={t} />
-    </section>
-
-    <!-- Venue Section -->
-    <section id="venue">
-      <VenueSection t={t} />
-    </section>
-
-    <!-- Contact Section (React Island for newsletter button) -->
+    <!-- Contact Section -->
     <section id="contact">
       <ContactSectionAstro t={t} lang={lang} />
     </section>
