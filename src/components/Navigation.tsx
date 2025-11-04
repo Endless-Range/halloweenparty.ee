@@ -155,12 +155,12 @@ const Navigation = () => {
         {isMobileMenuOpen && (
           <div className="md:hidden bg-background/95 backdrop-blur-md border-t border-border">
             <div className="container mx-auto px-4 py-4">
-              <div className="flex flex-col space-y-4">
+              <div className="flex flex-col space-y-4 items-end">
                 {navItems.map((item) => (
                   <button
                     key={item.name}
                     onClick={() => handleNavClick(item)}
-                    className="nav-link text-left py-2"
+                    className="nav-link text-right py-2"
                   >
                     {item.name}
                   </button>
