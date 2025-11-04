@@ -19,7 +19,7 @@
         (function() {
             const userLang = navigator.language || navigator.userLanguage;
             const isEstonian = userLang.toLowerCase().startsWith('et');
-            const targetPath = isEstonian ? '/et' : '/en';
+            const targetPath = isEstonian ? '/et/' : '/en/';
 
             // Redirect to the appropriate language
             window.location.replace(targetPath);
