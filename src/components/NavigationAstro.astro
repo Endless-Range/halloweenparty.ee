@@ -1,0 +1,158 @@
+---
+import pumpkinSm from "@/assets/Pumpkin-sm.png";
+import { Menu } from "lucide-react";
+
+interface Props {
+  lang: 'en' | 'et';
+  t: (key: string) => string;
+}
+
+const { lang, t } = Astro.props;
+
+const navItems = [
+  { name: t('nav.home'), href: `/${lang}` },
+  { name: '2025', href: `/${lang}/2025` },
+  { name: t('nav.contact'), href: '#contact' }
+];
+
+const otherLang = lang === 'en' ? 'et' : 'en';
+const otherLangLabel = lang === 'en' ? 'EST' : 'ENG';
+
+// Get current path without language prefix to preserve context when switching languages
+const currentPath = Astro.url.pathname.replace(/^\/(en|et)/, '') || '';
+const enUrl = `/en${currentPath}`;
+const etUrl = `/et${currentPath}`;
+---
+
+<nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-background/95 backdrop-blur-sm border-b border-border shadow-lg">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-between h-20">
+      <!-- Logo/Brand -->
+      <a href={`/${lang}`} class="flex items-center gap-3 group">
+        <img
+          src={pumpkinSm.src}
+          alt="Monster Ball Logo"
+          class="w-12 h-auto group-hover:animate-bounce-halloween transition-transform"
+        />
+        <div>
+          <h1 class="text-2xl font-halloween gradient-text">
+            Monster Ball
+          </h1>
+          <p class="text-xs text-muted-foreground">2025</p>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center gap-6">
+        {navItems.map((item) => (
+          <a
+            href={item.href}
+            class="nav-menu-link font-medium"
+          >
+            {item.name}
+          </a>
+        ))}
+
+        <!-- Language Toggle -->
+        <div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-muted/50 border border-border">
+          <a
+            href={etUrl}
+            class={`px-3 py-1 rounded-full text-sm font-medium transition-all ${
+              lang === 'et'
+                ? 'bg-primary text-primary-foreground shadow-sm'
+                : 'text-muted-foreground hover:text-foreground'
+            }`}
+          >
+            ET
+          </a>
+          <a
+            href={enUrl}
+            class={`px-3 py-1 rounded-full text-sm font-medium transition-all ${
+              lang === 'en'
+                ? 'bg-primary text-primary-foreground shadow-sm'
+                : 'text-muted-foreground hover:text-foreground'
+            }`}
+          >
+            EN
+          </a>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="mobile-menu-button"
+        class="md:hidden p-2 rounded-lg hover:bg-muted transition-colors"
+        aria-label="Toggle menu"
+      >
+        <Menu className="text-foreground" size={24} />
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-background border-t border-border">
+    <div class="container mx-auto px-4 py-4 space-y-3">
+      {navItems.map((item) => (
+        <a
+          href={item.href}
+          class="nav-menu-link block px-4 py-2 rounded-lg hover:bg-muted transition-colors font-medium"
+        >
+          {item.name}
+        </a>
+      ))}
+      <!-- Language Toggle for Mobile -->
+      <div class="flex items-center justify-center gap-2 px-3 py-1.5 rounded-full bg-muted/50 border border-border mx-auto w-fit">
+        <a
+          href={etUrl}
+          class={`px-3 py-1 rounded-full text-sm font-medium transition-all ${
+            lang === 'et'
+              ? 'bg-primary text-primary-foreground shadow-sm'
+              : 'text-muted-foreground hover:text-foreground'
+          }`}
+        >
+          ET
+        </a>
+        <a
+          href={enUrl}
+          class={`px-3 py-1 rounded-full text-sm font-medium transition-all ${
+            lang === 'en'
+              ? 'bg-primary text-primary-foreground shadow-sm'
+              : 'text-muted-foreground hover:text-foreground'
+          }`}
+        >
+          EN
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script>
+  // Mobile menu toggle
+  const button = document.getElementById('mobile-menu-button');
+  const menu = document.getElementById('mobile-menu');
+
+  button?.addEventListener('click', () => {
+    menu?.classList.toggle('hidden');
+  });
+
+  // Close mobile menu when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!button?.contains(e.target as Node) && !menu?.contains(e.target as Node)) {
+      menu?.classList.add('hidden');
+    }
+  });
+
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      const href = this.getAttribute('href');
+      if (href) {
+        const element = document.querySelector(href);
+        element?.scrollIntoView({ behavior: 'smooth' });
+        menu?.classList.add('hidden');
+      }
+    });
+  });
+</script>

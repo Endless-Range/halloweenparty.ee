@@ -1,0 +1,6 @@
+# Remove trailing slashes
+/en/  /en  301!
+/et/  /et  301!
+
+# Catch-all for any other trailing slashes
+/*/ /:splat 301!

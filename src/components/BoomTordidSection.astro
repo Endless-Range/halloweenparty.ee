@@ -1,0 +1,88 @@
+---
+import { Instagram } from "lucide-react";
+import pumpkinSm from "@/assets/Pumpkin-sm.png";
+import ghostSm from "@/assets/Ghost-sm.png";
+import spiderSm from "@/assets/Spider-sm.png";
+import BoomHalloween from "@/assets/boomtordid-final.png";
+
+interface Props {
+  t: (key: string) => string;
+}
+
+const { t } = Astro.props;
+---
+
+<section class="py-20 bg-gradient-to-b from-card/30 to-background relative overflow-hidden">
+  <!-- Background Elements -->
+  <div class="absolute inset-0 pointer-events-none opacity-5">
+    <img
+      src={pumpkinSm.src}
+      alt="Floating pumpkin"
+      class="absolute top-10 right-10 w-16 h-auto animate-float-spooky"
+    />
+    <img
+      src={ghostSm.src}
+      alt="Floating ghost"
+      class="absolute bottom-20 left-16 w-14 h-auto animate-float-spooky"
+      style="animation-delay: 1s;"
+    />
+    <img
+      src={spiderSm.src}
+      alt="Floating spider"
+      class="absolute top-1/3 right-1/4 w-10 h-auto animate-bounce-halloween"
+      style="animation-delay: 2s;"
+    />
+  </div>
+
+  <div class="container mx-auto px-4 relative z-10">
+    <!-- Section Header -->
+    <div class="text-center mb-16 animate-fade-in-up">
+      <h2 class="text-5xl md:text-6xl font-halloween gradient-text mb-6 py-[10px]">
+        {t('boom.title')}
+      </h2>
+      <p class="text-xl text-muted-foreground max-w-3xl mx-auto">
+        {t('boom.subtitle')}
+      </p>
+    </div>
+
+    <div class="max-w-5xl mx-auto">
+      <!-- Main Vendor Card -->
+      <div class="activity-card mb-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <!-- Content -->
+          <div>
+            <div class="flex items-center gap-2 mb-4">
+              <h3 class="text-3xl font-bold gradient-text">
+                {t('boom.name')}
+              </h3>
+              <a
+                href="https://www.instagram.com/boomtordid"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-muted-foreground hover:text-halloween-purple transition-colors"
+                title="@boomtordid on Instagram"
+              >
+                <Instagram size={24} />
+              </a>
+            </div>
+
+            <p class="text-muted-foreground mb-6 text-lg leading-relaxed">
+              {t('boom.description')}
+            </p>
+          </div>
+
+          <!-- Vendor Image -->
+          <div class="order-first lg:order-last">
+            <div class="rounded-xl overflow-hidden shadow-lg">
+              <img
+                src={BoomHalloween.src}
+                alt="Boom Tordid Halloween"
+                class="w-full h-auto object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

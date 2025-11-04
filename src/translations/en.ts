@@ -8,6 +8,7 @@ export const en = {
   "nav.activities": "Activities",
   "nav.tickets": "Tickets",
   "nav.venue": "Venue",
+  "nav.gallery": "Gallery",
   "nav.contact": "Contact",
   "nav.getTickets": "🎫 Get Tickets",
 
@@ -19,6 +20,10 @@ export const en = {
   "hero.cta": "Get Your Tickets Now!",
   "hero.earlyBird": "Fun for All Ages",
   "hero.scroll": "Scroll for more spooky details",
+
+  "comingSoon.subtitle": "Coming Soon in 2026",
+  "comingSoon.description": "We're brewing up something spook-tacular for next year! Stay tuned for details about our 2026 event.",
+  "comingSoon.cta": "Explore 2025 Event",
 
   "dj.title": "Meet Your DJ",
   "dj.subtitle": "Dropping haunting beats for our monster bash",
@@ -170,6 +175,23 @@ export const en = {
   "venue.transport.car.tip": "Tip: Arrive early for better parking options",
   "venue.map.title": "Find Us",
 
+  "gallery.title": "Monster Ball 2025 Gallery",
+  "gallery.subtitle": "Relive the spooktacular moments from our Halloween party!",
+  "gallery.professional.title": "Professional Photography",
+  "gallery.professional.by": "by",
+  "gallery.professional.visitWebsite": "Visit Website",
+  "gallery.professional.buyMeCoffee": "Buy Her a Coffee",
+  "gallery.professional.supportTitle": "Love These Photos?",
+  "gallery.professional.supportDescription": "Anna captured these amazing moments for our community. Show your appreciation by supporting her work!",
+  "gallery.professional.supportCTA": "Support Anna's Work",
+  "gallery.community.title": "Community Photos",
+  "gallery.community.sharedBy": "Taken by",
+  "gallery.cta.title": "Photo Gallery",
+  "gallery.cta.subtitle": "Relive the magic of Monster Ball 2025!",
+  "gallery.cta.description": "Browse through professional photos and community snapshots from our spooktacular Halloween celebration.",
+  "gallery.cta.button": "View Photo Gallery",
+  "gallery.cta.photoCount": "photos from the event",
+
   "contact.title": "Questions? We're Here!",
   "contact.subtitle": "Have questions about Monster Ball? Need special accommodations? Want to become a sponsor? We'd love to hear from you!",
   "contact.getInTouch": "Get In Touch",
@@ -189,6 +211,15 @@ export const en = {
   "contact.community.title": "Proudly Supported By Our Community",
   "contact.community.description": "Monster Ball is made possible by the incredible support of Tallinn's community organizations, family groups, and local businesses.",
   "contact.community.sponsor": "Interested in becoming a sponsor? We'd love to chat!",
+
+  "sponsor.title": "Let's Create Magic Together",
+  "sponsor.subtitle": "We're planning Monster Ball 2026 and looking for partners who share our vision of creating an inclusive, family-friendly Halloween celebration in Tallinn.",
+  "sponsor.getInTouch": "Get In Touch",
+  "sponsor.email": "Email Us",
+  "sponsor.social.title": "Follow Our Journey",
+  "sponsor.social.description": "Follow for updates, behind-the-scenes content, and community highlights!",
+  "sponsor.opportunities.title": "Partnership Opportunities",
+  "sponsor.opportunities.description": "We're seeking sponsors and community partners to help make Monster Ball 2026 even more magical. Whether you're a local business, organization, or brand that values inclusivity and community, we'd love to explore how we can work together.",
 
   "footer.description": "A fang-tastic family Halloween celebration bringing together Tallinn's most inclusive communities for spooky fun that everyone can enjoy.",
   "footer.date": "November 1st, 2025",

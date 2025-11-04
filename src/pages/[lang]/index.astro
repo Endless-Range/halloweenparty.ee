@@ -1,0 +1,90 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ComingSoonHero from '../../components/ComingSoonHero.astro';
+import SponsorContact from '../../components/SponsorContact.astro';
+import NavigationAstro from '../../components/NavigationAstro.astro';
+import GalleryCTA from '../../components/GalleryCTA.astro';
+import { useTranslations } from '../../i18n/utils';
+import pumpkinSm from "@/assets/Pumpkin-sm.png";
+import ghostSm from "@/assets/Ghost-sm.png";
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'en' } },
+    { params: { lang: 'et' } }
+  ];
+}
+
+const { lang } = Astro.params;
+const t = useTranslations(lang as 'en' | 'et');
+---
+
+<BaseLayout
+  title={t('meta.title')}
+  description={t('meta.description')}
+  lang={lang as 'en' | 'et'}
+>
+  <div class="min-h-screen bg-background text-foreground">
+    <!-- Navigation -->
+    <NavigationAstro lang={lang as 'en' | 'et'} t={t} />
+
+    <!-- Coming Soon Hero Section -->
+    <section id="hero">
+      <ComingSoonHero t={t} lang={lang as 'en' | 'et'} />
+    </section>
+
+    <!-- Gallery CTA -->
+    <GalleryCTA t={t} lang={lang as 'en' | 'et'} />
+
+    <!-- Sponsor Contact Section -->
+    <section id="contact">
+      <SponsorContact t={t} lang={lang as 'en' | 'et'} />
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-background border-t border-border">
+      <div class="container mx-auto px-4 text-center">
+        <div class="flex items-center justify-center gap-3 mb-6">
+          <img src={pumpkinSm.src} alt="Pumpkin" class="w-10 h-auto animate-float-spooky" />
+          <div>
+            <h2 class="text-2xl font-halloween gradient-text">Monster Ball 2026</h2>
+            <p class="text-muted-foreground">HalloweenParty.ee</p>
+          </div>
+          <img src={ghostSm.src} alt="Ghost" class="w-10 h-auto animate-float-spooky" style="animation-delay: 1s;" />
+        </div>
+
+        <p class="text-muted-foreground mb-6 max-w-2xl mx-auto">
+          {t('comingSoon.description')}
+        </p>
+
+        <div class="border-t border-border pt-6 mt-6">
+          <p class="text-xs text-muted-foreground mb-2">
+            {t('footer.illustratedBy')}{" "}
+            <a
+              href="https://www.instagram.com/helmehirmutis/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nav-link hover:text-primary transition-colors"
+            >
+              Helmehirmutis
+            </a>
+          </p>
+          <p class="text-xs text-muted-foreground mb-2">
+            {t('footer.translatedBy')}{" "}
+            <a
+              href="https://www.linkedin.com/in/diostrat/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nav-link hover:text-primary transition-colors"
+            >
+              Di Ostrat
+            </a>
+          </p>
+          <p class="text-xs text-muted-foreground">
+            {t('footer.copyright')}
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</BaseLayout>

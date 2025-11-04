@@ -1,0 +1,17 @@
+{
+  "professional": {
+    "photographer": "Anna Meurer",
+    "website": "https://annameurer.com/",
+    "kofi": "https://ko-fi.com/annameurer",
+    "description": "Professional photography"
+  },
+  "community": [
+    {
+      "name": "Di Ostrat",
+      "link": "https://www.linkedin.com/in/diostrat/"
+    },
+    {
+      "name": "Caldera Zoova"
+    }
+  ]
+}

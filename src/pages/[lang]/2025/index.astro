@@ -1,0 +1,146 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import NavigationAstro from '../../../components/NavigationAstro.astro';
+import ActivitiesSection from '../../../components/ActivitiesSection.astro';
+import DJSection from '../../../components/DJSection.astro';
+import MCSection from '../../../components/MCSection.astro';
+import FoodSection from '../../../components/FoodSection.astro';
+import BoomTordidSection from '../../../components/BoomTordidSection.astro';
+import VenueSection from '../../../components/VenueSection.astro';
+import CommunitySection from '../../../components/CommunitySection.astro';
+import ContactSectionAstro from '../../../components/ContactSectionAstro.astro';
+import HeroGalleryCTA from '../../../components/HeroGalleryCTA.astro';
+import { useTranslations } from '../../../i18n/utils';
+import pumpkinSm from "@/assets/Pumpkin-sm.png";
+import ghostSm from "@/assets/Ghost-sm.png";
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'en' } },
+    { params: { lang: 'et' } }
+  ];
+}
+
+const { lang } = Astro.params;
+const t = useTranslations(lang as 'en' | 'et');
+
+const title = lang === 'en'
+  ? "Monster Ball 2025 - Event Details | HalloweenParty.ee"
+  : "Monster Ball 2025 - Ürituse Detailid | HalloweenParty.ee";
+
+const description = lang === 'en'
+  ? "Discover all the spooktacular activities, entertainment, food, and fun at Monster Ball 2025 - Tallinn's most inclusive Halloween party!"
+  : "Avasta kõik põnevad tegevused, meelelahutus, toit ja lõbu Monster Ball 2025 - Tallinna kõige kaasavam Halloween pidu!";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang as 'en' | 'et'}
+>
+  <div class="min-h-screen bg-background text-foreground">
+    <!-- Navigation -->
+    <NavigationAstro lang={lang as 'en' | 'et'} t={t} />
+
+    <!-- Hero with Gallery CTA -->
+    <HeroGalleryCTA t={t} lang={lang as 'en' | 'et'} />
+
+    <!-- Community Partners -->
+    <section id="community">
+      <CommunitySection t={t} />
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities">
+      <ActivitiesSection t={t} />
+    </section>
+
+    <!-- DJ Section -->
+    <section id="dj">
+      <DJSection t={t} />
+    </section>
+
+    <!-- MC Section -->
+    <section id="mc">
+      <MCSection t={t} />
+    </section>
+
+    <!-- Food Section -->
+    <section id="food">
+      <FoodSection t={t} />
+    </section>
+
+    <!-- Boom Section -->
+    <section id="boom">
+      <BoomTordidSection t={t} />
+    </section>
+
+    <!-- Venue Section -->
+    <section id="venue">
+      <VenueSection t={t} />
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <ContactSectionAstro t={t} lang={lang as 'en' | 'et'} />
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-background border-t border-border">
+      <div class="container mx-auto px-4 text-center">
+        <div class="flex items-center justify-center gap-3 mb-6">
+          <img src={pumpkinSm.src} alt="Pumpkin" class="w-10 h-auto animate-float-spooky" />
+          <div>
+            <h2 class="text-2xl font-halloween gradient-text">Monster Ball 2025</h2>
+            <p class="text-muted-foreground">HalloweenParty.ee</p>
+          </div>
+          <img src={ghostSm.src} alt="Ghost" class="w-10 h-auto animate-float-spooky" style="animation-delay: 1s;" />
+        </div>
+
+        <p class="text-muted-foreground mb-6 max-w-2xl mx-auto">
+          {t('footer.description')}
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-6 text-sm text-muted-foreground mb-6">
+          <span>{t('footer.date')}</span>
+          <span>•</span>
+          <span>{t('footer.time')}</span>
+          <span>•</span>
+          <span>{t('footer.venue')}</span>
+          <span>•</span>
+          <span>{t('footer.familyFriendly')}</span>
+          <span>•</span>
+          <span>{t('footer.inclusive')}</span>
+        </div>
+
+        <div class="border-t border-border pt-6 mt-6">
+          <p class="text-xs text-muted-foreground mb-2">
+            {t('footer.illustratedBy')}{" "}
+            <a
+              href="https://www.instagram.com/helmehirmutis/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nav-link hover:text-primary transition-colors"
+            >
+              Helmehirmutis
+            </a>
+          </p>
+          <p class="text-xs text-muted-foreground mb-2">
+            {t('footer.translatedBy')}{" "}
+            <a
+              href="https://www.linkedin.com/in/diostrat/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nav-link hover:text-primary transition-colors"
+            >
+              Di Ostrat
+            </a>
+          </p>
+          <p class="text-xs text-muted-foreground">
+            {t('footer.copyright')}
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</BaseLayout>
