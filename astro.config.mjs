@@ -19,7 +19,7 @@ export default defineConfig({
     },
   },
   output: 'static', // SSG for best SEO
-  trailingSlash: 'never', // Force no trailing slashes - redirects /en/ to /en
+  trailingSlash: 'always', // Use trailing slashes with directory format
   build: {
     format: 'directory', // Creates clean URLs
   },
