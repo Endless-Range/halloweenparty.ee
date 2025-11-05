@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NavigationAstro from '../../components/NavigationAstro.astro';
+import { useTranslations } from '../../i18n/utils';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'en' } },
+    { params: { lang: 'et' } }
+  ];
+}
+
+const { lang } = Astro.params;
+const t = useTranslations(lang as 'en' | 'et');
+
+const title = `${t('newsletter.success.title')} - Monster Ball 2025`;
+const description = t('newsletter.success.subtitle');
+---
+
+<BaseLayout title={title} description={description} lang={lang as 'en' | 'et'}>
+  <!-- Navigation -->
+  <NavigationAstro lang={lang as 'en' | 'et'} t={t} />
+
+  <!-- Success Content -->
+  <div class="container mx-auto px-4 pt-24 pb-16">
+    <div class="max-w-2xl mx-auto text-center">
+      <!-- Success Icon -->
+      <div class="mb-8 animate-bounce-halloween">
+        <span class="text-8xl">🎉</span>
+      </div>
+
+      <!-- Title -->
+      <h1 class="text-5xl md:text-6xl font-halloween gradient-text mb-6 animate-fade-in-up">
+        {t('newsletter.success.title')}
+      </h1>
+
+      <!-- Subtitle -->
+      <h2 class="text-xl md:text-2xl text-muted-foreground mb-8 animate-fade-in-up" style="animation-delay: 0.2s;">
+        {t('newsletter.success.subtitle')}
+      </h2>
+
+      <!-- Success Message -->
+      <div class="bg-card/80 backdrop-blur-sm border border-border rounded-2xl p-8 mb-8 animate-fade-in-up" style="animation-delay: 0.4s;">
+        <p class="text-lg leading-relaxed mb-6">
+          {t('newsletter.success.message')}
+        </p>
+
+        <!-- Spooky decorative elements -->
+        <div class="flex justify-center items-center gap-4 text-2xl">
+          <span class="float-spooky">🎃</span>
+          <span class="float-spooky" style="animation-delay: 0.5s;">👻</span>
+          <span class="float-spooky" style="animation-delay: 1s;">🦇</span>
+          <span class="float-spooky" style="animation-delay: 1.5s;">🕷️</span>
+          <span class="float-spooky" style="animation-delay: 2s;">🎭</span>
+        </div>
+      </div>
+
+      <!-- Back to Home Button -->
+      <a
+        href={`/${lang}/2025/`}
+        class="inline-flex items-center justify-center btn-hero px-8 py-4 text-lg animate-fade-in-up"
+        style="animation-delay: 0.6s;"
+      >
+        {t('newsletter.success.backHome')}
+      </a>
+
+      <!-- Auto-redirect notice -->
+      <p class="text-sm text-muted-foreground mt-6 animate-fade-in-up" style="animation-delay: 0.8s;">
+        {lang === 'en'
+          ? "You'll be automatically redirected to the homepage in 10 seconds..."
+          : "Sind suunatakse automaatselt avalehele 10 sekundi pärast..."
+        }
+      </p>
+    </div>
+  </div>
+
+  <!-- Halloween Footer Decoration -->
+  <div class="fixed bottom-0 left-0 right-0 pointer-events-none">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-end text-4xl opacity-20">
+        <span class="float-spooky">🎃</span>
+        <span class="float-spooky" style="animation-delay: 1s;">🕸️</span>
+        <span class="float-spooky" style="animation-delay: 2s;">👻</span>
+        <span class="float-spooky" style="animation-delay: 0.5s;">🦇</span>
+        <span class="float-spooky" style="animation-delay: 1.5s;">🎭</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auto-redirect script -->
+  <script define:vars={{ lang }} is:inline>
+    // Auto-redirect after 10 seconds
+    setTimeout(() => {
+      window.location.href = `/${lang}/2025/`;
+    }, 10000);
+  </script>
+</BaseLayout>
