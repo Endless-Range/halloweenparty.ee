@@ -10,14 +10,14 @@ const { t, lang } = Astro.props;
 
 // Import specific preview images (you can customize these filenames)
 const previewFilenames = [
-  'drag-performers.jpg',
-  'MC-Joelle-Marcelle_Antson-3.jpg',
-  'photo-036.jpg',
-  'photo-028.jpg'
+  'public/drag-performers.jpg',
+  'public/MC-Joelle-Marcelle_Antson-3.jpg',
+  'public/photo-036.jpg',
+  'public/photo-028.jpg'
 ];
 
 // Import all images
-const allImages = import.meta.glob('/src/assets/gallery/2025/professional/*.{jpg,jpeg,png}', { eager: true });
+const allImages = import.meta.glob('/src/assets/gallery/2025/professional/**/*.{jpg,jpeg,png}', { eager: true });
 
 // Filter to get only the preview images
 const previewPhotos = previewFilenames.map(filename => {
@@ -29,7 +29,7 @@ const previewPhotos = previewFilenames.map(filename => {
   } : null;
 }).filter(Boolean);
 
-const totalPhotos = 268; // 197 professional + 71 community
+const totalPhotos = 268; // Total: 126 + 71 professional + 53 + 18 community (public + private)
 ---
 
 <section class="py-16 bg-gradient-to-b from-background to-background/50">

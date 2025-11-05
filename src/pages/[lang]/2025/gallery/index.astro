@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import NavigationAstro from '../../../../components/NavigationAstro.astro';
-import GalleryGrid from '../../../../components/GalleryGrid';
+import TabbedGallery from '../../../../components/TabbedGallery';
 import { useTranslations } from '../../../../i18n/utils';
 import pumpkinSm from "@/assets/Pumpkin-sm.png";
 import ghostSm from "@/assets/Ghost-sm.png";
@@ -17,23 +17,36 @@ export function getStaticPaths() {
 const { lang } = Astro.params;
 const t = useTranslations(lang as 'en' | 'et');
 
-// Import all professional photos and sort by timestamp
-const professionalImages = import.meta.glob('/src/assets/gallery/2025/professional/*.{jpg,jpeg,png}', { eager: true });
-const professionalPhotos = Object.entries(professionalImages)
+// Import public professional photos
+const publicProfessionalImages = import.meta.glob('/src/assets/gallery/2025/professional/public/*.{jpg,jpeg,png}', { eager: true });
+const publicProfessionalPhotos = Object.entries(publicProfessionalImages)
   .map(([path, module]) => ({
     src: (module as any).default,
     filename: path.split('/').pop() || '',
     path: path
   }))
-  .sort((a, b) => {
-    // Sort by modification time (embedded in the image metadata)
-    // Since we can't access file stats in Astro build, we'll sort by src.src which contains timestamp info
-    return a.src.src.localeCompare(b.src.src);
-  });
+  .sort((a, b) => a.src.src.localeCompare(b.src.src));
 
-// Import all community photos
-const communityImages = import.meta.glob('/src/assets/gallery/2025/community/*.{jpg,jpeg,png}', { eager: true });
-const communityPhotos = Object.entries(communityImages).map(([path, module]) => ({
+// Import private professional photos
+const privateProfessionalImages = import.meta.glob('/src/assets/gallery/2025/professional/private/*.{jpg,jpeg,png}', { eager: true });
+const privateProfessionalPhotos = Object.entries(privateProfessionalImages)
+  .map(([path, module]) => ({
+    src: (module as any).default,
+    filename: path.split('/').pop() || '',
+    path: path
+  }))
+  .sort((a, b) => a.src.src.localeCompare(b.src.src));
+
+// Import public community photos
+const publicCommunityImages = import.meta.glob('/src/assets/gallery/2025/community/public/*.{jpg,jpeg,png}', { eager: true });
+const publicCommunityPhotos = Object.entries(publicCommunityImages).map(([path, module]) => ({
+  src: (module as any).default,
+  filename: path.split('/').pop() || ''
+}));
+
+// Import private community photos
+const privateCommunityImages = import.meta.glob('/src/assets/gallery/2025/community/private/*.{jpg,jpeg,png}', { eager: true });
+const privateCommunityPhotos = Object.entries(privateCommunityImages).map(([path, module]) => ({
   src: (module as any).default,
   filename: path.split('/').pop() || ''
 }));
@@ -67,11 +80,13 @@ const description = lang === 'en'
       </div>
     </section>
 
-    <!-- Gallery Grid with Lightbox (React Island) -->
-    <GalleryGrid
+    <!-- Tabbed Gallery with Password Protection (React Island) -->
+    <TabbedGallery
       client:load
-      professionalPhotos={professionalPhotos}
-      communityPhotos={communityPhotos}
+      publicProfessionalPhotos={publicProfessionalPhotos}
+      publicCommunityPhotos={publicCommunityPhotos}
+      privateProfessionalPhotos={privateProfessionalPhotos}
+      privateCommunityPhotos={privateCommunityPhotos}
       metadata={galleryMetadata}
       translations={{
         professionalTitle: t('gallery.professional.title'),
@@ -83,6 +98,13 @@ const description = lang === 'en'
         supportCTA: t('gallery.professional.supportCTA'),
         communityTitle: t('gallery.community.title'),
         communitySharedBy: t('gallery.community.sharedBy'),
+        tabPublic: t('gallery.tabs.public'),
+        tabPrivate: t('gallery.tabs.private'),
+        passwordTitle: t('gallery.password.title'),
+        passwordDescription: t('gallery.password.description'),
+        passwordPlaceholder: t('gallery.password.placeholder'),
+        passwordSubmit: t('gallery.password.submit'),
+        passwordError: t('gallery.password.error'),
       }}
     />
 
